@@ -1,0 +1,123 @@
+Brutal.TextureApi.Abstractions|struct|-|BlockCount3|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|constructor|BlockCount3|BlockCount3(Int32 X, Int32 Y, Int32 Z)|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|BlockCount3|Void Deconstruct(out Int32 X, out Int32 Y, out Int32 Z)|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|BlockCount3|Boolean Equals(BlockCount3 other)|public sealed|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|BlockCount3|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|BlockCount3|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|BlockCount3|String ToString()|public virtual|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|BlockCount3|Int32 X|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|BlockCount3|Int32 Y|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|BlockCount3|Int32 Z|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|struct|-|FormatDescriptor|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|constructor|FormatDescriptor|FormatDescriptor(FormatDescriptor.DescriptorFlags flags, UInt32 blockSizeInBits, UInt32 blockWidth, UInt32 blockHeight, UInt32 blockDepth, UInt32 minBlockX, UInt32 minBlockY)|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|FormatDescriptor|Boolean Equals(FormatDescriptor other)|public sealed|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|FormatDescriptor|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|FormatDescriptor|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|FormatDescriptor|String ToString()|public virtual|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|UInt32 BlockDepth|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|TexelCount3 BlockExtent|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|UInt32 BlockHeight|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|UInt32 BlockSizeInBits|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|ByteSize BlockSizeInBytes|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|UInt32 BlockWidth|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|FormatDescriptor.DescriptorFlags Flags|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|Boolean IsBlockCompressed|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|Boolean IsDepth|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|Boolean IsPacked|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|Boolean IsPlanar|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|Boolean IsStencil|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|UInt32 MinBlocksX|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|FormatDescriptor|UInt32 MinBlocksY|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|enum|-|FormatDescriptor.DescriptorFlags|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|enum-member|FormatDescriptor.DescriptorFlags|FormatDescriptor.DescriptorFlags CompressedBit = 2|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|enum-member|FormatDescriptor.DescriptorFlags|FormatDescriptor.DescriptorFlags DepthBit = 4|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|enum-member|FormatDescriptor.DescriptorFlags|FormatDescriptor.DescriptorFlags None = 0|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|enum-member|FormatDescriptor.DescriptorFlags|FormatDescriptor.DescriptorFlags PackedBit = 1|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|enum-member|FormatDescriptor.DescriptorFlags|FormatDescriptor.DescriptorFlags PlanarBit = 16|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|enum-member|FormatDescriptor.DescriptorFlags|FormatDescriptor.DescriptorFlags StencilBit = 8|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|GenericTexture|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|constructor|GenericTexture|GenericTexture(GenericTexture.CreateInfo info, ByteSize memAllocSize, ReadOnlySpan<GenericTexture.CreateImageRange> imageRanges)|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|constructor|GenericTexture|GenericTexture(ITexture texture)|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|GenericTexture|Void Destroy()|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|GenericTexture|Span<Byte> ImageData(Int32 level, Int32 layer, Int32 face)|public sealed|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|GenericTexture|ByteSize RowPitch(Int32 level)|public sealed|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|Span<Byte> Data|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|Int32 Depth|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|Int32 DimensionCount|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|TexelCount3 Extent|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|Int32 FaceCount|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|TextureFormat Format|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|Int32 Height|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|Boolean IsArray|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|Boolean IsCubemap|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|Int32 LayerCount|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|Int32 LevelCount|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|GenericTexture|Int32 Width|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|struct|-|GenericTexture.CreateImageRange|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateImageRange|ByteSize ByteLength|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateImageRange|ByteSize RowPitch|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateImageRange|ByteSize StartByteOffset|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|struct|-|GenericTexture.CreateInfo|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateInfo|Int32 DimensionCount|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateInfo|TexelCount3 Extent|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateInfo|Int32 FaceCount|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateInfo|TextureFormat Format|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateInfo|Boolean IsArray|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateInfo|Boolean IsCubemap|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateInfo|Int32 LayerCount|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|GenericTexture.CreateInfo|Int32 LevelCount|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|GenericTexture.Defaults|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|GenericTexture.Defaults|GenericTexture RGB8UNorm(int2 extent)|public static|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|GenericTexture.Defaults|GenericTexture RGBA8UNorm(int2 extent)|public static|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|GenericTexture.Defaults|GenericTexture Uncompressed(TextureFormat format, int2 extent, Int32 levels, Int32 layers, Int32 faces)|public static|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|struct|-|ImageExtent|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|constructor|ImageExtent|ImageExtent(TexelCount3 level0ImageTexelDimensions, Int32 mipLevel, TexelCount3 blockTexelDimensions)|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|ImageExtent|Boolean Equals(ImageExtent other)|public sealed|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|ImageExtent|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|ImageExtent|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|ImageExtent|BlockCount3 InBlocks(TexelCount3 imageTexelDimensions, TexelCount3 blockTexelDimensions)|public static|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|ImageExtent|String ToString()|public virtual|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|ImageExtent|BlockCount3 Blocks|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|ImageExtent|Int32 Level|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|ImageExtent|TexelCount3 Texels|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|StageUploadRegions|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|constructor|StageUploadRegions|StageUploadRegions()|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|StageUploadRegions|List<UploadRegion> CopyToImageRegions|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|StageUploadRegions|ByteSize RequiredBufferSizeBytes|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|StageUploadRegions|List<StagingRegion> StageBufferRegions|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|StagingRegion|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|constructor|StagingRegion|StagingRegion()|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|StagingRegion|ByteSize BlockSizeBytes|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|StagingRegion|ByteSize DestinationOffset|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|StagingRegion|ByteSize RowPitch|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|StagingRegion|Int32 RowWidthInBlocks|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|StagingRegion|ByteSize SizeInBytes|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|StagingRegion|ByteSize SourceStartOffset|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|TextureFormatExtensions|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|TextureFormatExtensions|FormatDescriptor Descriptor(TextureFormat format)|public static|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|TextureFormatExtensions.<G>$C3C1F74BA7E42A3F326F486D6A5DC29F|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|TextureFormatExtensions.<G>$C3C1F74BA7E42A3F326F486D6A5DC29F|FormatDescriptor Descriptor()|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|TextureFormatExtensions.<G>$C3C1F74BA7E42A3F326F486D6A5DC29F.<M>$10701B45FE1DCCAFB7CF667A6ADA9388|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|TextureImageMemoryLayout|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|constructor|TextureImageMemoryLayout|TextureImageMemoryLayout(ImageExtent extent, ByteSize rowPitch, ByteSize blockSizeInBytes)|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|TextureImageMemoryLayout|ImageExtent Extent|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|TextureImageMemoryLayout|Boolean IsRowPadded|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|TextureImageMemoryLayout|ByteSize RowExtentBytes|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|TextureImageMemoryLayout|ByteSize RowPadBytes|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|TextureImageMemoryLayout|ByteSize RowPitch|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|TextureMemoryLayout|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|constructor|TextureMemoryLayout|TextureMemoryLayout(ITexture texture)|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|TextureMemoryLayout|TextureImageMemoryLayout ImageLayout(Int32 level)|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|TextureMemoryLayout|FormatDescriptor Descriptor|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|UploadRegion|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|constructor|UploadRegion|UploadRegion()|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|UploadRegion|Int32 BaseLayer|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|UploadRegion|Int32 BaseLevel|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|property|UploadRegion|Int32 LayerCount|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|field|UploadRegion|ByteSize BufferOffset|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|class|-|UploadRegions|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|UploadRegions|StageUploadRegions Build(ITexture texture)|public static|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|method|UploadRegions|StageUploadRegions Build(ITexture texture, Int32 firstLevel, Int32 maximumLevelCount, UploadRegions.Mode mode)|public static|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|enum|-|UploadRegions.Mode|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|enum-member|UploadRegions.Mode|UploadRegions.Mode BatchUploadRegions = 0|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3
+Brutal.TextureApi.Abstractions|enum-member|UploadRegions.Mode|UploadRegions.Mode UploadRegionPerImage = 1|public|Ahwoo.BRUTAL.Texture.Abstractions@2026.10.3

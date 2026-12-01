@@ -1,0 +1,42 @@
+Brutal.Memory|interface|-|ISize|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|property|ISize|Int32 Size|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|interface|-|ISize2D|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|property|ISize2D|Int32 Height|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|property|ISize2D|Int32 Width|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|class|-|Mem|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Ptr Alloc(ByteSize byteSize)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Ptr Alloc(ElementCount count, ByteSize stride)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Ptr<T> Alloc<T>()|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Span<T> Alloc<T>(ElementCount count)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Ptr<T> AllocAndCopy<T>(T val)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Span<T> AllocAndCopy<T>(ReadOnlySpan<T> values)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Span<T> AllocAndCopy<T>(Span<T> values)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Ptr AllocZeroed(ByteSize byteSize)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Ptr AllocZeroed(ElementCount count, ByteSize stride)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Ptr<T> AllocZeroed<T>()|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Span<T> AllocZeroed<T>(ElementCount count)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Void Clear(Ptr destination, ByteSize byteSize)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Void Clear<T>(Ptr<T> source, ElementCount count)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Void Clear<T>(ReadOnlySpan<T> span)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Void Copy(Ptr source, Ptr destination, ByteSize byteSize)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Void Copy<T>(Ptr<T> source, Ptr<T> destination, ElementCount count)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Void Copy<T>(ReadOnlySpan<T> source, Span<T> destination)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Void Copy<T>(Span<T> source, Span<T> destination)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Void Fill(Ptr destination, ByteSize byteSize, Byte value)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Void Free(Ptr ptr)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Void Free<T>(Span<T> ptr)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Ptr Realloc(Ptr source, ByteSize byteSize)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|Mem|Ptr<T> Realloc<T>(Ptr<T> source, ElementCount count)|public static|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|class|-|PtrOwner<1>|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|constructor|PtrOwner<1>|PtrOwner<1>(Ptr<TValueType> ptr)|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|constructor|PtrOwner<1>|PtrOwner<1>(TValueType value)|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|PtrOwner<1>|Span<TValueType> AsSpan(Int32 length)|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|PtrOwner<1>|Void Dispose()|public sealed|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|PtrOwner<1>|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|PtrOwner<1>|Ptr<TValueType> Offset(Int32 count)|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|PtrOwner<1>|Ptr<TValueType> Release()|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|PtrOwner<1>|Void Reset(Ptr<TValueType> newValue)|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|method|PtrOwner<1>|Ptr<TValueType> Swap(Ptr<TValueType> newPointer)|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|property|PtrOwner<1>|TValueType& Item[Int32 index]|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|property|PtrOwner<1>|Ptr<TValueType> Ptr|public|Ahwoo.BRUTAL.Memory@2026.10.2
+Brutal.Memory|property|PtrOwner<1>|TValueType& Value|public|Ahwoo.BRUTAL.Memory@2026.10.2

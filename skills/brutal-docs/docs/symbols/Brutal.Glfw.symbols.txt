@@ -1,0 +1,1356 @@
+Brutal.GlfwApi.Cocoa|class|-|CocoaExtensions|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|method|CocoaExtensions|UInt32 GetCocoaMonitor(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|method|CocoaExtensions|IntPtr GetCocoaView(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|method|CocoaExtensions|IntPtr GetCocoaWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|method|CocoaExtensions|IntPtr GetNSGLContext(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|class|-|CocoaExtensions.<G>$A58E484CD92852297933767E4892F964|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|method|CocoaExtensions.<G>$A58E484CD92852297933767E4892F964|IntPtr GetCocoaView()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|method|CocoaExtensions.<G>$A58E484CD92852297933767E4892F964|IntPtr GetCocoaWindow()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|method|CocoaExtensions.<G>$A58E484CD92852297933767E4892F964|IntPtr GetNSGLContext()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|class|-|CocoaExtensions.<G>$A58E484CD92852297933767E4892F964.<M>$FF29FDF4D87E38B6DDC822E4FB451899|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|class|-|CocoaExtensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|method|CocoaExtensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E|UInt32 GetCocoaMonitor()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Cocoa|class|-|CocoaExtensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E.<M>$F9B0F1A7F76EB2D7669E829AD63A227A|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|CustomStringMarshaller|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|CustomStringMarshaller.ManagedToUnmanagedIn|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|CustomStringMarshaller.ManagedToUnmanagedIn|Void Free()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|CustomStringMarshaller.ManagedToUnmanagedIn|Void FromManaged(String managed, Span<Byte> buffer)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|CustomStringMarshaller.ManagedToUnmanagedIn|Byte* ToUnmanaged()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|CustomStringMarshaller.ManagedToUnmanagedIn|Int32 BufferSize|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|CustomStringMarshaller.ManagedToUnmanagedOut|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|CustomStringMarshaller.ManagedToUnmanagedOut|String ConvertToManaged(Byte* unmanaged)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Egl|class|-|EglExtensions|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Egl|method|EglExtensions|Boolean GetEGLConfig(GlfwWindow window, out IntPtr config)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Egl|method|EglExtensions|IntPtr GetEGLContext(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Egl|method|EglExtensions|IntPtr GetEGLDisplay()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Egl|method|EglExtensions|IntPtr GetEGLSurface(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Egl|class|-|EglExtensions.<G>$A58E484CD92852297933767E4892F964|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Egl|method|EglExtensions.<G>$A58E484CD92852297933767E4892F964|Boolean GetEGLConfig(out IntPtr config)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Egl|method|EglExtensions.<G>$A58E484CD92852297933767E4892F964|IntPtr GetEGLContext()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Egl|method|EglExtensions.<G>$A58E484CD92852297933767E4892F964|IntPtr GetEGLSurface()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Egl|class|-|EglExtensions.<G>$A58E484CD92852297933767E4892F964.<M>$FF29FDF4D87E38B6DDC822E4FB451899|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|ExceptionAggregator|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|ExceptionAggregator|ExceptionAggregator()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|ExceptionAggregator|Void CheckExceptions()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|ExceptionAggregator|Void Push(String message, Exception innerException)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|Glfw|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|GlfwCursor CreateCursor(in GlfwCursor.CreateInfo info)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|GlfwCursor CreateCursor(GlfwStandardCursor shape)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|GlfwWindow CreateWindow(in GlfwWindow.CreateInfo info)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Int32 CreateWindowSurface(IntPtr instance, GlfwWindow window, out UInt64 surface)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void DefaultWindowHints()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Boolean ExtensionSupported(String extension)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|IntPtr GetCurrentContext()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|GlfwErrorCode GetError(out String description)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|String GetGamepadName(Int32 gamepadId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Boolean GetGamepadState(Int32 gamepadId, out GlfwGamepadState state)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|IntPtr GetInstanceProcAddress(IntPtr instance, String procName)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|ReadOnlySpan<Single> GetJoystickAxes(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|ReadOnlySpan<Byte> GetJoystickButtons(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|String GetJoystickGuid(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|ReadOnlySpan<GlfwJoystickHat> GetJoystickHats(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|String GetJoystickName(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void* GetJoystickUserPointer(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|String GetKeyName(GlfwKey key, Int32 scanCode)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Int32 GetKeyScanCode(Int32 key)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|ReadOnlySpan<GlfwMonitor> GetMonitors()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Boolean GetPhysicalDevicePresentationSupport(IntPtr instance, IntPtr physicalDevice, Int32 queueFamilyIndex)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|GlfwPlatform GetPlatform()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|IntPtr GetProcAddress(ReadOnlySpan<Byte> procName)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Byte** GetRequiredInstanceExtensions(out UInt32 count)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|UInt64 GetTimerFrequency()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|UInt64 GetTimerValue()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Boolean Init()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void InitAllocator(GlfwAllocateUnmanagedCallback allocate, GlfwReallocateUnmanagedCallback reallocate, GlfwDeallocateUnmanagedCallback deallocate, Void* user)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Boolean IsPlatformSupported(GlfwPlatform platform)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Boolean JoystickIsGamepad(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Boolean JoystickPresent(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void PollEvents()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void PostEmptyEvent()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Boolean RawMotionSupported()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void SetClipboard(String string)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void SetInitHint(GlfwInitHint hint, Int32 value)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void SetJoystickUserPointer(Int32 joystickId, Void* handle)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void SetTime(Double time)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void SwapInterval(Int32 interval)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void Terminate()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Boolean UpdateGamepadMappings(String mappings)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Boolean VulkanSupported()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void WaitEvents()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void WaitEventsTimeout(Double timeout)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void WindowHint(GlfwWindowHint hint, Int32 value)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw|Void WindowHint(GlfwWindowHint hint, String value)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|Glfw|String Clipboard|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|Glfw|GlfwMonitor PrimaryMonitor|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|Glfw|Double Time|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|Glfw|Glfw.VersionInfo Version|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|Glfw|String VersionString|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw|LogCategory Log|public readonly|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|Glfw|GlfwErrorCallback ErrorCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|Glfw|GlfwJoystickCallback JoystickCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|Glfw|GlfwMonitorCallback MonitorCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|Glfw.Constants|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ACCUM_ALPHA_BITS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ACCUM_BLUE_BITS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ACCUM_GREEN_BITS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ACCUM_RED_BITS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ALPHA_BITS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANGLE_PLATFORM_TYPE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANGLE_PLATFORM_TYPE_D3D11|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANGLE_PLATFORM_TYPE_D3D9|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANGLE_PLATFORM_TYPE_METAL|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANGLE_PLATFORM_TYPE_NONE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANGLE_PLATFORM_TYPE_OPENGL|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANGLE_PLATFORM_TYPE_OPENGLES|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANGLE_PLATFORM_TYPE_VULKAN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANY_PLATFORM|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANY_POSITION|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ANY_RELEASE_BEHAVIOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_API_UNAVAILABLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ARROW_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_AUTO_ICONIFY|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_AUX_BUFFERS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_BLUE_BITS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CENTER_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CLIENT_API|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_COCOA_CHDIR_RESOURCES|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_COCOA_FRAME_NAME|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_COCOA_GRAPHICS_SWITCHING|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_COCOA_MENUBAR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_COCOA_RETINA_FRAMEBUFFER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CONNECTED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CONTEXT_CREATION_API|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CONTEXT_DEBUG|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CONTEXT_NO_ERROR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CONTEXT_RELEASE_BEHAVIOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CONTEXT_REVISION|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CONTEXT_ROBUSTNESS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CONTEXT_VERSION_MAJOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CONTEXT_VERSION_MINOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CROSSHAIR_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CURSOR_CAPTURED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CURSOR_DISABLED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CURSOR_HIDDEN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CURSOR_NORMAL|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_CURSOR_UNAVAILABLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_DECORATED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_DEPTH_BITS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_DISCONNECTED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_DONT_CARE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_DOUBLEBUFFER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_EGL_CONTEXT_API|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_FALSE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_FEATURE_UNAVAILABLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_FEATURE_UNIMPLEMENTED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_FLOATING|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_FOCUSED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_FOCUS_ON_SHOW|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_FORMAT_UNAVAILABLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_AXIS_LAST|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_AXIS_LEFT_TRIGGER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_AXIS_LEFT_X|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_AXIS_LEFT_Y|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_AXIS_RIGHT_TRIGGER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_AXIS_RIGHT_X|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_AXIS_RIGHT_Y|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_A|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_B|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_BACK|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_CIRCLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_CROSS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_DPAD_DOWN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_DPAD_LEFT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_DPAD_RIGHT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_DPAD_UP|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_GUIDE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_LAST|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_LEFT_BUMPER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_LEFT_THUMB|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_RIGHT_BUMPER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_RIGHT_THUMB|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_SQUARE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_START|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_TRIANGLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_X|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GAMEPAD_BUTTON_Y|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_GREEN_BITS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HAND_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HAT_CENTERED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HAT_DOWN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HAT_LEFT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HAT_LEFT_DOWN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HAT_LEFT_UP|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HAT_RIGHT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HAT_RIGHT_DOWN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HAT_RIGHT_UP|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HAT_UP|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HOVERED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_HRESIZE_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_IBEAM_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_ICONIFIED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_INCLUDE_NONE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_INVALID_ENUM|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_INVALID_VALUE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_1|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_10|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_11|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_12|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_13|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_14|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_15|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_16|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_2|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_3|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_4|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_5|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_6|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_7|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_8|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_9|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_HAT_BUTTONS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_JOYSTICK_LAST|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_0|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_1|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_2|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_3|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_4|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_5|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_6|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_7|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_8|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_9|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_A|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_APOSTROPHE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_B|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_BACKSLASH|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_BACKSPACE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_C|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_CAPS_LOCK|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_COMMA|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_D|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_DELETE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_DOWN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_E|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_END|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_ENTER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_EQUAL|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_ESCAPE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F1|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F10|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F11|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F12|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F13|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F14|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F15|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F16|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F17|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F18|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F19|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F2|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F20|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F21|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F22|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F23|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F24|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F25|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F3|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F4|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F5|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F6|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F7|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F8|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_F9|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_G|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_GRAVE_ACCENT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_H|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_HOME|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_I|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_INSERT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_J|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_K|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_0|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_1|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_2|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_3|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_4|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_5|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_6|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_7|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_8|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_9|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_ADD|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_DECIMAL|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_DIVIDE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_ENTER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_EQUAL|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_MULTIPLY|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_KP_SUBTRACT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_L|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_LAST|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_LEFT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_LEFT_ALT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_LEFT_BRACKET|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_LEFT_CONTROL|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_LEFT_SHIFT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_LEFT_SUPER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_M|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_MENU|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_MINUS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_N|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_NUM_LOCK|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_O|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_P|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_PAGE_DOWN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_PAGE_UP|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_PAUSE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_PERIOD|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_PRINT_SCREEN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_Q|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_R|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_RIGHT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_RIGHT_ALT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_RIGHT_BRACKET|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_RIGHT_CONTROL|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_RIGHT_SHIFT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_RIGHT_SUPER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_S|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_SCROLL_LOCK|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_SEMICOLON|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_SLASH|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_SPACE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_T|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_TAB|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_U|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_UNKNOWN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_UP|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_V|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_W|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_WORLD_1|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_WORLD_2|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_X|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_Y|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_KEY_Z|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_LOCK_KEY_MODS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_LOSE_CONTEXT_ON_RESET|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MAXIMIZED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOD_ALT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOD_CAPS_LOCK|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOD_CONTROL|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOD_NUM_LOCK|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOD_SHIFT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOD_SUPER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_1|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_2|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_3|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_4|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_5|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_6|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_7|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_8|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_LAST|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_LEFT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_MIDDLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_BUTTON_RIGHT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_MOUSE_PASSTHROUGH|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_NATIVE_CONTEXT_API|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_NOT_ALLOWED_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_NOT_INITIALIZED|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_NO_API|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_NO_CURRENT_CONTEXT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_NO_ERROR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_NO_RESET_NOTIFICATION|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_NO_ROBUSTNESS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_NO_WINDOW_CONTEXT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_OPENGL_ANY_PROFILE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_OPENGL_API|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_OPENGL_COMPAT_PROFILE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_OPENGL_CORE_PROFILE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_OPENGL_DEBUG_CONTEXT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_OPENGL_ES_API|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_OPENGL_FORWARD_COMPAT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_OPENGL_PROFILE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_OSMESA_CONTEXT_API|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_OUT_OF_MEMORY|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_PLATFORM|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_PLATFORM_COCOA|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_PLATFORM_ERROR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_PLATFORM_NULL|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_PLATFORM_UNAVAILABLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_PLATFORM_WAYLAND|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_PLATFORM_WIN32|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_PLATFORM_X11|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_POINTING_HAND_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_POSITION_X|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_POSITION_Y|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_PRESS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RAW_MOUSE_MOTION|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RED_BITS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_REFRESH_RATE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RELEASE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RELEASE_BEHAVIOR_FLUSH|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RELEASE_BEHAVIOR_NONE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_REPEAT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RESIZABLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RESIZE_ALL_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RESIZE_EW_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RESIZE_NESW_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RESIZE_NS_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_RESIZE_NWSE_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_SAMPLES|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_SCALE_FRAMEBUFFER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_SCALE_TO_MONITOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_SCROLL_BEGIN|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_SCROLL_END|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_SCROLL_MOMENTUM|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_SCROLL_PRECISE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_SRGB_CAPABLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_STENCIL_BITS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_STEREO|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_STICKY_KEYS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_STICKY_MOUSE_BUTTONS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_TRANSPARENT_FRAMEBUFFER|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_TRUE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_UNLIMITED_MOUSE_BUTTONS|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_VERSION_MAJOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_VERSION_MINOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_VERSION_REVISION|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_VERSION_UNAVAILABLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_VISIBLE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_VRESIZE_CURSOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_WAYLAND_APP_ID|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_WAYLAND_DISABLE_LIBDECOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_WAYLAND_LIBDECOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_WAYLAND_PREFER_LIBDECOR|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_WIN32_KEYBOARD_MENU|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_WIN32_SHOWDEFAULT|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_X11_CLASS_NAME|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_X11_INSTANCE_NAME|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.Constants|Int32 GLFW_X11_XCB_VULKAN_SURFACE|public const|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|Glfw.PInvoke|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwCursor CreateCursor(GlfwImage* image, Int32 xHot, Int32 yHot)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwCursor CreateStandardCursor(Int32 shape)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwWindowHandle* CreateWindow(Int32 width, Int32 height, String title, GlfwMonitor monitor, GlfwWindowHandle* share)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 CreateWindowSurface(IntPtr instance, GlfwWindow window, Void* allocator, UInt64* surface)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void DefaultWindowHints()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void DestroyCursor(GlfwCursor cursor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void DestroyWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 ExtensionSupported(String extension)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void FocusWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetClipboardString(GlfwWindowHandle* window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|UInt32 GetCocoaMonitor(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetCocoaView(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetCocoaWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwWindowHandle* GetCurrentContext()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetCursorPos(GlfwWindow window, out Double xPos, out Double yPos)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetEGLConfig(GlfwWindow window, out IntPtr config)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetEGLContext(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetEGLDisplay()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetEGLSurface(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetError(out String description)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetFramebufferSize(GlfwWindow window, out Int32 width, out Int32 height)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetGLXContext(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetGLXFBConfig(GlfwWindow window, out IntPtr config)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|UInt64 GetGLXWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetGamepadName(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetGamepadState(Int32 joystickId, out GlfwGamepadState state)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwGammaRamp* GetGammaRamp(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetInputMode(GlfwWindow window, Int32 mode)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetInstanceProcAddress(IntPtr instance, String procName)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Single* GetJoystickAxes(Int32 joystickId, out Int32 count)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Byte* GetJoystickButtons(Int32 joystickId, out Int32 count)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetJoystickGuid(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Byte* GetJoystickHats(Int32 joystickId, out Int32 count)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetJoystickName(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void* GetJoystickUserPointer(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetKey(GlfwWindow window, Int32 key)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetKeyName(Int32 key, Int32 scancode)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetKeyScanCode(Int32 key)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetMonitorContentScale(GlfwMonitor monitor, out Single xScale, out Single yScale)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetMonitorName(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetMonitorPhysicalSize(GlfwMonitor monitor, out Int32 widthMillimeters, out Int32 heightMillimeters)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetMonitorPos(GlfwMonitor monitor, out Int32 xPos, out Int32 yPos)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void* GetMonitorUserPointer(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetMonitorWorkArea(GlfwMonitor monitor, out Int32 xPos, out Int32 yPos, out Int32 width, out Int32 height)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwMonitor* GetMonitors(out Int32 count)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetMouseButton(GlfwWindow window, Int32 button)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetNSGLContext(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetOSMesaColorBuffer(GlfwWindow window, out Int32 width, out Int32 height, out Int32 format, out Void* buffer)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetOSMesaContext(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetOSMesaDepthBuffer(GlfwWindow window, out Int32 width, out Int32 height, out Int32 bytesPerValue, out Void* buffer)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetPhysicalDevicePresentationSupport(IntPtr instance, IntPtr device, UInt32 queuefamily)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetPlatform()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwMonitor GetPrimaryMonitor()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetProcAddress(Byte* procName)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Byte** GetRequiredInstanceExtensions(out UInt32 count)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Double GetTime()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|UInt64 GetTimerFrequency()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|UInt64 GetTimerValue()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetVersion(out Int32 major, out Int32 minor, out Int32 revision)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetVersionString()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwVidMode* GetVideoMode(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwVidMode* GetVideoModes(GlfwMonitor monitor, out Int32 count)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetWGLContext(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetWaylandDisplay()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetWaylandMonitor(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetWaylandWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetWin32Adapter(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetWin32Monitor(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetWin32Window(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 GetWindowAttrib(GlfwWindow window, Int32 attrib)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetWindowContentScale(GlfwWindow window, out Single xScale, out Single yScale)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetWindowFrameSize(GlfwWindow window, out Int32 left, out Int32 top, out Int32 right, out Int32 bottom)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwMonitor GetWindowMonitor(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Single GetWindowOpacity(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetWindowPos(GlfwWindow window, out Int32 xPos, out Int32 yPos)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void GetWindowSize(GlfwWindow window, out Int32 width, out Int32 height)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetWindowTitle(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void* GetWindowUserPointer(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|UInt64 GetX11Adapter(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|IntPtr GetX11Display()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|UInt64 GetX11Monitor(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|String GetX11SelectionString()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|UInt64 GetX11Window(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void HideWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void IconifyWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 Init()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void InitAllocator(GlfwAllocator* allocator)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void InitHint(Int32 hint, Int32 value)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void InitVulkanLoader(IntPtr loader)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 JoystickIsGamepad(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 JoystickPresent(Int32 joystickId)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void MakeContextCurrent(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void MaximizeWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 PlatformSupported(Int32 platform)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void PollEvents()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void PostEmptyEvent()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 RawMouseMotionSupported()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void RequestWindowAttention(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void RestoreWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwCharUnmanagedCallback SetCharCallback(GlfwWindow window, GlfwCharUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwCharModsUnmanagedCallback SetCharModsCallback(GlfwWindow window, GlfwCharModsUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetClipboardString(GlfwWindowHandle* window, String string)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetCursor(GlfwWindow window, GlfwCursor cursor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwCursorEnterUnmanagedCallback SetCursorEnterCallback(GlfwWindow window, GlfwCursorEnterUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetCursorPos(GlfwWindow window, Double xPos, Double yPos)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwCursorPosUnmanagedCallback SetCursorPosCallback(GlfwWindow window, GlfwCursorPosUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwDropUnmanagedCallback SetDropCallback(GlfwWindow window, GlfwDropUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwErrorUnmanagedCallback SetErrorCallback(GlfwErrorUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwFramebufferSizeUnmanagedCallback SetFramebufferSizeCallback(GlfwWindow window, GlfwFramebufferSizeUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetGamma(GlfwMonitor monitor, Single gamma)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetGammaRamp(GlfwMonitor monitor, GlfwGammaRamp* ramp)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetInputMode(GlfwWindow window, Int32 mode, Int32 value)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwJoystickUnmanagedCallback SetJoystickCallback(GlfwJoystickUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetJoystickUserPointer(Int32 joystickId, Void* pointer)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwKeyUnmanagedCallback SetKeyCallback(GlfwWindow window, GlfwKeyUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwMonitorUnmanagedCallback SetMonitorCallback(GlfwMonitorUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetMonitorUserPointer(GlfwMonitor monitor, Void* pointer)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwMouseButtonUnmanagedCallback SetMouseButtonCallback(GlfwWindow window, GlfwMouseButtonUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwScrollUnmanagedCallback SetScrollCallback(GlfwWindow window, GlfwScrollUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwScrollDetailUnmanagedCallback SetScrollDetailCallback(GlfwWindow window, GlfwScrollDetailUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetTime(Double time)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwTrackpadRotateUnmanagedCallback SetTrackpadRotateCallback(GlfwWindow window, GlfwTrackpadRotateUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwTrackpadZoomUnmanagedCallback SetTrackpadZoomCallback(GlfwWindow window, GlfwTrackpadZoomUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowAspectRatio(GlfwWindow window, Int32 numerator, Int32 denominator)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowAttrib(GlfwWindow window, Int32 attrib, Int32 value)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwWindowCloseUnmanagedCallback SetWindowCloseCallback(GlfwWindow window, GlfwWindowCloseUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwWindowContentScaleUnmanagedCallback SetWindowContentScaleCallback(GlfwWindow window, GlfwWindowContentScaleUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwWindowFocusUnmanagedCallback SetWindowFocusCallback(GlfwWindow window, GlfwWindowFocusUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowIcon(GlfwWindow window, Int32 count, GlfwImage* images)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwWindowIconifyUnmanagedCallback SetWindowIconifyCallback(GlfwWindow window, GlfwWindowIconifyUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwWindowMaximizeUnmanagedCallback SetWindowMaximizeCallback(GlfwWindow window, GlfwWindowMaximizeUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowMonitor(GlfwWindow window, GlfwMonitor monitor, Int32 xPos, Int32 yPos, Int32 width, Int32 height, Int32 refreshRate)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowOpacity(GlfwWindow window, Single opacity)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowPos(GlfwWindow window, Int32 xPos, Int32 yPos)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwWindowPosUnmanagedCallback SetWindowPosCallback(GlfwWindow window, GlfwWindowPosUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwWindowRefreshUnmanagedCallback SetWindowRefreshCallback(GlfwWindow window, GlfwWindowRefreshUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowShouldClose(GlfwWindow window, Int32 value)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowSize(GlfwWindow window, Int32 width, Int32 height)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|GlfwWindowSizeUnmanagedCallback SetWindowSizeCallback(GlfwWindow window, GlfwWindowSizeUnmanagedCallback callback)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowSizeLimits(GlfwWindow window, Int32 minWidth, Int32 minHeight, Int32 maxWidth, Int32 maxHeight)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowTitle(GlfwWindow window, String title)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetWindowUserPointer(GlfwWindow window, Void* pointer)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SetX11SelectionString(String string)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void ShowWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SwapBuffers(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void SwapInterval(Int32 interval)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void Terminate()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 UpdateGamepadMappings(String string)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 VulkanSupported()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void WaitEvents()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void WaitEventsTimeout(Double timeout)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void WindowHint(Int32 hint, Int32 value)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Void WindowHintString(Int32 hint, String value)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|Glfw.PInvoke|Int32 WindowShouldClose(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|Glfw.VersionInfo|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.VersionInfo|Int32 Major|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.VersionInfo|Int32 Minor|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|Glfw.VersionInfo|Int32 Revision|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwAllocateUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwAllocateUnmanagedCallback|GlfwAllocateUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwAllocateUnmanagedCallback|IAsyncResult BeginInvoke(UInt64 size, Void* user, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwAllocateUnmanagedCallback|Void* EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwAllocateUnmanagedCallback|Void* Invoke(UInt64 size, Void* user)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwAllocator|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwAllocator|IntPtr AllocateCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwAllocator|IntPtr DeallocateCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwAllocator|IntPtr ReallocateCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwAllocator|Void* User|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwButtonAction|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwButtonAction|GlfwButtonAction Press = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwButtonAction|GlfwButtonAction Release = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwCharCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwCharCallback|GlfwCharCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharCallback|IAsyncResult BeginInvoke(GlfwWindow window, UInt32 codepoint, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharCallback|Void Invoke(GlfwWindow window, UInt32 codepoint)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwCharModsCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwCharModsCallback|GlfwCharModsCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharModsCallback|IAsyncResult BeginInvoke(GlfwWindow window, UInt32 codepoint, GlfwModifier mods, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharModsCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharModsCallback|Void Invoke(GlfwWindow window, UInt32 codepoint, GlfwModifier mods)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwCharModsUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwCharModsUnmanagedCallback|GlfwCharModsUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharModsUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, UInt32 codePoint, Int32 mods, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharModsUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharModsUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, UInt32 codePoint, Int32 mods)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwCharUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwCharUnmanagedCallback|GlfwCharUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, UInt32 codePoint, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCharUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, UInt32 codePoint)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwContextAttribute|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute ClientApi = 139265|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute CreationApi = 139275|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute NoError = 139274|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute OpenGlDebugContext = 139271|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute OpenGlForwardCompat = 139270|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute OpenGlProfile = 139272|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute ReleaseBehavior = 139273|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute Revision = 139268|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute Robustness = 139269|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute VersionMajor = 139266|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwContextAttribute|GlfwContextAttribute VersionMinor = 139267|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwCursor|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursor|Void Dispose()|public sealed|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursor|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwCursor|IntPtr NativeHandle|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwCursor.CreateInfo|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwCursor.CreateInfo|int2 Hot|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwCursor.CreateInfo|GlfwImage Image|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwCursorEnterCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwCursorEnterCallback|GlfwCursorEnterCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorEnterCallback|IAsyncResult BeginInvoke(GlfwWindow window, Boolean entered, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorEnterCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorEnterCallback|Void Invoke(GlfwWindow window, Boolean entered)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwCursorEnterUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwCursorEnterUnmanagedCallback|GlfwCursorEnterUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorEnterUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Int32 entered, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorEnterUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorEnterUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Int32 entered)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwCursorHandle|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwCursorMode|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwCursorMode|GlfwCursorMode Captured = 212996|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwCursorMode|GlfwCursorMode Disabled = 212995|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwCursorMode|GlfwCursorMode Hidden = 212994|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwCursorMode|GlfwCursorMode Normal = 212993|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwCursorPosCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwCursorPosCallback|GlfwCursorPosCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorPosCallback|IAsyncResult BeginInvoke(GlfwWindow window, double2 pos, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorPosCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorPosCallback|Void Invoke(GlfwWindow window, double2 pos)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwCursorPosUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwCursorPosUnmanagedCallback|GlfwCursorPosUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorPosUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Double xPos, Double yPos, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorPosUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwCursorPosUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Double xPos, Double yPos)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwDeallocateUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwDeallocateUnmanagedCallback|GlfwDeallocateUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwDeallocateUnmanagedCallback|IAsyncResult BeginInvoke(Void* block, Void* user, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwDeallocateUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwDeallocateUnmanagedCallback|Void Invoke(Void* block, Void* user)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwDropCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwDropCallback|GlfwDropCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwDropCallback|IAsyncResult BeginInvoke(GlfwWindow window, Int32 count, String[] paths, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwDropCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwDropCallback|Void Invoke(GlfwWindow window, Int32 count, String[] paths)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwDropUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwDropUnmanagedCallback|GlfwDropUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwDropUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Int32 pathCount, Byte** paths, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwDropUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwDropUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Int32 pathCount, Byte** paths)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwErrorCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwErrorCallback|GlfwErrorCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwErrorCallback|IAsyncResult BeginInvoke(GlfwErrorCode inError, String inDescription, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwErrorCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwErrorCallback|Void Invoke(GlfwErrorCode inError, String inDescription)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwErrorCode|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode ApiUnavailable = 65542|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode CursorUnavailable = 65547|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode FeatureUnavailable = 65548|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode FeatureUnimplemented = 65549|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode FormatUnavailable = 65545|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode InvalidEnum = 65539|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode InvalidValue = 65540|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode NoCurrentContext = 65538|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode NoError = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode NoWindowContext = 65546|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode NotInitialized = 65537|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode OutOfMemory = 65541|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode PlatformError = 65544|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode PlatformUnavailable = 65550|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwErrorCode|GlfwErrorCode VersionUnavailable = 65543|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwErrorUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwErrorUnmanagedCallback|GlfwErrorUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwErrorUnmanagedCallback|IAsyncResult BeginInvoke(Int32 errorCode, Byte* description, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwErrorUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwErrorUnmanagedCallback|Void Invoke(Int32 errorCode, Byte* description)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwFocusEvent|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwFocusEvent|GlfwFocusEvent GainFocus = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwFocusEvent|GlfwFocusEvent LostFocus = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwFramebufferSizeCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwFramebufferSizeCallback|GlfwFramebufferSizeCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwFramebufferSizeCallback|IAsyncResult BeginInvoke(GlfwWindow window, int2 size, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwFramebufferSizeCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwFramebufferSizeCallback|Void Invoke(GlfwWindow window, int2 size)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwFramebufferSizeUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwFramebufferSizeUnmanagedCallback|GlfwFramebufferSizeUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwFramebufferSizeUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Int32 width, Int32 height, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwFramebufferSizeUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwFramebufferSizeUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Int32 width, Int32 height)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwGamepadAxis|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadAxis|GlfwGamepadAxis Last = 5|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadAxis|GlfwGamepadAxis LeftTrigger = 4|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadAxis|GlfwGamepadAxis LeftX = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadAxis|GlfwGamepadAxis LeftY = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadAxis|GlfwGamepadAxis RightTrigger = 5|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadAxis|GlfwGamepadAxis RightX = 2|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadAxis|GlfwGamepadAxis RightY = 3|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwGamepadButton|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton A = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton B = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton Back = 6|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton Circle = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton Cross = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton DpadDown = 13|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton DpadLeft = 14|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton DpadRight = 12|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton DpadUp = 11|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton Guide = 8|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton Last = 14|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton LeftBumper = 4|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton LeftThumb = 9|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton RightBumper = 5|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton RightThumb = 10|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton Square = 2|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton Start = 7|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton Triangle = 3|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton X = 2|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwGamepadButton|GlfwGamepadButton Y = 3|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwGamepadState|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwGamepadState|GlfwGamepadState.<Axes>e__FixedBuffer Axes|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwGamepadState|GlfwGamepadState.<Buttons>e__FixedBuffer Buttons|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwGamepadState.<Axes>e__FixedBuffer|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwGamepadState.<Axes>e__FixedBuffer|Single FixedElementField|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwGamepadState.<Buttons>e__FixedBuffer|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwGamepadState.<Buttons>e__FixedBuffer|Byte FixedElementField|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwGammaRamp|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwGammaRamp|UInt16* Blue|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwGammaRamp|UInt16* Green|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwGammaRamp|UInt16* Red|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwGammaRamp|UInt32 Size|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwGammaRampView|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwGammaRampView|GlfwGammaRampView(ReadOnlySpan<UInt16> red, ReadOnlySpan<UInt16> green, ReadOnlySpan<UInt16> blue)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwGammaRampView|ReadOnlySpan<UInt16> Blue|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwGammaRampView|ReadOnlySpan<UInt16> Green|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwGammaRampView|Boolean IsEmpty|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwGammaRampView|ReadOnlySpan<UInt16> Red|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwGammaRampView|Int32 Size|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwIconifyEvent|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwIconifyEvent|GlfwIconifyEvent Iconified = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwIconifyEvent|GlfwIconifyEvent Restored = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwImage|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwImage|Int32 Height|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwImage|Byte* Pixels|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwImage|Int32 Width|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwInitHint|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInitHint|GlfwInitHint CocoaChdirResources = 331777|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInitHint|GlfwInitHint CocoaMenubar = 331778|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInitHint|GlfwInitHint JoystickHatButtons = 327681|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInitHint|GlfwInitHint Platform = 327683|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInitHint|GlfwInitHint WaylandLibdecor = 339969|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwInputMode|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInputMode|GlfwInputMode Cursor = 208897|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInputMode|GlfwInputMode LockKeyMods = 208900|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInputMode|GlfwInputMode RawMouseMotion = 208901|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInputMode|GlfwInputMode StickyKeys = 208898|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInputMode|GlfwInputMode StickyMouseButtons = 208899|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwInputMode|GlfwInputMode UnlimitedMouseButtons = 208902|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwJoystickCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwJoystickCallback|GlfwJoystickCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwJoystickCallback|IAsyncResult BeginInvoke(Int32 inJoystickId, GlfwJoystickEvent inEvent, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwJoystickCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwJoystickCallback|Void Invoke(Int32 inJoystickId, GlfwJoystickEvent inEvent)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwJoystickEvent|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickEvent|GlfwJoystickEvent Connected = 262145|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickEvent|GlfwJoystickEvent Disconnected = 262146|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwJoystickHat|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickHat|GlfwJoystickHat Centered = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickHat|GlfwJoystickHat Down = 4|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickHat|GlfwJoystickHat Left = 8|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickHat|GlfwJoystickHat LeftDown = 12|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickHat|GlfwJoystickHat LeftUp = 9|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickHat|GlfwJoystickHat Right = 2|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickHat|GlfwJoystickHat RightDown = 6|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickHat|GlfwJoystickHat RightUp = 3|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwJoystickHat|GlfwJoystickHat Up = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwJoystickUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwJoystickUnmanagedCallback|GlfwJoystickUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwJoystickUnmanagedCallback|IAsyncResult BeginInvoke(Int32 joystickId, Int32 event, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwJoystickUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwJoystickUnmanagedCallback|Void Invoke(Int32 joystickId, Int32 event)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwKey|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey A = 65|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Apostrophe = 39|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey B = 66|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Backslash = 92|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Backspace = 259|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey C = 67|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey CapsLock = 280|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Comma = 44|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey D = 68|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Delete = 261|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Down = 264|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey E = 69|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey End = 269|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Enter = 257|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Equal = 61|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Escape = 256|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F = 70|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F1 = 290|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F10 = 299|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F11 = 300|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F12 = 301|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F13 = 302|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F14 = 303|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F15 = 304|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F16 = 305|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F17 = 306|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F18 = 307|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F19 = 308|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F2 = 291|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F20 = 309|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F21 = 310|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F22 = 311|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F23 = 312|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F24 = 313|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F25 = 314|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F3 = 292|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F4 = 293|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F5 = 294|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F6 = 295|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F7 = 296|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F8 = 297|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey F9 = 298|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey G = 71|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey GraveAccent = 96|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey H = 72|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Home = 268|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey I = 73|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Insert = 260|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey J = 74|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey K = 75|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Kp0 = 320|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Kp1 = 321|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Kp2 = 322|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Kp3 = 323|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Kp4 = 324|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Kp5 = 325|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Kp6 = 326|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Kp7 = 327|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Kp8 = 328|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Kp9 = 329|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey KpAdd = 334|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey KpDecimal = 330|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey KpDivide = 331|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey KpEnter = 335|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey KpEqual = 336|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey KpMultiply = 332|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey KpSubtract = 333|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey L = 76|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Last = 348|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Left = 263|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey LeftAlt = 342|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey LeftBracket = 91|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey LeftControl = 341|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey LeftShift = 340|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey LeftSuper = 343|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey M = 77|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Menu = 348|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Minus = 45|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey N = 78|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey NumLock = 282|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Number0 = 48|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Number1 = 49|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Number2 = 50|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Number3 = 51|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Number4 = 52|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Number5 = 53|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Number6 = 54|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Number7 = 55|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Number8 = 56|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Number9 = 57|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey O = 79|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey P = 80|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey PageDown = 267|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey PageUp = 266|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Pause = 284|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Period = 46|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey PrintScreen = 283|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Q = 81|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey R = 82|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Right = 262|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey RightAlt = 346|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey RightBracket = 93|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey RightControl = 345|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey RightShift = 344|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey RightSuper = 347|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey S = 83|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey ScrollLock = 281|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Semicolon = 59|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Slash = 47|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Space = 32|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey T = 84|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Tab = 258|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey U = 85|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Unknown = -1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Up = 265|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey V = 86|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey W = 87|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey World1 = 161|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey World2 = 162|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey X = 88|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Y = 89|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKey|GlfwKey Z = 90|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwKeyAction|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKeyAction|GlfwKeyAction Press = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKeyAction|GlfwKeyAction Release = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwKeyAction|GlfwKeyAction Repeat = 2|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwKeyCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwKeyCallback|GlfwKeyCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwKeyCallback|IAsyncResult BeginInvoke(GlfwWindow window, GlfwKey key, Int32 scancode, GlfwKeyAction action, GlfwModifier mods, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwKeyCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwKeyCallback|Void Invoke(GlfwWindow window, GlfwKey key, Int32 scancode, GlfwKeyAction action, GlfwModifier mods)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwKeyUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwKeyUnmanagedCallback|GlfwKeyUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwKeyUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Int32 key, Int32 scancode, Int32 action, Int32 mods, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwKeyUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwKeyUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Int32 key, Int32 scancode, Int32 action, Int32 mods)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwMaximizeEvent|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMaximizeEvent|GlfwMaximizeEvent Maximised = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMaximizeEvent|GlfwMaximizeEvent Restored = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwModifier|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwModifier|GlfwModifier Alt = 4|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwModifier|GlfwModifier CapsLock = 16|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwModifier|GlfwModifier Control = 2|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwModifier|GlfwModifier NumLock = 32|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwModifier|GlfwModifier Shift = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwModifier|GlfwModifier Super = 8|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwMonitor|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMonitor|Void GetMonitorWorkArea(out int2 pos, out int2 size)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMonitor|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMonitor|Void SetGamma(Single gamma)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwMonitor|float2 ContentScale|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwMonitor|GlfwGammaRampView GammaRamp|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwMonitor|String Name|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwMonitor|IntPtr NativeHandle|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwMonitor|int2 PhysicalSize|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwMonitor|int2 Position|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwMonitor|int2 Size|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwMonitor|Void* UserPointer|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwMonitor|GlfwVidMode VideoMode|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwMonitor|ReadOnlySpan<GlfwVidMode> VideoModes|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwMonitor|GlfwMonitor Null|public readonly|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwMonitorCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwMonitorCallback|GlfwMonitorCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMonitorCallback|IAsyncResult BeginInvoke(GlfwMonitor monitor, GlfwMonitorEvent eventType, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMonitorCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMonitorCallback|Void Invoke(GlfwMonitor monitor, GlfwMonitorEvent eventType)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwMonitorEvent|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMonitorEvent|GlfwMonitorEvent Connected = 262145|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMonitorEvent|GlfwMonitorEvent Disconnected = 262146|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwMonitorHandle|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwMonitorUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwMonitorUnmanagedCallback|GlfwMonitorUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMonitorUnmanagedCallback|IAsyncResult BeginInvoke(GlfwMonitorHandle* monitor, Int32 event, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMonitorUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMonitorUnmanagedCallback|Void Invoke(GlfwMonitorHandle* monitor, Int32 event)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwMouseButton|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Last = 7|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Left = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Middle = 2|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Number1 = 0|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Number2 = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Number3 = 2|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Number4 = 3|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Number5 = 4|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Number6 = 5|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Number7 = 6|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Number8 = 7|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwMouseButton|GlfwMouseButton Right = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwMouseButtonCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwMouseButtonCallback|GlfwMouseButtonCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMouseButtonCallback|IAsyncResult BeginInvoke(GlfwWindow window, GlfwMouseButton button, GlfwButtonAction action, GlfwModifier mods, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMouseButtonCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMouseButtonCallback|Void Invoke(GlfwWindow window, GlfwMouseButton button, GlfwButtonAction action, GlfwModifier mods)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwMouseButtonUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwMouseButtonUnmanagedCallback|GlfwMouseButtonUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMouseButtonUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Int32 button, Int32 action, Int32 mods, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMouseButtonUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwMouseButtonUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Int32 button, Int32 action, Int32 mods)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwPlatform|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwPlatform|GlfwPlatform Cocoa = 393218|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwPlatform|GlfwPlatform Null = 393221|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwPlatform|GlfwPlatform Wayland = 393219|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwPlatform|GlfwPlatform Win32 = 393217|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwPlatform|GlfwPlatform X11 = 393220|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwReallocateUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwReallocateUnmanagedCallback|GlfwReallocateUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwReallocateUnmanagedCallback|IAsyncResult BeginInvoke(Void* block, UInt64 size, Void* user, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwReallocateUnmanagedCallback|Void* EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwReallocateUnmanagedCallback|Void* Invoke(Void* block, UInt64 size, Void* user)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwScrollCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwScrollCallback|GlfwScrollCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollCallback|IAsyncResult BeginInvoke(GlfwWindow window, double2 offset, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollCallback|Void Invoke(GlfwWindow window, double2 offset)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwScrollDetailCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwScrollDetailCallback|GlfwScrollDetailCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollDetailCallback|IAsyncResult BeginInvoke(GlfwWindow window, double2 offset, GlfwScrollFlags flags, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollDetailCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollDetailCallback|Void Invoke(GlfwWindow window, double2 offset, GlfwScrollFlags flags)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwScrollDetailUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwScrollDetailUnmanagedCallback|GlfwScrollDetailUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollDetailUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Double xOffset, Double yOffset, Int32 flags, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollDetailUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollDetailUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Double xOffset, Double yOffset, Int32 flags)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwScrollFlags|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwScrollFlags|GlfwScrollFlags Begin = 2|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwScrollFlags|GlfwScrollFlags End = 4|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwScrollFlags|GlfwScrollFlags Momentum = 8|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwScrollFlags|GlfwScrollFlags Precise = 1|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwScrollUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwScrollUnmanagedCallback|GlfwScrollUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Double xOffset, Double yOffset, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwScrollUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Double xOffset, Double yOffset)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwStandardCursor|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor Arrow = 221185|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor Crosshair = 221187|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor HResize = 221189|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor Hand = 221188|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor IBeam = 221186|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor NotAllowed = 221194|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor PointingHand = 221188|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor ResizeAll = 221193|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor ResizeEw = 221189|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor ResizeNesw = 221192|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor ResizeNs = 221190|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor ResizeNwse = 221191|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwStandardCursor|GlfwStandardCursor VResize = 221190|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwTrackpadRotateCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwTrackpadRotateCallback|GlfwTrackpadRotateCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadRotateCallback|IAsyncResult BeginInvoke(GlfwWindow window, Double angle, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadRotateCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadRotateCallback|Void Invoke(GlfwWindow window, Double angle)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwTrackpadRotateUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwTrackpadRotateUnmanagedCallback|GlfwTrackpadRotateUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadRotateUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Double angle, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadRotateUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadRotateUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Double angle)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwTrackpadZoomCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwTrackpadZoomCallback|GlfwTrackpadZoomCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadZoomCallback|IAsyncResult BeginInvoke(GlfwWindow window, Double scale, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadZoomCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadZoomCallback|Void Invoke(GlfwWindow window, Double scale)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwTrackpadZoomUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwTrackpadZoomUnmanagedCallback|GlfwTrackpadZoomUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadZoomUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Double scale, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadZoomUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwTrackpadZoomUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Double scale)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwVidMode|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwVidMode|Int32 BlueBits|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwVidMode|Int32 GreenBits|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwVidMode|Int32 Height|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwVidMode|Int32 RedBits|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwVidMode|Int32 RefreshRate|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwVidMode|Int32 Width|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindow|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void CenterToMonitor(GlfwMonitor monitor)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void Dispose()|public sealed|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void Focus()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Int32 GetAttribute(GlfwContextAttribute attribute)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Int32 GetAttribute(GlfwWindowAttribute attribute)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Int32 GetInputMode(GlfwInputMode mode)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|GlfwKeyAction GetKey(GlfwKey key)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|GlfwButtonAction GetMouseButton(GlfwMouseButton button)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void GetWindowFrameSize(out Int32 left, out Int32 top, out Int32 right, out Int32 bottom)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void Iconify()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void MakeContextCurrent()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void Maximize()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void Refresh()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void RequestAttention()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void Restore()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void SetAttribute(GlfwWindowAttribute attrib, Int32 value)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void SetCursor(GlfwCursor cursor)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void SetFullscreen(GlfwMonitor monitor, int2 size, Int32 refreshRate)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void SetIcon(Int32 count, GlfwImage image)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void SetInputMode(GlfwInputMode mode, Int32 value)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void SetSizeLimits(int2 minSize, int2 maxSize)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void SetWindowed(int2 pos, int2 size)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void SwapBuffers()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindow|Void WaitForWindow()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Single AspectRatio|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|float2 ContentScale|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|double2 CursorPos|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Double CursorX|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Double CursorY|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|int2 FramebufferSize|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Int32 Height|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Boolean IsFocused|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Boolean IsFullscreen|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Boolean IsIconified|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Boolean IsMaximised|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Boolean IsWindowed|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|GlfwMonitor Monitor|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|IntPtr NativeHandle|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Single Opacity|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|int2 Position|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Boolean ShouldClose|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|int2 Size|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|String Title|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Void* UserPointer|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Boolean Visible|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Int32 Width|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Int32 X|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|property|GlfwWindow|Int32 Y|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwCharCallback OnChar|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwCharModsCallback OnCharMods|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwWindowCloseCallback OnClose|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwWindowContentScaleCallback OnContentScale|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwCursorEnterCallback OnCursorEnter|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwCursorPosCallback OnCursorPos|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwDropCallback OnDrop|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwWindowFocusCallback OnFocus|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwFramebufferSizeCallback OnFramebufferSize|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwWindowIconifyCallback OnIconify|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwKeyCallback OnKey|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwWindowMaximizeCallback OnMaximize|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwMouseButtonCallback OnMouseButton|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwWindowPosCallback OnPosition|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwWindowRefreshCallback OnRefresh|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwScrollCallback OnScroll|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwScrollDetailCallback OnScrollDetail|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwWindowSizeCallback OnSize|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwTrackpadRotateCallback OnTrackpadRotate|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|event|GlfwWindow|GlfwTrackpadZoomCallback OnTrackpadZoom|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwWindow.CreateInfo|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwWindow.CreateInfo|GlfwMonitor Monitor|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwWindow.CreateInfo|GlfwWindow Share|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwWindow.CreateInfo|int2 Size|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|field|GlfwWindow.CreateInfo|String Title|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwWindowAttribute|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute AutoIconify = 131078|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute Decorated = 131077|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute Floating = 131079|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute FocusOnShow = 131084|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute Focused = 131073|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute Hovered = 131083|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute Iconified = 131074|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute Maximized = 131080|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute MousePassthrough = 131085|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute Resizable = 131075|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute TransparentFramebuffer = 131082|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowAttribute|GlfwWindowAttribute Visible = 131076|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowCloseCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowCloseCallback|GlfwWindowCloseCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowCloseCallback|IAsyncResult BeginInvoke(GlfwWindow window, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowCloseCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowCloseCallback|Void Invoke(GlfwWindow window)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowCloseUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowCloseUnmanagedCallback|GlfwWindowCloseUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowCloseUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowCloseUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowCloseUnmanagedCallback|Void Invoke(GlfwWindowHandle* window)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowContentScaleCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowContentScaleCallback|GlfwWindowContentScaleCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowContentScaleCallback|IAsyncResult BeginInvoke(GlfwWindow window, float2 scale, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowContentScaleCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowContentScaleCallback|Void Invoke(GlfwWindow window, float2 scale)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowContentScaleUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowContentScaleUnmanagedCallback|GlfwWindowContentScaleUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowContentScaleUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Single xScale, Single yScale, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowContentScaleUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowContentScaleUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Single xScale, Single yScale)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowFocusCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowFocusCallback|GlfwWindowFocusCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowFocusCallback|IAsyncResult BeginInvoke(GlfwWindow window, GlfwFocusEvent focusEvent, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowFocusCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowFocusCallback|Void Invoke(GlfwWindow window, GlfwFocusEvent focusEvent)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowFocusUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowFocusUnmanagedCallback|GlfwWindowFocusUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowFocusUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Int32 focused, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowFocusUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowFocusUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Int32 focused)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|struct|-|GlfwWindowHandle|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum|-|GlfwWindowHint|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint AccumAlphaBits = 135178|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint AccumBlueBits = 135177|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint AccumGreenBits = 135176|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint AccumRedBits = 135175|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint AlphaBits = 135172|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint AutoIconify = 131078|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint AuxBuffers = 135179|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint BlueBits = 135171|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint CenterCursor = 131081|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint ClientApi = 139265|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint CocoaFrameName = 143362|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint CocoaGraphicsSwitching = 143363|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint CocoaRetinaFramebuffer = 143361|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint ContextCreationApi = 139275|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint ContextNoError = 139274|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint ContextReleaseBehavior = 139273|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint ContextRobustness = 139269|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint ContextVersionMajor = 139266|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint ContextVersionMinor = 139267|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint Decorated = 131077|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint DepthBits = 135173|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint Doublebuffer = 135184|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint Floating = 131079|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint FocusOnShow = 131084|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint Focused = 131073|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint GreenBits = 135170|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint Maximized = 131080|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint MousePassthrough = 131085|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint OpenGlDebugContext = 139271|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint OpenGlForwardCompat = 139270|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint OpenGlProfile = 139272|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint PositionX = 131086|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint PositionY = 131087|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint RedBits = 135169|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint RefreshRate = 135183|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint Resizable = 131075|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint Samples = 135181|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint ScaleFramebuffer = 139277|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint ScaleToMonitor = 139276|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint SrgbCapable = 135182|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint StencilBits = 135174|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint Stereo = 135180|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint TransparentFramebuffer = 131082|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint Visible = 131076|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint X11ClassName = 147457|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|enum-member|GlfwWindowHint|GlfwWindowHint X11InstanceName = 147458|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowIconifyCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowIconifyCallback|GlfwWindowIconifyCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowIconifyCallback|IAsyncResult BeginInvoke(GlfwWindow window, GlfwIconifyEvent iconifyEvent, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowIconifyCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowIconifyCallback|Void Invoke(GlfwWindow window, GlfwIconifyEvent iconifyEvent)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowIconifyUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowIconifyUnmanagedCallback|GlfwWindowIconifyUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowIconifyUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Int32 iconified, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowIconifyUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowIconifyUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Int32 iconified)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowMaximizeCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowMaximizeCallback|GlfwWindowMaximizeCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowMaximizeCallback|IAsyncResult BeginInvoke(GlfwWindow window, GlfwMaximizeEvent maximizeEvent, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowMaximizeCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowMaximizeCallback|Void Invoke(GlfwWindow window, GlfwMaximizeEvent maximizeEvent)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowMaximizeUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowMaximizeUnmanagedCallback|GlfwWindowMaximizeUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowMaximizeUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Int32 maximized, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowMaximizeUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowMaximizeUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Int32 maximized)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowPosCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowPosCallback|GlfwWindowPosCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowPosCallback|IAsyncResult BeginInvoke(GlfwWindow window, int2 pos, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowPosCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowPosCallback|Void Invoke(GlfwWindow window, int2 pos)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowPosUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowPosUnmanagedCallback|GlfwWindowPosUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowPosUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Int32 xPos, Int32 yPos, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowPosUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowPosUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Int32 xPos, Int32 yPos)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowRefreshCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowRefreshCallback|GlfwWindowRefreshCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowRefreshCallback|IAsyncResult BeginInvoke(GlfwWindow window, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowRefreshCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowRefreshCallback|Void Invoke(GlfwWindow window)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowRefreshUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowRefreshUnmanagedCallback|GlfwWindowRefreshUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowRefreshUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowRefreshUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowRefreshUnmanagedCallback|Void Invoke(GlfwWindowHandle* window)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowSizeCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowSizeCallback|GlfwWindowSizeCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowSizeCallback|IAsyncResult BeginInvoke(GlfwWindow window, int2 size, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowSizeCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowSizeCallback|Void Invoke(GlfwWindow window, int2 size)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|class|-|GlfwWindowSizeUnmanagedCallback|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|constructor|GlfwWindowSizeUnmanagedCallback|GlfwWindowSizeUnmanagedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowSizeUnmanagedCallback|IAsyncResult BeginInvoke(GlfwWindowHandle* window, Int32 width, Int32 height, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowSizeUnmanagedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi|method|GlfwWindowSizeUnmanagedCallback|Void Invoke(GlfwWindowHandle* window, Int32 width, Int32 height)|public virtual|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.OSMesa|class|-|OSMesaExtensions|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.OSMesa|method|OSMesaExtensions|Boolean GetOSMesaColorBuffer(GlfwWindow window, out Int32 width, out Int32 height, out Int32 format, out Void* buffer)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.OSMesa|method|OSMesaExtensions|IntPtr GetOSMesaContext(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.OSMesa|method|OSMesaExtensions|Boolean GetOSMesaDepthBuffer(GlfwWindow window, out Int32 width, out Int32 height, out Int32 bytesPerValue, out Void* buffer)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.OSMesa|class|-|OSMesaExtensions.<G>$A58E484CD92852297933767E4892F964|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.OSMesa|method|OSMesaExtensions.<G>$A58E484CD92852297933767E4892F964|Boolean GetOSMesaColorBuffer(out Int32 width, out Int32 height, out Int32 format, out Void* buffer)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.OSMesa|method|OSMesaExtensions.<G>$A58E484CD92852297933767E4892F964|IntPtr GetOSMesaContext()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.OSMesa|method|OSMesaExtensions.<G>$A58E484CD92852297933767E4892F964|Boolean GetOSMesaDepthBuffer(out Int32 width, out Int32 height, out Int32 bytesPerValue, out Void* buffer)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.OSMesa|class|-|OSMesaExtensions.<G>$A58E484CD92852297933767E4892F964.<M>$FF29FDF4D87E38B6DDC822E4FB451899|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Wayland|class|-|WaylandExtensions|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Wayland|method|WaylandExtensions|IntPtr GetWaylandDisplay()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Wayland|method|WaylandExtensions|IntPtr GetWaylandMonitor(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Wayland|method|WaylandExtensions|IntPtr GetWaylandWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Wayland|class|-|WaylandExtensions.<G>$A58E484CD92852297933767E4892F964|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Wayland|method|WaylandExtensions.<G>$A58E484CD92852297933767E4892F964|IntPtr GetWaylandWindow()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Wayland|class|-|WaylandExtensions.<G>$A58E484CD92852297933767E4892F964.<M>$FF29FDF4D87E38B6DDC822E4FB451899|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Wayland|class|-|WaylandExtensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Wayland|method|WaylandExtensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E|IntPtr GetWaylandMonitor()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Wayland|class|-|WaylandExtensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E.<M>$F9B0F1A7F76EB2D7669E829AD63A227A|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|class|-|Win32Extensions|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|method|Win32Extensions|IntPtr GetWGLContext(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|method|Win32Extensions|String GetWin32Adapter(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|method|Win32Extensions|String GetWin32Monitor(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|method|Win32Extensions|IntPtr GetWin32Window(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|class|-|Win32Extensions.<G>$A58E484CD92852297933767E4892F964|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|method|Win32Extensions.<G>$A58E484CD92852297933767E4892F964|IntPtr GetWGLContext()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|method|Win32Extensions.<G>$A58E484CD92852297933767E4892F964|IntPtr GetWin32Window()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|class|-|Win32Extensions.<G>$A58E484CD92852297933767E4892F964.<M>$FF29FDF4D87E38B6DDC822E4FB451899|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|class|-|Win32Extensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|method|Win32Extensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E|String GetWin32Adapter()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|method|Win32Extensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E|String GetWin32Monitor()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.Win32|class|-|Win32Extensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E.<M>$F9B0F1A7F76EB2D7669E829AD63A227A|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|class|-|X11Extensions|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions|IntPtr GetGLXContext(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions|Boolean GetGLXFBConfig(GlfwWindow window, out IntPtr config)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions|UInt64 GetGLXWindow(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions|UInt64 GetX11Adapter(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions|IntPtr GetX11Display()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions|UInt64 GetX11Monitor(GlfwMonitor monitor)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions|String GetX11SelectionString()|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions|UInt64 GetX11Window(GlfwWindow window)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions|Void SetX11SelectionString(String string)|public static|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|class|-|X11Extensions.<G>$A58E484CD92852297933767E4892F964|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions.<G>$A58E484CD92852297933767E4892F964|IntPtr GetGLXContext()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions.<G>$A58E484CD92852297933767E4892F964|Boolean GetGLXFBConfig(out IntPtr config)|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions.<G>$A58E484CD92852297933767E4892F964|UInt64 GetGLXWindow()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions.<G>$A58E484CD92852297933767E4892F964|UInt64 GetX11Window()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|class|-|X11Extensions.<G>$A58E484CD92852297933767E4892F964.<M>$FF29FDF4D87E38B6DDC822E4FB451899|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|class|-|X11Extensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E|UInt64 GetX11Adapter()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|method|X11Extensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E|UInt64 GetX11Monitor()|public|Ahwoo.BRUTAL.Glfw@2026.10.5
+Brutal.GlfwApi.X11|class|-|X11Extensions.<G>$AC5F68124A779BC4FC2FB29FA41A427E.<M>$F9B0F1A7F76EB2D7669E829AD63A227A|public|Ahwoo.BRUTAL.Glfw@2026.10.5

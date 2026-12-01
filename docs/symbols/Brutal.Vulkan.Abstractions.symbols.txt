@@ -1,0 +1,714 @@
+Brutal.VulkanApi.Abstractions|struct|-|AllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|AllocationInfo|AllocationInfo(IAllocator Allocator, VkDeviceMemory Memory, ByteSize AllocSize, ByteSize AllocOffset, Int32 MemoryTypeIndex, IntPtr AllocHandle)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationInfo|Void Deconstruct(out IAllocator Allocator, out VkDeviceMemory Memory, out ByteSize AllocSize, out ByteSize AllocOffset, out Int32 MemoryTypeIndex, out IntPtr AllocHandle)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationInfo|Boolean Equals(AllocationInfo other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationInfo|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationInfo|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationInfo|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo|IntPtr AllocHandle|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo|ByteSize AllocOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo|ByteSize AllocSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo|IAllocator Allocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo|VkDeviceMemory Memory|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo|Int32 MemoryTypeIndex|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|AllocationInfo.CreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|AllocationInfo.CreateInfo|AllocationInfo.CreateInfo(MemoryPreference Preference, VkMemoryPropertyFlags RequiredProperties, VkMemoryPropertyFlags PreferredProperties, Single Priority, Ptr Next)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationInfo.CreateInfo|Void Deconstruct(out MemoryPreference Preference, out VkMemoryPropertyFlags RequiredProperties, out VkMemoryPropertyFlags PreferredProperties, out Single Priority, out Ptr Next)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationInfo.CreateInfo|Boolean Equals(AllocationInfo.CreateInfo other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationInfo.CreateInfo|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationInfo.CreateInfo|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationInfo.CreateInfo|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo.CreateInfo|VkMemoryAllocateFlags AllocateFlags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo.CreateInfo|Ptr Next|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo.CreateInfo|MemoryPreference Preference|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo.CreateInfo|VkMemoryPropertyFlags PreferredProperties|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo.CreateInfo|Single Priority|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationInfo.CreateInfo|VkMemoryPropertyFlags RequiredProperties|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|AllocationMapInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|AllocationMapInfo|AllocationMapInfo(AllocationInfo AllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo|Void Deconstruct(out AllocationInfo AllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo|Boolean Equals(AllocationMapInfo other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo|Boolean IsSubsetOf(AllocationMapInfo.MapKey other)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationMapInfo|AllocationInfo AllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationMapInfo|VkMemoryMapFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationMapInfo|MapRegion Region|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|AllocationMapInfo.MapKey|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|AllocationMapInfo.MapKey|AllocationMapInfo.MapKey(Ptr MapPtr, ByteSize MapSize, ByteSize MapOffset)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo.MapKey|Void Deconstruct(out Ptr MapPtr, out ByteSize MapSize, out ByteSize MapOffset)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo.MapKey|Boolean Equals(AllocationMapInfo.MapKey other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo.MapKey|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo.MapKey|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|AllocationMapInfo.MapKey|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationMapInfo.MapKey|ByteSize MapOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationMapInfo.MapKey|Ptr MapPtr|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|AllocationMapInfo.MapKey|ByteSize MapSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|Atlas2DPartitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|Atlas2DPartitioner|Atlas2DPartitioner(ImageViewPartitionInfo backingPartition)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Atlas2DPartitioner|Void FreePartition(in ImageViewPartitionInfo inAllocation)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Atlas2DPartitioner|Void Reset(ImageViewPartitionInfo info)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Atlas2DPartitioner|Boolean TryCreatePartition(in ImageViewPartitionInfo.CreateInfo createInfo, out ImageViewPartitionInfo partition)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|Atlas2DPartitioner|Int32 AtlasSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|Atlas2DPartitioner|ImageViewPartitionInfo BackingPartition|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|Atlas2DPartitioner|Int32 Height|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|Atlas2DPartitioner|Int32 Width|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum|-|Behavior|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|Behavior|Behavior None = 0|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|Behavior|Behavior Normalize = 1|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|Behavior|Behavior Scale = 2|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|BinaryTreeBufferPartitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|BinaryTreeBufferPartitioner|BinaryTreeBufferPartitioner(BufferPartitionInfo backingPartition, ByteSize maxElementSize, ByteSize minElementSize)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner|Int32 Alloc(ByteSize size)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner|Void Cleanup()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner|Boolean Free(Int32 id)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner|Void FreePartition(in BufferPartitionInfo inAllocation)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner|BinaryTreeBufferPartitioner.Range GetRange(Int32 id)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner|Void Reset(BufferPartitionInfo info)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner|Boolean TryCreatePartition(BufferPartitionInfo.CreateInfo createInfo, out BufferPartitionInfo partition)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BinaryTreeBufferPartitioner|BufferPartitionInfo BackingPartition|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BinaryTreeBufferPartitioner|ByteSize Capacity|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BinaryTreeBufferPartitioner|Int32 Count|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BinaryTreeBufferPartitioner|ByteSize FreeSpace|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BinaryTreeBufferPartitioner|ByteSize MaxElementSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BinaryTreeBufferPartitioner|ByteSize MinElementSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|BinaryTreeBufferPartitioner.Range|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|BinaryTreeBufferPartitioner.Range|BinaryTreeBufferPartitioner.Range(ByteSize Offset, ByteSize Size)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner.Range|Void Deconstruct(out ByteSize Offset, out ByteSize Size)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner.Range|Boolean Equals(BinaryTreeBufferPartitioner.Range other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner.Range|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner.Range|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BinaryTreeBufferPartitioner.Range|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BinaryTreeBufferPartitioner.Range|ByteSize Offset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BinaryTreeBufferPartitioner.Range|ByteSize Size|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|BindBufferExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BindBufferExtensions|Void BindIndexBuffer<T>(CommandBuffer inCommandBuffer, T inBuffer, ByteSize inAdditionalOffset, VkIndexType inIndexType)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BindBufferExtensions|Void BindIndexBuffer<T>(CommandBuffer inCommandBuffer, T inBuffer, VkIndexType inIndexType)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BindBufferExtensions|Void BindVertexBuffer<T>(CommandBuffer inCommandBuffer, Int32 inBinding, T inBuffer, ByteSize inAdditionalOffset)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BindBufferExtensions|Void BindVertexBuffers<T>(CommandBuffer inCommandBuffer, Int32 inFirstBinding, Span<T> inBuffers)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BindBufferExtensions|Void BindVertexBuffers<T>(CommandBuffer inCommandBuffer, Int32 inFirstBinding, Span<T> inBuffers, Span<ByteSize> inAdditionalOffsets)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BindBufferExtensions|Void DrawIndirect<T>(CommandBuffer inCommandBuffer, T inBuffer, ByteSize inAdditionalOffset, ElementCount inDrawCount, ByteSize inStride)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BindBufferExtensions|Void DrawIndirect<T>(CommandBuffer inCommandBuffer, T inBuffer, ElementCount inDrawCount, ByteSize inStride)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|BufferAllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|BufferAllocationInfo|BufferAllocationInfo(VkBuffer VkBuffer, ByteSize BufferOffset, ByteSize BufferSize, VkBufferUsageFlags Usage, AllocationInfo AllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferAllocationInfo|Void Deconstruct(out VkBuffer VkBuffer, out ByteSize BufferOffset, out ByteSize BufferSize, out VkBufferUsageFlags Usage, out AllocationInfo AllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferAllocationInfo|Boolean Equals(BufferAllocationInfo other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferAllocationInfo|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferAllocationInfo|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferAllocationInfo|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferAllocationInfo|AllocationInfo AllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferAllocationInfo|ByteSize BufferOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferAllocationInfo|ByteSize BufferSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferAllocationInfo|VkBufferUsageFlags Usage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferAllocationInfo|VkBuffer VkBuffer|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|BufferEx|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|BufferEx|BufferEx(BufferAllocationInfo allocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferEx|BufferPartitionInfo AsPartition()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferEx|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferEx|VkDeviceAddress GetDeviceAddress()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferEx|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferEx|ByteSize BindOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferEx|ByteSize BufferSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferEx|VkBufferUsageFlags Usage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferEx|VkBuffer VkBuffer|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferEx|VkDeviceMemory VkDeviceMemory|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx|IBufferAllocator Allocator|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx|BufferAllocationInfo BufferAllocationInfo|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|BufferEx.CreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferEx.CreateInfo|Ptr AllocNext|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferEx.CreateInfo|AllocationInfo.CreateInfo AllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferEx.CreateInfo|VkBufferCreateInfo BufferCreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferEx.CreateInfo|Ptr BufferNext|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|VkMemoryAllocateFlags AllocFlags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|MemoryPreference AllocPreference|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|VkMemoryPropertyFlags AllocPreferredProperties|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|Single AllocPriority|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|VkMemoryPropertyFlags AllocRequiredProperties|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|VkBufferCreateFlags BufferFlags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|Int32 BufferQueueFamilyIndexCount|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|Int32* BufferQueueFamilyIndices|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|VkSharingMode BufferSharingMode|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|ByteSize BufferSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|VkBufferUsageFlags BufferUsage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|BufferEx.CreateInfo|String Name|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|BufferExExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferExExtensions|BufferEx CreateBuffer(IBufferAllocator allocator, BufferEx.CreateInfo createInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|BufferPartitionInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|BufferPartitionInfo|BufferPartitionInfo(IBufferPartitioner Partitioner, BufferAllocationInfo BufferInfo, ByteSize PartitionOffset, ByteSize PartitionSize)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo|Void Deconstruct(out IBufferPartitioner Partitioner, out BufferAllocationInfo BufferInfo, out ByteSize PartitionOffset, out ByteSize PartitionSize)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo|Boolean Equals(BufferPartitionInfo other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo|Void Free()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo|BufferPartitionInfo FullPartition(BufferAllocationInfo bufferAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferPartitionInfo|ByteSize BindOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferPartitionInfo|BufferAllocationInfo BufferInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferPartitionInfo|Boolean IsFullPartition|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferPartitionInfo|ByteSize MemoryOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferPartitionInfo|ByteSize PartitionOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferPartitionInfo|ByteSize PartitionSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferPartitionInfo|IBufferPartitioner Partitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferPartitionInfo|VkBuffer VkBuffer|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|BufferPartitionInfo.CreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|BufferPartitionInfo.CreateInfo|BufferPartitionInfo.CreateInfo(ByteSize Size)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo.CreateInfo|Void Deconstruct(out ByteSize Size)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo.CreateInfo|Boolean Equals(BufferPartitionInfo.CreateInfo other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo.CreateInfo|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo.CreateInfo|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionInfo.CreateInfo|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|BufferPartitionInfo.CreateInfo|ByteSize Size|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|BufferPartitionerExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionerExtensions|BufferPartitionInfo CreatePartition<T>(T partitioner, in BufferPartitionInfo.CreateInfo createInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|BufferPartitionerExtensions|Void Reset(IBufferPartitioner partitioner)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|ByteSizeExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ByteSizeExtensions|ByteSize AlignUp(ByteSize value, ByteSize alignment)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ByteSizeExtensions|Boolean IsAlignedTo(ByteSize value, ByteSize alignment)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|CommandBufferExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void Begin(CommandBuffer inCommandBuffer)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void Begin(CommandBuffer inCommandBuffer, VkCommandBufferUsageFlags usage)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void Begin(CommandBuffer inCommandBuffer, VkCommandBufferUsageFlags usage, VkCommandBufferInheritanceInfo inheritanceInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void BeginDebugLabel(CommandBuffer inCommandBuffer, in ReadOnlySpan<Byte> label, in float4 color)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void BeginDebugLabel(CommandBuffer inCommandBuffer, String inLabel, in float4 inColor)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void BindVertexBuffer(CommandBuffer inCommandBuffer, Int32 inBinding, VkBuffer inBuffer, ByteSize inOffset)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void CopyBuffer(CommandBuffer inCommandBuffer, VkBuffer inSrcBuffer, VkBuffer inDstBuffer, ByteSize inSize)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void CopyBuffer(CommandBuffer inCommandBuffer, VkBuffer inSrcBuffer, VkBuffer inDstBuffer, VkBufferCopy inRegion)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|DebugLabelScope DebugScope(CommandBuffer inCommandBuffer, String inLabel, in float4 inColor)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void EndDebugLabel(CommandBuffer inCommandBuffer)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void PushConstants<T>(CommandBuffer inCommandBuffer, VkPipelineLayout inLayout, VkShaderStageFlags inStageFlags, ByteSize inOffset, ReadOnlySpan<T> inData)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void PushConstants<T>(CommandBuffer inCommandBuffer, VkPipelineLayout inLayout, VkShaderStageFlags inStageFlags, ByteSize inOffset, T inData)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|CommandBufferExtensions|Void Reset(CommandBuffer inCommandBuffer)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|DebugLabelScope|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|DebugLabelScope|DebugLabelScope(CommandBuffer inCommandBuffer)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DebugLabelScope|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|DebugNameExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DebugNameExtensions|Void SetDebugName<T>(Device device, T handle, ReadOnlySpan<Byte> name)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DebugNameExtensions|Void SetDebugName<T>(Device device, T handle, String name)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|DescriptorPoolEx|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolEx|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolEx|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx|Device Device|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx|VkDescriptorPoolCreateFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx|VkDescriptorPool Handle|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx|Int32 MaxSets|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx|VkEmptyTable& PInvoke|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx|Int32 RemainingSets|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx|IntPtr VkHandle|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx|VkObjectType VkObjectType|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorPoolEx|Dictionary<VkDescriptorSet, DescriptorSetLayoutEx> MappedDescriptorSets|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorPoolEx|DescriptorPoolEx.PoolSize[] PoolSizes|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|DescriptorPoolEx.CreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx.CreateInfo|VkDescriptorPoolCreateInfo DescriptorPoolCreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorPoolEx.CreateInfo|VkDescriptorPoolCreateFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorPoolEx.CreateInfo|Int32 MaxSets|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorPoolEx.CreateInfo|Void* Next|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorPoolEx.CreateInfo|Span<VkDescriptorPoolSize> PoolSizes|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|DescriptorPoolEx.PoolSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|DescriptorPoolEx.PoolSize|DescriptorPoolEx.PoolSize(VkDescriptorType Type, Int32 InitialCount, Int32 RemainingCount)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolEx.PoolSize|Void Deconstruct(out VkDescriptorType Type, out Int32 InitialCount, out Int32 RemainingCount)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolEx.PoolSize|Boolean Equals(DescriptorPoolEx.PoolSize other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolEx.PoolSize|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolEx.PoolSize|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolEx.PoolSize|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx.PoolSize|Int32 InitialCount|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx.PoolSize|Int32 RemainingCount|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorPoolEx.PoolSize|VkDescriptorType Type|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|DescriptorPoolExExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolExExtensions|VkDescriptorSet AllocateDescriptorSet(Device inDevice, DescriptorPoolEx inDescriptorPool, DescriptorSetLayoutEx inDescriptorSetLayout)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolExExtensions|Void AllocateDescriptorSets(Device inDevice, DescriptorPoolEx inDescriptorPool, DescriptorSetLayoutEx inDescriptorSetLayout, Span<VkDescriptorSet> outDescriptorSets)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolExExtensions|Void AllocateDescriptorSets(Device inDevice, DescriptorPoolEx inDescriptorPool, Span<DescriptorSetLayoutEx> inDescriptorSetLayouts, Span<VkDescriptorSet> outDescriptorSets)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolExExtensions|DescriptorPoolEx CreateDescriptorPool(Device device, DescriptorPoolEx.CreateInfo createInfo, VkAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolExExtensions|Void FreeDescriptorSet(Device inDevice, DescriptorPoolEx inDescriptorPool, VkDescriptorSet inDescriptorSet)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolExExtensions|Void FreeDescriptorSets(Device inDevice, DescriptorPoolEx inDescriptorPool, Span<VkDescriptorSet> inDescriptorSets)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|DescriptorPoolInvalidOperationException|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|DescriptorPoolInvalidOperationException|DescriptorPoolInvalidOperationException(DescriptorPoolEx pool, String message)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolInvalidOperationException|DescriptorPoolInvalidOperationException BadFreeOperation(DescriptorPoolEx pool)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolInvalidOperationException|DescriptorPoolInvalidOperationException DescriptorTypeNotFound(DescriptorPoolEx pool, VkDescriptorType type)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolInvalidOperationException|DescriptorPoolInvalidOperationException FreeInvalidDescriptorSet(DescriptorPoolEx pool, VkDescriptorSet descriptorSet)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorPoolInvalidOperationException|DescriptorPoolEx Pool|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|DescriptorPoolOutOfMemoryException|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|DescriptorPoolOutOfMemoryException|DescriptorPoolOutOfMemoryException(DescriptorPoolEx pool, String message)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolOutOfMemoryException|DescriptorPoolOutOfMemoryException OutOfDescriptors(DescriptorPoolEx pool, VkDescriptorType type, Int32 required)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorPoolOutOfMemoryException|DescriptorPoolOutOfMemoryException OutOfSets(DescriptorPoolEx pool, Int32 required)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorPoolOutOfMemoryException|DescriptorPoolEx Pool|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|DescriptorSetLayoutEx|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorSetLayoutEx|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorSetLayoutEx|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorSetLayoutEx|Dictionary<VkDescriptorType, Int32> Descriptors|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorSetLayoutEx|Device Device|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorSetLayoutEx|VkDescriptorSetLayout Handle|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorSetLayoutEx|VkEmptyTable& PInvoke|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorSetLayoutEx|IntPtr VkHandle|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorSetLayoutEx|VkObjectType VkObjectType|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|DescriptorSetLayoutEx.CreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DescriptorSetLayoutEx.CreateInfo|VkDescriptorSetLayoutCreateInfo DescriptorSetLayoutCreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorSetLayoutEx.CreateInfo|Span<VkDescriptorSetLayoutBinding> Bindings|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorSetLayoutEx.CreateInfo|VkDescriptorSetLayoutCreateFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DescriptorSetLayoutEx.CreateInfo|Void* Next|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|DescriptorSetLayoutExExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DescriptorSetLayoutExExtensions|DescriptorSetLayoutEx CreateDescriptorSetLayout(Device device, DescriptorSetLayoutEx.CreateInfo createInfo, VkAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|DeviceEx|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceEx|BufferAllocationInfo AllocateBuffer(in String name, in VkBufferCreateInfo bufferCreateInfo, in AllocationInfo.CreateInfo allocateCreateInfo)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceEx|ImageAllocationInfo AllocateImage(in String name, in VkImageCreateInfo imageCreateInfo, in AllocationInfo.CreateInfo allocateCreateInfo)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceEx|Void FreeAllocation(in BufferAllocationInfo inAllocation)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceEx|Void FreeAllocation(in ImageAllocationInfo inAllocation)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|DeviceEx|VkAllocator VkAllocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|DeviceEx.CreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|DeviceEx.CreateInfo|DeviceEx.CreateInfo()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DeviceEx.CreateInfo|VkAllocator Allocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DeviceEx.CreateInfo|HashSet<String> Extensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DeviceEx.CreateInfo|Ptr<VkPhysicalDeviceFeatures> Features|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DeviceEx.CreateInfo|Ptr Next|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|DeviceEx.CreateInfo|ReadOnlySpan<VkDeviceQueueCreateInfo> QueueCreateInfos|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|DeviceExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|CommandBuffer AllocateCommandBuffer(Device device, VkCommandBufferAllocateInfo createInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|Void AllocateCommandBuffers(Device device, VkCommandBufferAllocateInfo createInfo, Span<CommandBuffer> commandBuffers)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|VkDeviceMemory AllocateMemory(Device inDevice, PhysicalDevice inPhysicalDevice, VkBuffer inBuffer, VkMemoryPropertyFlags inRequiredProperties, VkAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|VkDeviceMemory AllocateMemory(Device inDevice, PhysicalDevice inPhysicalDevice, VkImage inImage, VkMemoryPropertyFlags inRequiredProperties, VkAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|Void BindDescriptorSet(CommandBuffer inCommandBuffer, VkPipelineBindPoint inPipelineBindPoint, VkPipelineLayout inLayout, Int32 inSet, IDescriptorSetWrapper inDescriptorSetWrapper)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|Void BindDescriptorSet(CommandBuffer inCommandBuffer, VkPipelineBindPoint inPipelineBindPoint, VkPipelineLayout inLayout, Int32 inSet, VkDescriptorSet inDescriptorSet, Span<ByteSize32> inDynamicOffsets)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|VkPipeline CreateComputePipeline(Device inDevice, VkPipelineCache inPipelineCache, VkComputePipelineCreateInfo inCreateInfo, VkAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|VkRenderPass CreateDefaultRenderPass(Device inDevice, Boolean sampleColor, Boolean sampleDepth, VkSampleCountFlags sampleCount, VkFormat colorFormat, VkFormat depthFormat, VkFormat resolvedFormat, VkAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|VkFence CreateFence(Device inDevice, VkFenceCreateFlags inCreateFlags, VkAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|VkPipeline CreateGraphicsPipeline(Device inDevice, VkPipelineCache inPipelineCache, VkGraphicsPipelineCreateInfo inCreateInfo, VkAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|VkPipelineLayout CreatePipelineLayout(Device inDevice, ReadOnlySpan<VkDescriptorSetLayout> setLayouts, ReadOnlySpan<VkPushConstantRange> pushConstantRanges, VkAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|Void ExecuteCommands(VulkanHandleWrapper<VkCommandBuffer, VkDevice.FunctionTable> handle, ReadOnlySpan<CommandBuffer> pCommandBuffers)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|Void FreeCommandBuffers(VulkanHandleWrapper<VkDevice, VkDevice.FunctionTable> handle, VkCommandPool commandPool, ReadOnlySpan<CommandBuffer> pCommandBuffers)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|VkDeviceAddress GetBufferDeviceAddress(Device inDevice, VkBuffer inBuffer)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|Ptr MapMemory(Device inDevice, in MapInfo mapInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|Ptr<T> MapMemory<T>(Device inDevice, in MapInfo mapInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|VkResult WaitForFence(Device inDevice, VkFence inFence, IntPtr inTimeout)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|Void WriteMemory<T>(Device inDevice, ReadOnlySpan<T> inSrc, VkDeviceMemory inDstMemory, ByteSize inOffset, VkMemoryMapFlags inFlags)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DeviceExtensions|Void WriteMemory<T>(Device inDevice, Span<T> inSrc, VkDeviceMemory inDstMemory, ByteSize inOffset, VkMemoryMapFlags inFlags)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|DisposableExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DisposableExtensions|Void Destroy<T>(IEnumerable<T> inObjects)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DisposableExtensions|Void Dispose<T>(Span<T> inObjects)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|DisposableExtensions|Void Dispose<T>(T[] inObjects)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|FixedPointConversionAttribute|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|FixedPointConversionAttribute|FixedPointConversionAttribute(Behavior mode)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FixedPointConversionAttribute|Behavior Mode|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|FormatExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|FormatExtensions|VkImageAspectFlags GetAspectMask(VkFormat format)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|FormatExtensions|Boolean IsDepthFormat(VkFormat format)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|FormatExtensions|Boolean IsDepthStencilFormat(VkFormat format)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|FormatExtensions|Boolean IsStencilFormat(VkFormat format)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|FrameResources|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|FrameResources|FrameResources(Device inDevice)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|FrameResources|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkAllocator Allocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkImage ColorImage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkDeviceMemory ColorImageMemory|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkImageView ColorImageView|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkImage DepthImage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkDeviceMemory DepthImageMemory|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkImageView DepthImageView|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|Int32 FrameIndex|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkFramebuffer Framebuffer|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkImage MultisampledImage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkDeviceMemory MultisampledImageMemory|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|VkImageView MultisampledImageView|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|FrameResources|Boolean OwnsColorImage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IAllocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IAllocator|Device GetDevice()|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IAllocator|Ptr MapMemory(in AllocationMapInfo allocationMapInfo)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IAllocator|Void UnmapMemory(in AllocationMapInfo allocationMapInfo)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IAllocator|VkAllocator VkAllocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IBindBuffer|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IBindBuffer|ByteSize BindOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IBindBuffer|VkBuffer VkBuffer|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IBufferAllocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IBufferAllocator|BufferAllocationInfo AllocateBuffer(in String name, in VkBufferCreateInfo bufferCreateInfo, in AllocationInfo.CreateInfo allocateCreateInfo)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IBufferAllocator|Void FreeAllocation(in BufferAllocationInfo inAllocation)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IBufferPartitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IBufferPartitioner|Void Reset(BufferPartitionInfo info)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IBufferPartitioner|Boolean TryCreatePartition(BufferPartitionInfo.CreateInfo createInfo, out BufferPartitionInfo partition)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IBufferPartitioner|BufferPartitionInfo BackingPartition|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IDescriptorSetLayoutWrapper|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IDescriptorSetLayoutWrapper|VkDescriptorSetLayout DescriptorSetLayout|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IDescriptorSetWrapper|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IDescriptorSetWrapper|VkDescriptorSet DescriptorSet|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IDescriptorSetWrapper|ReadOnlySpan<ByteSize32> DynamicOffsets|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IGlobalAllocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IImageAllocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IImageAllocator|ImageAllocationInfo AllocateImage(in String name, in VkImageCreateInfo imageCreateInfo, in AllocationInfo.CreateInfo allocateCreateInfo)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IImageAllocator|Void FreeAllocation(in ImageAllocationInfo inAllocation)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IImageSubresourceRange|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IImageSubresourceRange|VkExtent3D Extent|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IImageSubresourceRange|VkImageSubresourceRange SubresourceRange|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IImageSubresourceRange|VkImage VkImage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IImageView|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IImageView|VkImageView VkImageView|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IImageViewPartitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IImageViewPartitioner|Void Reset(ImageViewPartitionInfo info)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IImageViewPartitioner|Boolean TryCreatePartition(in ImageViewPartitionInfo.CreateInfo createInfo, out ImageViewPartitionInfo partition)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IImageViewPartitioner|ImageViewPartitionInfo BackingPartition|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IMappable|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IMappable|AllocationInfo AllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IMappable|ByteSize MapOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IMappable|ByteSize MapSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|IMappable.MapInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|IMappable.MapInfo|IMappable.MapInfo()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IMappable.MapInfo|VkMemoryMapFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|IMappable.MapInfo|MapRegion Region|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IRecycleBufferPartitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IRecycleBufferPartitioner|Void FreePartition(in BufferPartitionInfo inAllocation)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|interface|-|IRecycleImageViewPartitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|IRecycleImageViewPartitioner|Void FreePartition(in ImageViewPartitionInfo inAllocation)|public abstract|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|ImageAllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageAllocationInfo|IntPtr AllocHandle|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageAllocationInfo|IImageAllocator Allocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageAllocationInfo|Int32 ArrayLayers|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageAllocationInfo|VkExtent3D Extent|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageAllocationInfo|VkFormat Format|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageAllocationInfo|VkImage Image|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageAllocationInfo|AllocationInfo MemAllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageAllocationInfo|Int32 MipLevels|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|ImageEx|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|ImageEx|ImageEx(ImageAllocationInfo allocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageEx|ImageViewEx CreateImageView(VkImageViewType imageViewType, VkImageSubresourceRange subresourceRange, VkAllocator allocator)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageEx|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageEx|VkImageSubresourceRange GetFullRange(VkImageAspectFlags aspectMask)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageEx|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx|Int32 ArrayLayers|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx|VkExtent3D Extent|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx|VkFormat Format|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx|Int32 MaxMipLevels|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx|Int32 MipLevels|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx|IntPtr UserHandle|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx|VkDeviceMemory VkDeviceMemory|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx|VkImage VkImage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx|ImageAllocationInfo AllocationInfo|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx|IImageAllocator Allocator|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|ImageEx.CreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx.CreateInfo|Ptr AllocNext|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx.CreateInfo|AllocationInfo.CreateInfo AllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx.CreateInfo|VkImageCreateInfo ImageCreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageEx.CreateInfo|Ptr ImageNext|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkMemoryAllocateFlags AllocFlags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|MemoryPreference AllocPreference|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkMemoryPropertyFlags AllocPreferredProperties|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|Single AllocPriority|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkMemoryPropertyFlags AllocRequiredProperties|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|Int32 ImageArrayLayers|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkExtent3D ImageExtent|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkImageCreateFlags ImageFlags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkFormat ImageFormat|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkImageLayout ImageInitialLayout|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|Int32 ImageMipLevels|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|ReadOnlySpan<Int32> ImageQueueFamilyIndices|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkSampleCountFlags ImageSamples|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkSharingMode ImageSharingMode|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkImageTiling ImageTiling|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkImageType ImageType|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|VkImageUsageFlags ImageUsage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageEx.CreateInfo|String Name|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|ImageExExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageExExtensions|ImageEx CreateImage(IImageAllocator allocator, ImageEx.CreateInfo createInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|ImageStagingRange|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageStagingRange|ImageStagingRange FromImage(VkImage image, VkExtent3D extent3D, VkImageSubresourceRange subresourceRange)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageStagingRange|ImageStagingRange FromPartition(ImageViewPartitionInfo subImage)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageStagingRange|Int32 MipLevels|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageStagingRange|VkExtent3D Extent|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageStagingRange|VkImage Image|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageStagingRange|VkOffset3D Offset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageStagingRange|VkImageSubresourceRange SubresourceRange|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|ImageViewEx|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|ImageViewEx|ImageViewEx(Device device, ImageEx image, VkImageView imageView, VkImageViewType imageViewType, VkImageSubresourceRange subresourceRange, VkAllocator allocator)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewEx|ImageViewPartitionInfo AsPartition()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewEx|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewEx|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageViewEx|ImageEx Image|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageViewEx|VkImageSubresourceRange SubresourceRange|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageViewEx|VkImageViewType Type|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|ImageViewEx|VkImageView VkImageView|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|ImageViewPartitionInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|ImageViewPartitionInfo|ImageViewPartitionInfo(ImageViewEx ImageView, Int32 ArrayCount, Int32 ArrayOffset, VkExtent3D Extent, VkOffset3D Offset, IImageViewPartitioner Partitioner)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo|Void Deconstruct(out ImageViewEx ImageView, out Int32 ArrayCount, out Int32 ArrayOffset, out VkExtent3D Extent, out VkOffset3D Offset, out IImageViewPartitioner Partitioner)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo|Boolean Equals(ImageViewPartitionInfo other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo|Void Free()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo|float3 GetNormalizedExtent()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo|float3 GetNormalizedOffset()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo|Int32 ArrayCount|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo|Int32 ArrayOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo|VkExtent3D Extent|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo|ImageEx Image|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo|ImageViewEx ImageView|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo|Boolean IsFullPartition|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo|VkImageSubresourceRange LocalSubresourceRange|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo|VkOffset3D Offset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo|IImageViewPartitioner Partitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo|VkImage VkImage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|ImageViewPartitionInfo.CreateInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|ImageViewPartitionInfo.CreateInfo|ImageViewPartitionInfo.CreateInfo(VkExtent3D Extent, Int32 LayerCount)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo.CreateInfo|Void Deconstruct(out VkExtent3D Extent, out Int32 LayerCount)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo.CreateInfo|Boolean Equals(ImageViewPartitionInfo.CreateInfo other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo.CreateInfo|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo.CreateInfo|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionInfo.CreateInfo|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo.CreateInfo|VkExtent3D Extent|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ImageViewPartitionInfo.CreateInfo|Int32 LayerCount|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|ImageViewPartitionerExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ImageViewPartitionerExtensions|ImageViewPartitionInfo CreatePartition<T>(T partitioner, in ImageViewPartitionInfo.CreateInfo createInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|InstanceExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|LinearBufferPartitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|LinearBufferPartitioner|LinearBufferPartitioner(BufferPartitionInfo backingPartition, ByteSize alignment)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|LinearBufferPartitioner|ByteSize GetAlignedOffset(ByteSize alignment, ByteSize offset)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|LinearBufferPartitioner|Void Reset(BufferPartitionInfo info)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|LinearBufferPartitioner|Boolean TryCreatePartition(BufferPartitionInfo.CreateInfo info, out BufferPartitionInfo partition)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|LinearBufferPartitioner|BufferPartitionInfo BackingPartition|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|LinearBufferPartitioner|ByteSize Capacity|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|LinearBufferPartitioner|ByteSize CurrentOffset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|LinearBufferPartitioner|ByteSize FreeSpace|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|LinearBufferPartitioner|ByteSize Alignment|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|MapInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|MapInfo|MapInfo(VkDeviceMemory memory)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|MapInfo|VkMemoryMapFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|MapInfo|MapRegion Region|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|MapInfo|VkDeviceMemory Memory|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|MapRegion|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|MapRegion|MapRegion()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|MapRegion|ByteSize Offset|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|MapRegion|ByteSize Size|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|MappableExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappableExtensions|MappedMemory Map<T>(T mappable)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappableExtensions|MappedMemory Map<T>(T mappable, IMappable.MapInfo mapInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|MappedMemory|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|T& As<T>()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|Span<Byte> AsSpan()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|Span<T> AsSpan<T>()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|Boolean Equals(MappedMemory other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|Void Flush()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|Void Invalidate()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|MappedMemory Map(AllocationMapInfo allocationMapInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|MappedMemory Offset(ByteSize bytes)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|MappedMemory Offset(MapRegion region)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|MappedMemory|Void Unmap()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|MappedMemory|VkDeviceMemory DeviceMemory|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|MappedMemory|MapRegion Region|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|MappedMemory|Ptr MapPtr|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum|-|MemoryPreference|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|MemoryPreference|MemoryPreference None = 0|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|MemoryPreference|MemoryPreference PreferCpu = 2|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|MemoryPreference|MemoryPreference PreferGpu = 1|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|PhysicalDeviceExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|PhysicalDeviceExtensions|DeviceEx CreateDevice(PhysicalDevice physicalDevice, DeviceEx.CreateInfo createInfo)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|PhysicalDeviceExtensions|Int32 FindQueueFamily(PhysicalDevice physicalDevice, VkQueueFlags requiredFlags, VkQueueFlags excludedFlags)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|PhysicalDeviceExtensions|VkFormat FindSupportedFormat(PhysicalDevice physicalDevice, ReadOnlySpan<VkFormat> candidates, VkImageTiling tiling, VkFormatFeatureFlags features)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|Presets|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.BlendAttachment|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.BlendAttachment|PtrOwner<VkPipelineColorBlendAttachmentState> BlendColorAdditive|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.BlendAttachment|PtrOwner<VkPipelineColorBlendAttachmentState> BlendColorAlpha|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.BlendAttachment|PtrOwner<VkPipelineColorBlendAttachmentState> BlendColorMultiplicative|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.BlendAttachment|PtrOwner<VkPipelineColorBlendAttachmentState> BlendColorSoftAdditive|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.BlendAttachment|PtrOwner<VkPipelineColorBlendAttachmentState> BlendNone|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.BlendState|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.BlendState|PtrOwner<VkPipelineColorBlendStateCreateInfo> BlendAdditive|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.BlendState|PtrOwner<VkPipelineColorBlendStateCreateInfo> BlendColorAlpha|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.BlendState|PtrOwner<VkPipelineColorBlendStateCreateInfo> BlendMultiplicative|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.BlendState|PtrOwner<VkPipelineColorBlendStateCreateInfo> BlendNone|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.BlendState|PtrOwner<VkPipelineColorBlendStateCreateInfo> BlendSoftAdditive|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.Components|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.Components|PtrOwner<VkComponentMapping> Default|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.DepthStencil|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.DepthStencil|PtrOwner<VkPipelineDepthStencilStateCreateInfo> DepthNoTestNoWriteStencil|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.DepthStencil|PtrOwner<VkPipelineDepthStencilStateCreateInfo> DepthTestNoWrite|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.DepthStencil|PtrOwner<VkPipelineDepthStencilStateCreateInfo> DepthTestWrite|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.DepthStencil|PtrOwner<VkPipelineDepthStencilStateCreateInfo> DepthTestWriteStencil|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.DepthStencil|PtrOwner<VkPipelineDepthStencilStateCreateInfo> NoDepthTest|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.Entrypoint|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|Presets.Entrypoint|Presets.Entrypoint Main|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.InputAssembly|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.InputAssembly|PtrOwner<VkPipelineInputAssemblyStateCreateInfo> LineList|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.InputAssembly|PtrOwner<VkPipelineInputAssemblyStateCreateInfo> LineStrip|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.InputAssembly|PtrOwner<VkPipelineInputAssemblyStateCreateInfo> PatchList|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.InputAssembly|PtrOwner<VkPipelineInputAssemblyStateCreateInfo> PointList|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.InputAssembly|PtrOwner<VkPipelineInputAssemblyStateCreateInfo> TriangleList|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.InputAssembly|PtrOwner<VkPipelineInputAssemblyStateCreateInfo> TriangleStrip|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.Multisample|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.Multisample|PtrOwner<VkPipelineMultisampleStateCreateInfo> None|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.Rasterization|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|Presets.Rasterization.Fill|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.Rasterization.Fill|PtrOwner<VkPipelineRasterizationStateCreateInfo> CullBack|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.Rasterization.Fill|PtrOwner<VkPipelineRasterizationStateCreateInfo> CullFront|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.Rasterization.Fill|PtrOwner<VkPipelineRasterizationStateCreateInfo> CullNone|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|Presets.Rasterization.Line|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.Rasterization.Line|PtrOwner<VkPipelineRasterizationStateCreateInfo> CullBack|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.Rasterization.Line|PtrOwner<VkPipelineRasterizationStateCreateInfo> CullFront|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.Rasterization.Line|PtrOwner<VkPipelineRasterizationStateCreateInfo> CullNone|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.Sampler|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|Presets.Sampler|VkSamplerCreateInfo SamplerAnisotropicClamped|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|Presets.Sampler|VkSamplerCreateInfo SamplerAnisotropicRepeat|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|Presets.Sampler|VkSamplerCreateInfo SamplerLinearClamped|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|Presets.Sampler|VkSamplerCreateInfo SamplerLinearRepeat|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|Presets.Sampler|VkSamplerCreateInfo SamplerPointClamped|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.ShaderStage|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Presets.ShaderStage|VkPipelineShaderStageCreateInfo Compute(VkShaderModule shaderModule)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Presets.ShaderStage|VkPipelineShaderStageCreateInfo Control(VkShaderModule shaderModule)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Presets.ShaderStage|VkPipelineShaderStageCreateInfo Evaluation(VkShaderModule shaderModule)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Presets.ShaderStage|VkPipelineShaderStageCreateInfo Fragment(VkShaderModule shaderModule)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Presets.ShaderStage|VkPipelineShaderStageCreateInfo Geometry(VkShaderModule shaderModule)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Presets.ShaderStage|VkPipelineShaderStageCreateInfo Make(VkShaderStageFlags stage, VkShaderModule shaderModule)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Presets.ShaderStage|VkPipelineShaderStageCreateInfo Vertex(VkShaderModule shaderModule)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|Presets.VertexInput|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|Presets.VertexInput|NativeList<VkPipelineVertexInputStateCreateInfo> None|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|QuadTreePartitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|QuadTreePartitioner|QuadTreePartitioner(ImageViewPartitionInfo backingPartition, Int32 maxElementSize, Int32 minElementSize)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner|Int32 Alloc(Int32 size)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner|Void Cleanup()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner|Boolean Free(Int32 id)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner|Void FreePartition(in ImageViewPartitionInfo inAllocation)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner|QuadTreePartitioner.Rect GetRect(Int32 id)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner|Int32 GetSize(Int32 id)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner|Void Reset(ImageViewPartitionInfo info)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner|Boolean TryCreatePartition(in ImageViewPartitionInfo.CreateInfo createInfo, out ImageViewPartitionInfo partition)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|QuadTreePartitioner|ImageViewPartitionInfo BackingPartition|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|QuadTreePartitioner|Int32 Count|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|QuadTreePartitioner|Int32 Height|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|QuadTreePartitioner|Int32 MaxElementSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|QuadTreePartitioner|Int32 MinElementSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|QuadTreePartitioner|Int32 TotalSize|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|QuadTreePartitioner|Int32 Width|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|QuadTreePartitioner.Rect|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|QuadTreePartitioner.Rect|QuadTreePartitioner.Rect(Int32 X, Int32 Y, Int32 Size)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner.Rect|Void Deconstruct(out Int32 X, out Int32 Y, out Int32 Size)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner.Rect|Boolean Equals(QuadTreePartitioner.Rect other)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner.Rect|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner.Rect|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QuadTreePartitioner.Rect|String ToString()|public virtual|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|QuadTreePartitioner.Rect|Int32 Size|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|QuadTreePartitioner.Rect|Int32 X|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|QuadTreePartitioner.Rect|Int32 Y|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|QueueExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QueueExtensions|Void Submit(Queue queue, Span<VkSemaphore> waitSemaphores, Span<VkPipelineStageFlags> waitDstStageMask, ReadOnlySpan<UInt64> waitSemaphoreValues, Span<CommandBuffer> commandBuffers, Span<VkSemaphore> signalSemaphores, ReadOnlySpan<UInt64> signalSemaphoreValues, VkFence fence)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|QueueExtensions|Void Submit(Queue queue, Span<VkSemaphore> waitSemaphores, Span<VkPipelineStageFlags> waitDstStageMask, Span<CommandBuffer> commandBuffers, Span<VkSemaphore> signalSemaphores, VkFence fence)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|ShaderModuleExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ShaderModuleExtensions|VkShaderModule FromSpirv(Device device, ReadOnlySpan<Byte> bytes, VkAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|ShaderStages|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|ShaderStages|ShaderStages(Device inDevice, Span<VkPipelineShaderStageCreateInfo> inStages, VkAllocator allocator)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ShaderStages|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ShaderStages|Span<VkPipelineShaderStageCreateInfo> Slice(Int32 start)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|ShaderStages|Span<VkPipelineShaderStageCreateInfo> Slice(Int32 start, Int32 length)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|ShaderStages|Int32 Count|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|StagingPool|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|StagingPool|BufferEx AddStagingBuffer(ByteSize value)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|StagingPool|BufferEx AddStagingBuffer<T>(ElementCount inCount)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|StagingPool|BufferEx AddStagingBuffer<T>(Span<T> inData)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|StagingPool|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|StagingPool|CommandBuffer NextCommandBuffer()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|StagingPool|StagingPool Submit()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|StagingPool|StagingPool Submit(Span<VkSemaphore> waitSemaphores, Span<VkPipelineStageFlags> waitDstStageMask, Span<VkSemaphore> signalSemaphores)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|StagingPool|Void Wait()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|StagingPool|Boolean WaitFor(IntPtr waitTimeout)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|StagingPoolExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|StagingPoolExtensions|StagingPool CreateStagingPool(IBufferAllocator inAllocator, Queue inQueue, Int32 inInitialCommandBufferCount, VkCommandBufferLevel inLevel)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|SubresourceExtensions|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|SubresourceExtensions|VkImageSubresourceLayers ToLayers(VkImageSubresourceRange range, Int32 mipLevel)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|Subresources|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Subresources|VkImageSubresourceRange Full(VkImageAspectFlags aspectMask)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Subresources|VkImageSubresourceRange Layers(VkImageAspectFlags aspectMask, Int32 baseArrayLayer, Int32 layerCount, Int32 mipLevel)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Subresources|VkImageSubresourceRange Mips(VkImageAspectFlags aspectMask, Int32 baseMipLevel, Int32 levelCount, Int32 arrayLayer)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|Subresources|VkImageSubresourceRange Single(VkImageAspectFlags aspectMask, Int32 mipLevel, Int32 arrayLayer)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|SyncObjects|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|SyncObjects|SyncObjects(Device inDevice)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|SyncObjects|Void Dispose()|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|SyncObjects|VkAllocator Allocator|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|SyncObjects|CommandBuffer CommandBuffer|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|SyncObjects|VkCommandPool CommandPool|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|SyncObjects|VkFence Fence|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|SyncObjects|VkSemaphore ImageReadySemaphore|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|SyncObjects|VkSemaphore RenderingFinishedSemaphore|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|TextureArrayPartitioner|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|TextureArrayPartitioner|TextureArrayPartitioner(ImageViewPartitionInfo backingPartition)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|TextureArrayPartitioner|Void FreePartition(in ImageViewPartitionInfo inAllocation)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|TextureArrayPartitioner|Void FreeSlot(Int32 slot)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|TextureArrayPartitioner|Void Reset(ImageViewPartitionInfo info)|public sealed|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|TextureArrayPartitioner|Boolean TryAllocateSlot(out Int32 slot)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|TextureArrayPartitioner|Boolean TryCreatePartition(in ImageViewPartitionInfo.CreateInfo createInfo, out ImageViewPartitionInfo partition)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|TextureArrayPartitioner|ImageViewPartitionInfo BackingPartition|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|TextureArrayPartitioner|Int32 TotalSlots|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|VertexFormatAttribute|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|VertexFormatAttribute|VertexFormatAttribute(VkFormat format)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|VertexFormatAttribute|VkFormat Format|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|VertexInput|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|VertexInput|VertexInput(Int32 bindingCapacity, Int32 attributeCapacity)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|VertexInput|VertexInput(Span<VkVertexInputBindingDescription> bindings, Span<VkVertexInputAttributeDescription> attributes)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput AddAttribute(VkVertexInputAttributeDescription attribute)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput AddAttribute(Int32 location, Int32 binding, VkFormat format, ByteSize offset)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput AddAttribute<T>(Int32 location, Int32 binding, ByteSize offset, Behavior mode)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput AddAttributeBinding<T>(Int32 location, Int32 binding, VkVertexInputRate vertexInputRate, Behavior mode)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput AddAttributes<T>(Int32 firstLocation, Int32 binding, ByteSize firstOffset)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput AddBinding(VkVertexInputBindingDescription binding)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput AddBinding(Int32 binding, ByteSize stride, VkVertexInputRate vertexInputRate)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput AddBinding<T>(Int32 binding, VkVertexInputRate vertexInputRate)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput AddBindingWithAttributes<T>(Int32 firstLocation, Int32 binding, VkVertexInputRate vertexInputRate)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput Check()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput Clone()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|Int32 Count(ReadOnlySpan<Type> types)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|Int32 Count(Type[] types)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput For<TVertex, TInstance>()|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput For<TVertex>()|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|Void Reset()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput|VertexInput.Error Test()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|VertexInput|NativeList<VkVertexInputAttributeDescription> Attributes|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|VertexInput|NativeList<VkVertexInputBindingDescription> Bindings|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|VertexInput.AttributeInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|VertexInput.AttributeInfo|VertexInput.AttributeInfo(VertexInput.CreateAttributeInfo info, ByteSize inStride)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput.AttributeInfo|ByteSize GetBehaviourStride(Behavior mode)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput.AttributeInfo|VkFormat GetFormat(Behavior mode)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput.AttributeInfo|ByteSize GetTotalSize(Behavior mode)|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VertexInput.AttributeInfo|VertexInput.AttributeInfo Make<T>(VertexInput.CreateAttributeInfo info)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|VertexInput.AttributeInfo|Int32 Num|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|VertexInput.AttributeInfo|ByteSize Stride|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|struct|-|VertexInput.CreateAttributeInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|constructor|VertexInput.CreateAttributeInfo|VertexInput.CreateAttributeInfo()|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|VertexInput.CreateAttributeInfo|VkFormat DefaultFormat|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|VertexInput.CreateAttributeInfo|Int32 LayoutCount|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|VertexInput.CreateAttributeInfo|VkFormat NormalizedFormat|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|VertexInput.CreateAttributeInfo|VkFormat ScaledFormat|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum|-|VertexInput.Error|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VertexInput.Error|VertexInput.Error AttributeReferencesNonExistentBinding = 4|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VertexInput.Error|VertexInput.Error BindingHasZeroStride = 5|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VertexInput.Error|VertexInput.Error DuplicateBinding = 1|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VertexInput.Error|VertexInput.Error DuplicateLocation = 2|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VertexInput.Error|VertexInput.Error OffsetExceedsStride = 3|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VertexInput.Error|VertexInput.Error Ok = 0|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|VulkanDeviceInfo|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanDeviceInfo|String FormatApiVersion(Int32 version)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanDeviceInfo|String FormatDriverVersion(in VkPhysicalDeviceProperties properties)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanDeviceInfo|String FormatDriverVersion(Int32 vendorId, Int32 version)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanDeviceInfo|String GetDeviceName(PhysicalDevice physicalDevice)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanDeviceInfo|String GetDeviceName(in VkPhysicalDeviceProperties properties)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|VulkanHelpers|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|Void AddDebugExtensions(HashSet<String> extensions)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|Void AddMandatoryIfSupportedDeviceExtensions(HashSet<String> extensions, PhysicalDevice physicalDevice)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|Void AddMetalRequiredExtensions(HashSet<String> extensions)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|Void AddPlatformRequiredExtensions(HashSet<String> extensions)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|Void AddSurfaceExtensions(HashSet<String> extensions)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|Void AddSwapchainExtensions(HashSet<String> extensions)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|Void AddValidationLayers(HashSet<String> layers)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|VkDebugUtilsMessengerCreateInfoEXT BuildDefaultDebugMessengerCreateInfo(PfnVkDebugUtilsMessengerCallbackEXT callback)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|String[] GetMandatoryIfSupportedDeviceExtensions()|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|VkInstanceCreateFlags GetPlatformRequiredInstanceCreateFlags()|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|Int32 MaxMipLevels(VkExtent3D extent)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|Int32 MaxMipLevels(Int32 width, Int32 height)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers|Int32 MaxMipLevels(Int32 width, Int32 height, Int32 depth)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|property|VulkanHelpers|Boolean VerboseLoggingEnabled|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum|-|VulkanHelpers.Api|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VulkanHelpers.Api|VulkanHelpers.Api VERSION_1_0 = 4194304|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VulkanHelpers.Api|VulkanHelpers.Api VERSION_1_1 = 4198400|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VulkanHelpers.Api|VulkanHelpers.Api VERSION_1_2 = 4202496|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VulkanHelpers.Api|VulkanHelpers.Api VERSION_1_3 = 4206592|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|enum-member|VulkanHelpers.Api|VulkanHelpers.Api VERSION_1_4 = 4210688|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|VulkanHelpers.DebugUtilsMessengerCallbacks|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers.DebugUtilsMessengerCallbacks|Bool32 Default(VkDebugUtilsMessageSeverityFlagsEXT messageSeverity, VkDebugUtilsMessageTypeFlagsEXT messageTypes, VkDebugUtilsMessengerCallbackDataEXT* pCallbackData, Void* pUserData)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers.DebugUtilsMessengerCallbacks|Bool32 Quiet(VkDebugUtilsMessageSeverityFlagsEXT messageSeverity, VkDebugUtilsMessageTypeFlagsEXT messageTypes, VkDebugUtilsMessengerCallbackDataEXT* pCallbackData, Void* pUserData)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|method|VulkanHelpers.DebugUtilsMessengerCallbacks|Bool32 Verbose(VkDebugUtilsMessageSeverityFlagsEXT messageSeverity, VkDebugUtilsMessageTypeFlagsEXT messageTypes, VkDebugUtilsMessengerCallbackDataEXT* pCallbackData, Void* pUserData)|public static|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|class|-|VulkanHelpers.Validation|public|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3
+Brutal.VulkanApi.Abstractions|field|VulkanHelpers.Validation|Boolean IsSupported|public readonly|Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3

@@ -1,0 +1,56 @@
+Brutal.StbApi|class|-|Stb|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean Is16Bit(String fileName)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean Is16BitFromMemory(ReadOnlySpan<Byte> buffer)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean IsHdr(String fileName)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean IsHdrFromMemory(ReadOnlySpan<Byte> buffer)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|StbImage8 Load(String fileName, Int32 desiredChannels)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|StbImage16 Load16(String fileName, Int32 desiredChannels)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|StbImage16 Load16FromMemory(ReadOnlySpan<Byte> buffer, Int32 desiredChannels)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|StbImageF LoadF(String fileName, Int32 desiredChannels)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|StbImageF LoadFFromMemory(ReadOnlySpan<Byte> buffer, Int32 desiredChannels)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|StbImage8 LoadFromMemory(ReadOnlySpan<Byte> buffer, Int32 desiredChannels)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean TryGetFailureReason(out String failureReason)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean WriteBmp(String fileName, StbImage8 image)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean WriteBmp(String fileName, Int32 width, Int32 height, Int32 channels, ReadOnlySpan<Byte> data)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean WriteHdr(String fileName, StbImageF image)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean WriteHdr(String fileName, Int32 width, Int32 height, Int32 channels, ReadOnlySpan<Single> data)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean WriteJpg(String fileName, StbImage8 image, Int32 quality)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean WriteJpg(String fileName, Int32 width, Int32 height, Int32 channels, ReadOnlySpan<Byte> data, Int32 quality)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean WritePng(String fileName, StbImage8 image)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean WritePng(String fileName, Int32 width, Int32 height, Int32 channels, ReadOnlySpan<Byte> data, Int32 rowStrideInBytes)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean WriteTga(String fileName, StbImage8 image)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|Stb|Boolean WriteTga(String fileName, Int32 width, Int32 height, Int32 channels, ReadOnlySpan<Byte> data)|public static|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|enum|-|Stb.DataType|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|enum-member|Stb.DataType|Stb.DataType Float = 2|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|enum-member|Stb.DataType|Stb.DataType _16Bit = 1|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|enum-member|Stb.DataType|Stb.DataType _8Bit = 0|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|struct|-|StbImage16|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|constructor|StbImage16|StbImage16(UInt16* inData, Int32 inWidth, Int32 inHeight, Int32 inChannels)|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImage16|Span<UInt16> AsSpan()|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImage16|Span<T> AsSpan<T>()|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImage16|Void Dispose()|public sealed|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImage16|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImage16|Int32 Channels|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImage16|UInt16* Data|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImage16|Int32 Height|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImage16|Int32 Width|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|struct|-|StbImage8|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|constructor|StbImage8|StbImage8(Byte* inData, Int32 inWidth, Int32 inHeight, Int32 inChannels)|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImage8|Span<Byte> AsSpan()|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImage8|Span<T> AsSpan<T>()|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImage8|Void Dispose()|public sealed|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImage8|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImage8|Int32 Channels|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImage8|Byte* Data|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImage8|Int32 Height|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImage8|Int32 Width|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|struct|-|StbImageF|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|constructor|StbImageF|StbImageF(Single* inData, Int32 inWidth, Int32 inHeight, Int32 inChannels)|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImageF|Span<Single> AsSpan()|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImageF|Span<T> AsSpan<T>()|public|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImageF|Void Dispose()|public sealed|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|method|StbImageF|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImageF|Int32 Channels|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImageF|Single* Data|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImageF|Int32 Height|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3
+Brutal.StbApi|field|StbImageF|Int32 Width|public readonly|Ahwoo.BRUTAL.Stb@2026.10.3

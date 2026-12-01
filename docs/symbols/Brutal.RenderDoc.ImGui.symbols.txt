@@ -1,0 +1,5 @@
+Brutal.RenderDocApi|class|-|RenderDocWindow|public|Ahwoo.BRUTAL.RenderDoc.ImGui@2026.10.3
+Brutal.RenderDocApi|constructor|RenderDocWindow|RenderDocWindow()|public|Ahwoo.BRUTAL.RenderDoc.ImGui@2026.10.3
+Brutal.RenderDocApi|method|RenderDocWindow|Void OnImGui()|public|Ahwoo.BRUTAL.RenderDoc.ImGui@2026.10.3
+Brutal.RenderDocApi|field|RenderDocWindow|RenderDocWindow Instance|public readonly|Ahwoo.BRUTAL.RenderDoc.ImGui@2026.10.3
+Brutal.RenderDocApi|field|RenderDocWindow|Boolean Visible|public|Ahwoo.BRUTAL.RenderDoc.ImGui@2026.10.3

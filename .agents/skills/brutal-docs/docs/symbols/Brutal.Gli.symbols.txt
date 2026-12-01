@@ -1,0 +1,275 @@
+Brutal.GliApi|class|-|Gli|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum|-|Gli.Format|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format A16_UNorm_Pack16 = 205|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format A1RGB5_UNorm_Pack16 = 8|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format A8_UNorm_Pack8 = 202|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format B5G6R5_UNorm_Pack16 = 5|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR10A2_SInt_Pack32 = 69|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR10A2_SNorm_Pack32 = 65|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR10A2_SScaled_Pack32 = 67|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR10A2_UInt_Pack32 = 68|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR10A2_UNorm_Pack32 = 64|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR10A2_UScaled_Pack32 = 66|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR5A1_UNorm_Pack16 = 7|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR8_SInt_Pack8 = 35|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR8_SNorm_Pack8 = 31|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR8_SRGB_Pack32 = 208|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR8_SRGB_Pack8 = 36|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR8_SScaled_Pack8 = 33|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR8_UInt_Pack8 = 34|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR8_UNorm_Pack32 = 207|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR8_UNorm_Pack8 = 30|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGR8_UScaled_Pack8 = 32|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGRA4_UNorm_Pack16 = 3|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGRA8_SInt_Pack8 = 49|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGRA8_SNorm_Pack8 = 45|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGRA8_SRGB_Pack8 = 50|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGRA8_SScaled_Pack8 = 47|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGRA8_UInt_Pack8 = 48|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGRA8_UNorm_Pack8 = 44|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format BGRA8_UScaled_Pack8 = 46|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format D16_UNorm_Pack16 = 124|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format D16_UNorm_S8_UInt_Pack32 = 128|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format D24_UNorm_Pack32 = 125|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format D24_UNorm_S8_UInt_Pack32 = 129|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format D32_SFloat_Pack32 = 126|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format D32_SFloat_S8_UInt_Pack64 = 130|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format First = 1|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format L16_UNorm_Pack16 = 204|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format L8_UNorm_Pack8 = 201|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format LA16_UNorm_Pack16 = 206|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format LA8_UNorm_Pack8 = 203|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format Last = 209|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R16_SFloat_Pack16 = 76|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R16_SInt_Pack16 = 75|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R16_SNorm_Pack16 = 71|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R16_SScaled_Pack16 = 73|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R16_UInt_Pack16 = 74|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R16_UNorm_Pack16 = 70|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R16_UScaled_Pack16 = 72|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R32_SFloat_Pack32 = 100|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R32_SInt_Pack32 = 99|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R32_UInt_Pack32 = 98|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R5G6B5_UNorm_Pack16 = 4|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R64_SFloat_Pack64 = 112|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R64_SInt_Pack64 = 111|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R64_UInt_Pack64 = 110|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R8_SInt_Pack8 = 14|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R8_SNorm_Pack8 = 10|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R8_SRGB_Pack8 = 15|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R8_SScaled_Pack8 = 12|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R8_UInt_Pack8 = 13|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R8_UNorm_Pack8 = 9|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R8_UScaled_Pack8 = 11|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG11B10_UFloat_Pack32 = 122|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG16_SFloat_Pack16 = 83|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG16_SInt_Pack16 = 82|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG16_SNorm_Pack16 = 78|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG16_SScaled_Pack16 = 80|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG16_UInt_Pack16 = 81|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG16_UNorm_Pack16 = 77|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG16_UScaled_Pack16 = 79|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG32_SFloat_Pack32 = 103|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG32_SInt_Pack32 = 102|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG32_UInt_Pack32 = 101|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG3B2_UNorm_Pack8 = 209|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG4_UNorm_Pack8 = 1|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG64_SFloat_Pack64 = 115|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG64_SInt_Pack64 = 114|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG64_UInt_Pack64 = 113|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG8_SInt_Pack8 = 21|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG8_SNorm_Pack8 = 17|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG8_SRGB_Pack8 = 22|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG8_SScaled_Pack8 = 19|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG8_UInt_Pack8 = 20|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG8_UNorm_Pack8 = 16|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG8_UScaled_Pack8 = 18|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB10A2_SInt_Pack32 = 63|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB10A2_SNorm_Pack32 = 59|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB10A2_SScaled_Pack32 = 61|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB10A2_UInt_Pack32 = 62|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB10A2_UNorm_Pack32 = 58|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB10A2_UScaled_Pack32 = 60|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB16_SFloat_Pack16 = 90|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB16_SInt_Pack16 = 89|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB16_SNorm_Pack16 = 85|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB16_SScaled_Pack16 = 87|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB16_UInt_Pack16 = 88|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB16_UNorm_Pack16 = 84|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB16_UScaled_Pack16 = 86|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB32_SFloat_Pack32 = 106|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB32_SInt_Pack32 = 105|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB32_UInt_Pack32 = 104|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB5A1_UNorm_Pack16 = 6|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB64_SFloat_Pack64 = 118|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB64_SInt_Pack64 = 117|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB64_UInt_Pack64 = 116|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB8_SInt_Pack8 = 28|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB8_SNorm_Pack8 = 24|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB8_SRGB_Pack8 = 29|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB8_SScaled_Pack8 = 26|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB8_UInt_Pack8 = 27|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB8_UNorm_Pack8 = 23|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB8_UScaled_Pack8 = 25|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB9E5_UFloat_Pack32 = 123|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA16_SFloat_Pack16 = 97|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA16_SInt_Pack16 = 96|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA16_SNorm_Pack16 = 92|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA16_SScaled_Pack16 = 94|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA16_UInt_Pack16 = 95|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA16_UNorm_Pack16 = 91|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA16_UScaled_Pack16 = 93|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA32_SFloat_Pack32 = 109|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA32_SInt_Pack32 = 108|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA32_UInt_Pack32 = 107|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA4_UNorm_Pack16 = 2|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA64_SFloat_Pack64 = 121|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA64_SInt_Pack64 = 120|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA64_UInt_Pack64 = 119|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_SInt_Pack32 = 56|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_SInt_Pack8 = 42|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_SNorm_Pack32 = 52|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_SNorm_Pack8 = 38|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_SRGB_Pack32 = 57|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_SRGB_Pack8 = 43|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_SScaled_Pack32 = 54|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_SScaled_Pack8 = 40|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_UInt_Pack32 = 55|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_UInt_Pack8 = 41|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_UNorm_Pack32 = 51|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_UNorm_Pack8 = 37|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_UScaled_Pack32 = 53|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA8_UScaled_Pack8 = 39|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_10X10_SRGB_Block16 = 180|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_10X10_UNorm_Block16 = 179|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_10X5_SRGB_Block16 = 174|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_10X5_UNorm_Block16 = 173|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_10X6_SRGB_Block16 = 176|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_10X6_UNorm_Block16 = 175|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_10X8_SRGB_Block16 = 178|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_10X8_UNorm_Block16 = 177|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_12X10_SRGB_Block16 = 182|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_12X10_UNorm_Block16 = 181|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_12X12_SRGB_Block16 = 184|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_12X12_UNorm_Block16 = 183|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_4X4_SRGB_Block16 = 158|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_4X4_UNorm_Block16 = 157|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_5X4_SRGB_Block16 = 160|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_5X4_UNorm_Block16 = 159|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_5X5_SRGB_Block16 = 162|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_5X5_UNorm_Block16 = 161|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_6X5_SRGB_Block16 = 164|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_6X5_UNorm_Block16 = 163|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_6X6_SRGB_Block16 = 166|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_6X6_UNorm_Block16 = 165|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_8X5_SRGB_Block16 = 168|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_8X5_UNorm_Block16 = 167|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_8X6_SRGB_Block16 = 170|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_8X6_UNorm_Block16 = 169|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_8X8_SRGB_Block16 = 172|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ASTC_8X8_UNorm_Block16 = 171|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ATCA_UNorm_Block16 = 199|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ATCI_UNorm_Block16 = 200|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_BP_SRGB_Block16 = 146|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_BP_UNorm_Block16 = 145|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_DXT1_SRGB_Block8 = 134|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_DXT1_UNorm_Block8 = 133|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_DXT3_SRGB_Block16 = 136|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_DXT3_UNorm_Block16 = 135|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_DXT5_SRGB_Block16 = 138|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_DXT5_UNorm_Block16 = 137|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ETC2_SRGB_Block16 = 152|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ETC2_SRGB_Block8 = 150|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ETC2_UNorm_Block16 = 151|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_ETC2_UNorm_Block8 = 149|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_PVRTC1_16X8_SRGB_Block32 = 192|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_PVRTC1_16X8_UNorm_Block32 = 191|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_PVRTC1_8X8_SRGB_Block32 = 190|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_PVRTC1_8X8_UNorm_Block32 = 189|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_PVRTC2_4X4_SRGB_Block8 = 194|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_PVRTC2_4X4_UNorm_Block8 = 193|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_PVRTC2_8X4_SRGB_Block8 = 196|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGBA_PVRTC2_8X4_UNorm_Block8 = 195|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_ATC_UNorm_Block8 = 198|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_BP_SFloat_Block16 = 144|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_BP_UFloat_Block16 = 143|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_DXT1_SRGB_Block8 = 132|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_DXT1_UNorm_Block8 = 131|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_ETC2_SRGB_Block8 = 148|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_ETC2_UNorm_Block8 = 147|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_ETC_UNorm_Block8 = 197|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_PVRTC1_16X8_SRGB_Block32 = 188|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_PVRTC1_16X8_UNorm_Block32 = 187|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_PVRTC1_8X8_SRGB_Block32 = 186|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RGB_PVRTC1_8X8_UNorm_Block32 = 185|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG_ATI2N_SNorm_Block16 = 142|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG_ATI2N_UNorm_Block16 = 141|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG_EAC_SNorm_Block16 = 156|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format RG_EAC_UNorm_Block16 = 155|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R_ATI1N_SNorm_Block8 = 140|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R_ATI1N_UNorm_Block8 = 139|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R_EAC_SNorm_Block8 = 154|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format R_EAC_UNorm_Block8 = 153|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format S8_UInt_Pack8 = 127|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Format|Gli.Format Undefined = 0|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum|-|Gli.Swizzle|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Swizzle|Gli.Swizzle Alpha = 3|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Swizzle|Gli.Swizzle Blue = 2|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Swizzle|Gli.Swizzle ChannelFirst = 0|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Swizzle|Gli.Swizzle ChannelLast = 3|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Swizzle|Gli.Swizzle First = 0|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Swizzle|Gli.Swizzle Green = 1|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Swizzle|Gli.Swizzle Last = 5|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Swizzle|Gli.Swizzle One = 5|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Swizzle|Gli.Swizzle Red = 0|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Swizzle|Gli.Swizzle Zero = 4|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|struct|-|Gli.Swizzles|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|constructor|Gli.Swizzles|Gli.Swizzles()|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Swizzles|Gli.Swizzles Identity|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|field|Gli.Swizzles|Gli.Swizzle A|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|field|Gli.Swizzles|Gli.Swizzle B|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|field|Gli.Swizzles|Gli.Swizzle G|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|field|Gli.Swizzles|Gli.Swizzle R|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum|-|Gli.Target|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Target|Gli.Target Cube = 7|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Target|Gli.Target CubeArray = 8|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Target|Gli.Target Rect = 5|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Target|Gli.Target RectArray = 6|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Target|Gli.Target _1D = 0|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Target|Gli.Target _1DArray = 1|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Target|Gli.Target _2D = 2|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Target|Gli.Target _2DArray = 3|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|enum-member|Gli.Target|Gli.Target _3D = 4|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|class|-|Gli.Texture|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|constructor|Gli.Texture|Gli.Texture()|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|constructor|Gli.Texture|Gli.Texture(Gli.Target target, Gli.Format format, int3 extent, Int64 layers, Int64 faces, Int64 levels, Gli.Swizzles swizzles)|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|constructor|Gli.Texture|Gli.Texture(Gli.Texture texture, Gli.Target target, Gli.Format format, Gli.Swizzles swizzles)|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|constructor|Gli.Texture|Gli.Texture(Gli.Texture texture, Gli.Target target, Gli.Format format, Int64 baseLayer, Int64 maxLayer, Int64 baseFace, Int64 maxFace, Int64 baseLevel, Int64 maxLevel, Gli.Swizzles swizzles)|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|constructor|Gli.Texture|Gli.Texture(ReadOnlySpan<Byte> data)|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|constructor|Gli.Texture|Gli.Texture(String filePath)|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|Gli.Texture|Void Dispose()|public sealed|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|Gli.Texture|Byte* ImageData(Int32 level, Int32 layer, Int32 face)|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|Gli.Texture|int3 ImageExtent(Int32 level)|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|Gli.Texture|Int64 ImageRowPitch(Int32 level)|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|Gli.Texture|Int64 ImageSize(Int32 level)|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|Gli.Texture|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|Gli.Texture|Boolean Save(String filePath)|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|int3 BlockExtent|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|Int64 BlockSize|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|Byte* Data|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|int3 Extent|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|Int64 Faces|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|Gli.Format Format|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|Boolean IsCompressed|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|Int64 Layers|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|Int64 Levels|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|Int64 Size|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|property|Gli.Texture|Gli.Target Target|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|class|-|GliTargetExtensions|public|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|GliTargetExtensions|Int32 DimensionCount(Gli.Target target)|public static|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|GliTargetExtensions|Boolean Is1d(Gli.Target target)|public static|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|GliTargetExtensions|Boolean Is2d(Gli.Target target)|public static|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|GliTargetExtensions|Boolean Is3d(Gli.Target target)|public static|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|GliTargetExtensions|Boolean IsArray(Gli.Target target)|public static|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|GliTargetExtensions|Boolean IsCube(Gli.Target target)|public static|Ahwoo.BRUTAL.Gli@2026.10.2
+Brutal.GliApi|method|GliTargetExtensions|Boolean IsRect(Gli.Target target)|public static|Ahwoo.BRUTAL.Gli@2026.10.2

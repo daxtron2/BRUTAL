@@ -1,0 +1,76 @@
+# Brutal.Vulkan.Vma public enum members
+
+Command: `python docs/tools/gen_type_index.py Brutal.Vulkan.Vma --output docs/api/vulkan-vma.index.md --enums-output docs/api/vulkan-vma.enums.md`
+
+Source: `Brutal.Vulkan.Vma/`. Every member of every public enum is listed with its value. A value shown as an expression is the initializer copied from source. A value shown as a number is either an explicit literal or the implicit ordinal.
+
+| Enum | Member | Value | File |
+| --- | --- | --- | --- |
+| `VmaAllocationCreateFlags` | `CanAliasBit` | `0x00000200` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `DedicatedMemoryBit` | `0x00000001` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `DontBindBit` | `0x00000080` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `FlagBitsMaxEnum` | `0x7FFFFFFF` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `HostAccessAllowTransferInsteadBit` | `0x00001000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `HostAccessRandomBit` | `0x00000800` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `HostAccessSequentialWriteBit` | `0x00000400` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `MappedBit` | `0x00000004` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `NeverAllocateBit` | `0x00000002` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `None` | `0` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `StrategyBestFitBit` | `0x00010000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `StrategyFirstFitBit` | `0x00020000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `StrategyMask` | `0x00070000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `StrategyMinMemoryBit` | `0x00010000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `StrategyMinOffsetBit` | `0x00040000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `StrategyMinTimeBit` | `0x00020000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `UpperAddressBit` | `0x00000040` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `UserDataCopyStringBit` | `0x00000020` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocationCreateFlags` | `WithinBudgetBit` | `0x00000100` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocationCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `AmdDeviceCoherentMemoryBit` | `0x00000010` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `BufferDeviceAddressBit` | `0x00000020` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `ExternallySynchronizedBit` | `0x00000001` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `ExtMemoryBudgetBit` | `0x00000008` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `ExtMemoryPriorityBit` | `0x00000040` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `FlagBitsMaxEnum` | `0x7FFFFFFF` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `KhrBindMemory2Bit` | `0x00000004` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `KhrDedicatedAllocationBit` | `0x00000002` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `KhrExternalMemoryWin32Bit` | `0x00000200` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `KhrMaintenance4Bit` | `0x00000080` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `KhrMaintenance5Bit` | `0x00000100` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaAllocatorCreateFlags` | `None` | `0` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaAllocatorCreateFlags.gen.cs` |
+| `VmaDefragmentationFlags` | `FlagAlgorithmBalancedBit` | `0x00000002` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaDefragmentationFlags.gen.cs` |
+| `VmaDefragmentationFlags` | `FlagAlgorithmExtensiveBit` | `0x00000008` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaDefragmentationFlags.gen.cs` |
+| `VmaDefragmentationFlags` | `FlagAlgorithmFastBit` | `0x00000001` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaDefragmentationFlags.gen.cs` |
+| `VmaDefragmentationFlags` | `FlagAlgorithmFullBit` | `0x00000004` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaDefragmentationFlags.gen.cs` |
+| `VmaDefragmentationFlags` | `FlagAlgorithmMask` | `0x0000000F` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaDefragmentationFlags.gen.cs` |
+| `VmaDefragmentationFlags` | `FlagBitsMaxEnum` | `0x7FFFFFFF` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaDefragmentationFlags.gen.cs` |
+| `VmaDefragmentationFlags` | `None` | `0` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaDefragmentationFlags.gen.cs` |
+| `VmaDefragmentationMoveOperation` | `Copy` | `0x00000000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaDefragmentationMoveOperation.gen.cs` |
+| `VmaDefragmentationMoveOperation` | `Destroy` | `0x00000002` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaDefragmentationMoveOperation.gen.cs` |
+| `VmaDefragmentationMoveOperation` | `Ignore` | `0x00000001` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaDefragmentationMoveOperation.gen.cs` |
+| `VmaMemoryUsage` | `Auto` | `0x00000007` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaMemoryUsage` | `AutoPreferDevice` | `0x00000008` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaMemoryUsage` | `AutoPreferHost` | `0x00000009` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaMemoryUsage` | `CpuCopy` | `0x00000005` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaMemoryUsage` | `CpuOnly` | `0x00000002` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaMemoryUsage` | `CpuToGpu` | `0x00000003` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaMemoryUsage` | `GpuLazilyAllocated` | `0x00000006` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaMemoryUsage` | `GpuOnly` | `0x00000001` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaMemoryUsage` | `GpuToCpu` | `0x00000004` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaMemoryUsage` | `MaxEnum` | `0x7FFFFFFF` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaMemoryUsage` | `Unknown` | `0x00000000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaMemoryUsage.gen.cs` |
+| `VmaPoolCreateFlags` | `AlgorithmMask` | `0x00000004` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaPoolCreateFlags.gen.cs` |
+| `VmaPoolCreateFlags` | `FlagBitsMaxEnum` | `0x7FFFFFFF` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaPoolCreateFlags.gen.cs` |
+| `VmaPoolCreateFlags` | `IgnoreBufferImageGranularityBit` | `0x00000002` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaPoolCreateFlags.gen.cs` |
+| `VmaPoolCreateFlags` | `LinearAlgorithmBit` | `0x00000004` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaPoolCreateFlags.gen.cs` |
+| `VmaPoolCreateFlags` | `None` | `0` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaPoolCreateFlags.gen.cs` |
+| `VmaVirtualAllocationCreateFlags` | `FlagBitsMaxEnum` | `0x7FFFFFFF` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualAllocationCreateFlags.gen.cs` |
+| `VmaVirtualAllocationCreateFlags` | `None` | `0` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualAllocationCreateFlags.gen.cs` |
+| `VmaVirtualAllocationCreateFlags` | `StrategyMask` | `0x00070000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualAllocationCreateFlags.gen.cs` |
+| `VmaVirtualAllocationCreateFlags` | `StrategyMinMemoryBit` | `0x00010000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualAllocationCreateFlags.gen.cs` |
+| `VmaVirtualAllocationCreateFlags` | `StrategyMinOffsetBit` | `0x00040000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualAllocationCreateFlags.gen.cs` |
+| `VmaVirtualAllocationCreateFlags` | `StrategyMinTimeBit` | `0x00020000` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualAllocationCreateFlags.gen.cs` |
+| `VmaVirtualAllocationCreateFlags` | `UpperAddressBit` | `0x00000040` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualAllocationCreateFlags.gen.cs` |
+| `VmaVirtualBlockCreateFlags` | `AlgorithmMask` | `0x00000001` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualBlockCreateFlags.gen.cs` |
+| `VmaVirtualBlockCreateFlags` | `FlagBitsMaxEnum` | `0x7FFFFFFF` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualBlockCreateFlags.gen.cs` |
+| `VmaVirtualBlockCreateFlags` | `LinearAlgorithmBit` | `0x00000001` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualBlockCreateFlags.gen.cs` |
+| `VmaVirtualBlockCreateFlags` | `None` | `0` | `Brutal.Vulkan.Vma/Generated/Types/Enums/VmaVirtualBlockCreateFlags.gen.cs` |

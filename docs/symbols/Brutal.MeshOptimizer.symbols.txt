@@ -1,0 +1,120 @@
+Brutal.MeshOptimizer|struct|-|MeshOptBounds|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptBounds|float3 Center|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptBounds|float3 ConeApex|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptBounds|float3 ConeAxis|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptBounds|byte3 ConeAxisS8|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptBounds|Single ConeCutoff|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptBounds|Byte ConeCutoffS8|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptBounds|Single Radius|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|struct|-|MeshOptCoverageStatistics|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptCoverageStatistics|float3 Coverage|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptCoverageStatistics|Single Extent|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|enum|-|MeshOptEncodeExpMode|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|enum-member|MeshOptEncodeExpMode|MeshOptEncodeExpMode EncodeExpClamped = 3|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|enum-member|MeshOptEncodeExpMode|MeshOptEncodeExpMode EncodeExpSeparate = 0|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|enum-member|MeshOptEncodeExpMode|MeshOptEncodeExpMode EncodeExpSharedComponent = 2|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|enum-member|MeshOptEncodeExpMode|MeshOptEncodeExpMode EncodeExpSharedVector = 1|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|struct|-|MeshOptMeshlet|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptMeshlet|Int32 TriangleCount|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptMeshlet|Int32 TriangleOffset|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptMeshlet|Int32 VertexCount|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptMeshlet|Int32 VertexOffset|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|struct|-|MeshOptOverdrawStatistics|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptOverdrawStatistics|Single Overdraw|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptOverdrawStatistics|Int32 PixelsCovered|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptOverdrawStatistics|Int32 PixelsShaded|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|struct|-|MeshOptStream|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptStream|Ptr Data|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptStream|ByteSize64 Size|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptStream|ByteSize64 Stride|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|struct|-|MeshOptVertexCacheStatistics|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptVertexCacheStatistics|Single Acmr|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptVertexCacheStatistics|Single Atvr|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptVertexCacheStatistics|Int32 VerticesTransformed|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptVertexCacheStatistics|Int32 WarpsExecuted|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|struct|-|MeshOptVertexFetchStatistics|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptVertexFetchStatistics|Int32 BytesFetched|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|field|MeshOptVertexFetchStatistics|Single Overfetch|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|class|-|MeshOptimizer|public|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|MeshOptCoverageStatistics AnalyzeCoverage(Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|MeshOptOverdrawStatistics AnalyzeOverdraw(Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|MeshOptVertexCacheStatistics AnalyzeVertexCache(Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount, Int32 cacheSize, Int32 warpSize, Int32 primgroupSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|MeshOptVertexFetchStatistics AnalyzeVertexFetch(Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount, ByteSize64 vertexSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 BuildMeshlets(Ptr<MeshOptMeshlet> meshlets, Ptr<Int32> meshletVertices, Ptr<Byte> meshletTriangles, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, ByteSize64 maxVertices, ByteSize64 maxTriangles, Single coneWeight)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 BuildMeshletsBound(Int64 indexCount, ByteSize64 maxVertices, ByteSize64 maxTriangles)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 BuildMeshletsFlex(Ptr<MeshOptMeshlet> meshlets, Ptr<Int32> meshletVertices, Ptr<Byte> meshletTriangles, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, ByteSize64 maxVertices, ByteSize64 minTriangles, ByteSize64 maxTriangles, Single coneWeight, Single splitFactor)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 BuildMeshletsScan(Ptr<MeshOptMeshlet> meshlets, Ptr<Int32> meshletVertices, Ptr<Byte> meshletTriangles, Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount, ByteSize64 maxVertices, ByteSize64 maxTriangles)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 BuildMeshletsSpatial(Ptr<MeshOptMeshlet> meshlets, Ptr<Int32> meshletVertices, Ptr<Byte> meshletTriangles, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, ByteSize64 maxVertices, ByteSize64 minTriangles, ByteSize64 maxTriangles, Single fillWeight)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|MeshOptBounds ComputeClusterBounds(Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|MeshOptBounds ComputeMeshletBounds(Ptr<Int32> meshletVertices, Ptr<Byte> meshletTriangles, Int64 triangleCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|MeshOptBounds ComputeSphereBounds(Ptr<Single> positions, Int64 count, ByteSize64 positionsStride, Ptr<Single> radii, ByteSize64 radiiStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void DecodeFilterColor(Ptr buffer, Int64 count, ByteSize64 stride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void DecodeFilterExp(Ptr buffer, Int64 count, ByteSize64 stride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void DecodeFilterOct(Ptr buffer, Int64 count, ByteSize64 stride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void DecodeFilterQuat(Ptr buffer, Int64 count, ByteSize64 stride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Int32 DecodeIndexBuffer(Ptr destination, Int64 indexCount, ByteSize64 indexSize, Ptr<Byte> buffer, ByteSize64 bufferSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Int32 DecodeIndexSequence(Ptr destination, Int64 indexCount, ByteSize64 indexSize, Ptr<Byte> buffer, ByteSize64 bufferSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Int32 DecodeIndexVersion(Ptr<Byte> buffer, ByteSize64 bufferSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Int32 DecodeMeshlet(Ptr vertices, Int64 vertexCount, ByteSize64 vertexSize, Ptr triangles, Int64 triangleCount, ByteSize64 triangleSize, Ptr<Byte> buffer, ByteSize64 bufferSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Int32 DecodeMeshletRaw(Ptr<Int32> vertices, Int64 vertexCount, Ptr<Int32> triangles, Int64 triangleCount, Ptr<Byte> buffer, ByteSize64 bufferSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Int32 DecodeVertexBuffer(Ptr destination, Int64 vertexCount, ByteSize64 vertexSize, Ptr<Byte> buffer, ByteSize64 bufferSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Int32 DecodeVertexVersion(Ptr<Byte> buffer, ByteSize64 bufferSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Single DequantizeHalf(UInt16 h)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void EncodeFilterColor(Ptr destination, Int64 count, ByteSize64 stride, Int32 bits, Ptr<Single> data)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void EncodeFilterExp(Ptr destination, Int64 count, ByteSize64 stride, Int32 bits, Ptr<Single> data, MeshOptEncodeExpMode mode)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void EncodeFilterOct(Ptr destination, Int64 count, ByteSize64 stride, Int32 bits, Ptr<Single> data)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void EncodeFilterQuat(Ptr destination, Int64 count, ByteSize64 stride, Int32 bits, Ptr<Single> data)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 EncodeIndexBuffer(Ptr<Byte> buffer, ByteSize64 bufferSize, Ptr<Int32> indices, Int64 indexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 EncodeIndexBufferBound(Int64 indexCount, Int64 vertexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 EncodeIndexSequence(Ptr<Byte> buffer, ByteSize64 bufferSize, Ptr<Int32> indices, Int64 indexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 EncodeIndexSequenceBound(Int64 indexCount, Int64 vertexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void EncodeIndexVersion(Int32 version)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 EncodeMeshlet(Ptr<Byte> buffer, ByteSize64 bufferSize, Ptr<Int32> vertices, Int64 vertexCount, Ptr<Byte> triangles, Int64 triangleCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 EncodeMeshletBound(ByteSize64 maxVertices, ByteSize64 maxTriangles)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 EncodeVertexBuffer(Ptr<Byte> buffer, ByteSize64 bufferSize, Ptr vertices, Int64 vertexCount, ByteSize64 vertexSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 EncodeVertexBufferBound(Int64 vertexCount, ByteSize64 vertexSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 EncodeVertexBufferLevel(Ptr<Byte> buffer, ByteSize64 bufferSize, Ptr vertices, Int64 vertexCount, ByteSize64 vertexSize, Int32 level, Int32 version)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void EncodeVertexVersion(Int32 version)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 ExtractMeshletIndices(Ptr<Int32> vertices, Ptr<Byte> triangles, Ptr<Int32> indices, Int64 indexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void GenerateAdjacencyIndexBuffer(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void GeneratePositionRemap(Ptr<Int32> destination, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 GenerateProvokingIndexBuffer(Ptr<Int32> destination, Ptr<Int32> reorder, Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void GenerateShadowIndexBuffer(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr vertices, Int64 vertexCount, ByteSize64 vertexSize, ByteSize64 vertexStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void GenerateShadowIndexBufferMulti(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount, Ptr<MeshOptStream> streams, Int64 streamCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void GenerateTangents(Ptr<Single> result, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, Ptr<Single> vertexNormals, ByteSize64 vertexNormalsStride, Ptr<Single> vertexUvs, ByteSize64 vertexUvsStride, Int32 options)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void GenerateTessellationIndexBuffer(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 GenerateVertexRemap(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr vertices, Int64 vertexCount, ByteSize64 vertexSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 GenerateVertexRemapCustom(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride,  callback, Ptr context)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 GenerateVertexRemapMulti(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount, Ptr<MeshOptStream> streams, Int64 streamCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 OpacityMapCompact(Ptr<Byte> data, ByteSize64 dataSize, Ptr<Byte> levels, Ptr<Int32> offsets, Int64 ommCount, Ptr<Int32> ommIndices, Int64 triangleCount, Int32 states)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 OpacityMapEntrySize(Int32 level, Int32 states)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 OpacityMapMeasure(Ptr<Byte> levels, Ptr<Int32> sources, Ptr<Int32> ommIndices, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexUvs, Int64 vertexCount, ByteSize64 vertexUvsStride, Int32 textureWidth, Int32 textureHeight, Int32 maxLevel, Single targetEdge)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void OpacityMapRasterize(Ptr<Byte> result, Int32 level, Int32 states, Ptr<Single> uv0, Ptr<Single> uv1, Ptr<Single> uv2, Ptr<Byte> textureData, ByteSize64 textureStride, ByteSize64 texturePitch, Int32 textureWidth, Int32 textureHeight)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void OptimizeMeshlet(Ptr<Int32> meshletVertices, Ptr<Byte> meshletTriangles, Int64 triangleCount, Int64 vertexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void OptimizeMeshletLevel(Ptr<Int32> meshletVertices, Int64 vertexCount, Ptr<Byte> meshletTriangles, Int64 triangleCount, Int32 level)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void OptimizeOverdraw(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, Single threshold)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void OptimizeVertexCache(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void OptimizeVertexCacheFifo(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount, Int32 cacheSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void OptimizeVertexCacheStrip(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 OptimizeVertexFetch(Ptr destination, Ptr<Int32> indices, Int64 indexCount, Ptr vertices, Int64 vertexCount, ByteSize64 vertexSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 OptimizeVertexFetchRemap(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 PartitionClusters(Ptr<Int32> destination, Ptr<Int32> clusterIndices, Int64 totalIndexCount, Ptr<Int32> clusterIndexCounts, Int64 clusterCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, ByteSize64 targetPartitionSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Single QuantizeFloat(Single v, Int32 n)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|UInt16 QuantizeHalf(Single v)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void RemapIndexBuffer(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr<Int32> remap)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void RemapVertexBuffer(Ptr destination, Ptr vertices, Int64 vertexCount, ByteSize64 vertexSize, Ptr<Int32> remap)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void SetAllocator( allocate,  deallocate)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 Simplify(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, Int64 targetIndexCount, Single targetError, Int32 options, Ptr<Single> resultError)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 SimplifyPoints(Ptr<Int32> destination, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, Ptr<Single> vertexColors, ByteSize64 vertexColorsStride, Single colorWeight, Int64 targetVertexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 SimplifyPrune(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, Single targetError)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Single SimplifyScale(Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 SimplifySloppy(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, Ptr<Byte> vertexLock, Int64 targetIndexCount, Single targetError, Ptr<Single> resultError)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 SimplifyWithAttributes(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, Ptr<Single> vertexAttributes, ByteSize64 vertexAttributesStride, Ptr<Single> attributeWeights, Int64 attributeCount, Ptr<Byte> vertexLock, Int64 targetIndexCount, Single targetError, Int32 options, Ptr<Single> resultError)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 SimplifyWithUpdate(Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, Ptr<Single> vertexAttributes, ByteSize64 vertexAttributesStride, Ptr<Single> attributeWeights, Int64 attributeCount, Ptr<Byte> vertexLock, Int64 targetIndexCount, Single targetError, Int32 options, Ptr<Single> resultError)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void SpatialClusterPoints(Ptr<Int32> destination, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride, ByteSize64 clusterSize)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void SpatialSortRemap(Ptr<Int32> destination, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|Void SpatialSortTriangles(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Ptr<Single> vertexPositions, Int64 vertexCount, ByteSize64 vertexPositionsStride)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 Stripify(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Int64 vertexCount, Int32 restartIndex)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 StripifyBound(Int64 indexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 Unstripify(Ptr<Int32> destination, Ptr<Int32> indices, Int64 indexCount, Int32 restartIndex)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2
+Brutal.MeshOptimizer|method|MeshOptimizer|ByteSize64 UnstripifyBound(Int64 indexCount)|public static|Ahwoo.BRUTAL.MeshOptimizer@2026.10.2

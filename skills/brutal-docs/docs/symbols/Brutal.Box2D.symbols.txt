@@ -1,0 +1,1308 @@
+Brutal.Box2DApi|struct|-|B2Aabb|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Aabb|float2 LowerBound|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Aabb|float2 UpperBound|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2AllocFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2AllocFcn|B2AllocFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2AllocFcn|IAsyncResult BeginInvoke(UInt32 size, Int32 alignment, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2AllocFcn|Void* EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2AllocFcn|Void* Invoke(UInt32 size, Int32 alignment)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2AssertFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2AssertFcn|B2AssertFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2AssertFcn|IAsyncResult BeginInvoke(Byte* condition, Byte* fileName, Int32 lineNumber, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2AssertFcn|Int32 EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2AssertFcn|Int32 Invoke(Byte* condition, Byte* fileName, Int32 lineNumber)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Body|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void ApplyAngularImpulse(Single impulse, Bool8 wake)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void ApplyForce(float2 force, float2 point, Bool8 wake)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void ApplyForceToCenter(float2 force, Bool8 wake)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void ApplyLinearImpulse(float2 impulse, float2 point, Bool8 wake)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void ApplyLinearImpulseToCenter(float2 impulse, Bool8 wake)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void ApplyMassFromShapes()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void ApplyTorque(Single torque, Bool8 wake)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2Aabb ComputeAabb()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2Shape CreateCapsuleShape(in B2ShapeDef def, in B2Capsule capsule)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2Chain CreateChain(in B2ChainDef def)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2Shape CreateCircleShape(in B2ShapeDef def, in B2Circle circle)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2Shape CreatePolygonShape(in B2ShapeDef def, in B2Polygon polygon)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2Shape CreateSegmentShape(in B2ShapeDef def, in B2Segment segment)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void Disable()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void Dispose()|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void Enable()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void EnableContactEvents(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void EnableHitEvents(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void EnableSleep(Bool8 enableSleep)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Boolean Equals(B2Body other)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Boolean Equals(B2Body x, B2Body y)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Single GetAngularDamping()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Single GetAngularVelocity()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2BodyType GetBodyType()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Int32 GetContactCapacity()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Int32 GetContactData(in B2ContactData contactData, Int32 capacity)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Single GetGravityScale()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Int32 GetHashCode(B2Body obj)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Int32 GetJointCount()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Single GetLinearDamping()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|float2 GetLinearVelocity()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|float2 GetLocalCenterOfMass()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|float2 GetLocalPoint(float2 worldPoint)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|float2 GetLocalPointVelocity(float2 localPoint)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|float2 GetLocalVector(float2 worldVector)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Single GetMass()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2MassData GetMassData()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Byte* GetName()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|float2 GetPosition()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2Rot GetRotation()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Single GetRotationalInertia()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Int32 GetShapeCount()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Int32 GetShapes(in B2Shape shapeArray, Int32 capacity)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Single GetSleepThreshold()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2Transform GetTransform()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void* GetUserData()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|B2World GetWorld()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|float2 GetWorldCenterOfMass()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|float2 GetWorldPoint(float2 localPoint)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|float2 GetWorldPointVelocity(float2 worldPoint)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|float2 GetWorldVector(float2 localVector)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Bool8 IsAwake()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Bool8 IsBullet()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Bool8 IsEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Bool8 IsFixedRotation()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Bool8 IsSleepEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Bool8 IsValid()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetAngularDamping(Single angularDamping)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetAngularVelocity(Single angularVelocity)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetAwake(Bool8 awake)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetBullet(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetFixedRotation(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetGravityScale(Single gravityScale)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetLinearDamping(Single linearDamping)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetLinearVelocity(float2 linearVelocity)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetMassData(B2MassData massData)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetName(Byte* name)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetSleepThreshold(Single sleepThreshold)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetTargetTransform(B2Transform target, Single timeStep)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetTransform(float2 position, B2Rot rotation)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetType(B2BodyType type)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|Void SetUserData(IntPtr userData)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Body|String ToString()|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Body|UInt16 Generation|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Body|Int32 Index1|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Body|UInt16 World0|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2BodyDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2BodyDef|B2BodyDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Bool8 AllowFastRotation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Single AngularDamping|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Single AngularVelocity|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|B2BodyDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Bool8 EnableSleep|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Bool8 FixedRotation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Single GravityScale|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Bool8 IsAwake|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Bool8 IsBullet|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Bool8 IsEnabled|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Single LinearDamping|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|float2 LinearVelocity|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Byte* Name|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|float2 Position|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|B2Rot Rotation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Single SleepThreshold|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|B2BodyType Type|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2BodyEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyEvents|Int32 MoveCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyEvents|B2BodyMoveEvent* MoveEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2BodyMoveEvent|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyMoveEvent|B2Body BodyId|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyMoveEvent|Bool8 FellAsleep|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyMoveEvent|B2Transform Transform|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2BodyMoveEvent|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum|-|B2BodyType|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2BodyType|B2BodyType Dynamic = 2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2BodyType|B2BodyType Kinematic = 1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2BodyType|B2BodyType Static = 0|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2BodyType|B2BodyType TypeCount = 3|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Capsule|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Capsule|float2 Center1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Capsule|float2 Center2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Capsule|Single Radius|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2CastOutput|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CastOutput|Single Fraction|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CastOutput|Bool8 Hit|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CastOutput|Int32 Iterations|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CastOutput|float2 Normal|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CastOutput|float2 Point|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2CastResultFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2CastResultFcn|B2CastResultFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2CastResultFcn|IAsyncResult BeginInvoke(B2Shape shapeId, float2 point, float2 normal, Single fraction, IntPtr context, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2CastResultFcn|Single EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2CastResultFcn|Single Invoke(B2Shape shapeId, float2 point, float2 normal, Single fraction, IntPtr context)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Chain|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Void Dispose()|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Boolean Equals(B2Chain other)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Boolean Equals(B2Chain x, B2Chain y)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Single GetFriction()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Int32 GetHashCode(B2Chain obj)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Int32 GetMaterial()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Single GetRestitution()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Int32 GetSegmentCount()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Int32 GetSegments(in B2Shape segmentArray, Int32 capacity)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|B2World GetWorld()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Bool8 IsValid()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Void SetFriction(Single friction)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Void SetMaterial(Int32 material)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|Void SetRestitution(Single restitution)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Chain|String ToString()|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Chain|UInt16 Generation|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Chain|Int32 Index1|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Chain|UInt16 World0|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ChainDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2ChainDef|B2ChainDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainDef|Int32 Count|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainDef|B2ChainDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainDef|Bool8 EnableSensorEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainDef|B2Filter Filter|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainDef|Bool8 IsLoop|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainDef|Int32 MaterialCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainDef|B2SurfaceMaterial* Materials|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainDef|float2* Points|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ChainSegment|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainSegment|Int32 ChainId|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainSegment|float2 Ghost1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainSegment|float2 Ghost2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ChainSegment|B2Segment Segment|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Circle|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Circle|float2 Center|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Circle|Single Radius|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2CollisionPlane|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CollisionPlane|Bool8 ClipVelocity|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CollisionPlane|B2Plane Plane|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CollisionPlane|Single Push|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CollisionPlane|Single PushLimit|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Contact|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ContactBeginTouchEvent|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactBeginTouchEvent|B2Manifold Manifold|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactBeginTouchEvent|B2Shape ShapeIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactBeginTouchEvent|B2Shape ShapeIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ContactData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactData|B2Manifold Manifold|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactData|B2Shape ShapeIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactData|B2Shape ShapeIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ContactEndTouchEvent|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactEndTouchEvent|B2Shape ShapeIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactEndTouchEvent|B2Shape ShapeIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ContactEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactEvents|Int32 BeginCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactEvents|B2ContactBeginTouchEvent* BeginEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactEvents|Int32 EndCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactEvents|B2ContactEndTouchEvent* EndEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactEvents|Int32 HitCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactEvents|B2ContactHitEvent* HitEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ContactHitEvent|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactHitEvent|Single ApproachSpeed|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactHitEvent|float2 Normal|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactHitEvent|float2 Point|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactHitEvent|B2Shape ShapeIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ContactHitEvent|B2Shape ShapeIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2CosSin|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CosSin|Single Cosine|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2CosSin|Single Sine|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Counters|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|Int32 BodyCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|Int32 ByteCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|B2Counters.<ColorCounts>e__FixedBuffer ColorCounts|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|Int32 ContactCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|Int32 IslandCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|Int32 JointCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|Int32 ShapeCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|Int32 StackUsed|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|Int32 StaticTreeHeight|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|Int32 TaskCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters|Int32 TreeHeight|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Counters.<ColorCounts>e__FixedBuffer|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Counters.<ColorCounts>e__FixedBuffer|Int32 FixedElementField|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2CustomFilterFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2CustomFilterFcn|B2CustomFilterFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2CustomFilterFcn|IAsyncResult BeginInvoke(B2Shape shapeIdA, B2Shape shapeIdB, IntPtr context, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2CustomFilterFcn|Bool8 EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2CustomFilterFcn|Bool8 Invoke(B2Shape shapeIdA, B2Shape shapeIdB, IntPtr context)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2DebugDraw|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2DebugDraw|B2DebugDraw()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Void* Context|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|B2DebugDraw Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawBodyNames|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawBounds|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|IntPtr DrawCircleFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawContactFeatures|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawContactImpulses|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawContactNormals|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawContacts|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawFrictionImpulses|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawGraphColors|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawIslands|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawJointExtras|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawJoints|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawMass|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|IntPtr DrawPointFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|IntPtr DrawPolygonFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|IntPtr DrawSegmentFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 DrawShapes|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|IntPtr DrawSolidCapsuleFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|IntPtr DrawSolidCircleFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|IntPtr DrawSolidPolygonFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|IntPtr DrawStringFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|IntPtr DrawTransformFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|B2Aabb DrawingBounds|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DebugDraw|Bool8 UseDrawingBounds|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2DistanceInput|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceInput|B2ShapeProxy ProxyA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceInput|B2ShapeProxy ProxyB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceInput|B2Transform TransformA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceInput|B2Transform TransformB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceInput|Bool8 UseRadii|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2DistanceJoint|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2DistanceJoint|B2DistanceJoint()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Void EnableLimit(Bool8 enableLimit)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Void EnableMotor(Bool8 enableMotor)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Void EnableSpring(Bool8 enableSpring)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Single GetCurrentLength()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Single GetLength()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Single GetMaxLength()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Single GetMaxMotorForce()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Single GetMinLength()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Single GetMotorForce()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Single GetMotorSpeed()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Single GetSpringDampingRatio()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Single GetSpringHertz()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Bool8 IsLimitEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Bool8 IsMotorEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Bool8 IsSpringEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Void SetLength(Single length)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Void SetLengthRange(Single minLength, Single maxLength)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Void SetMaxMotorForce(Single force)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Void SetMotorSpeed(Single motorSpeed)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Void SetSpringDampingRatio(Single dampingRatio)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DistanceJoint|Void SetSpringHertz(Single hertz)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2DistanceJointDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2DistanceJointDef|B2DistanceJointDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|B2Body BodyIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|B2Body BodyIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Bool8 CollideConnected|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Single DampingRatio|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|B2DistanceJointDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Bool8 EnableLimit|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Bool8 EnableMotor|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Bool8 EnableSpring|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Single Hertz|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Single Length|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|float2 LocalAnchorA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|float2 LocalAnchorB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Single MaxLength|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Single MaxMotorForce|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Single MinLength|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Single MotorSpeed|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceJointDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2DistanceOutput|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceOutput|Single Distance|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceOutput|Int32 Iterations|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceOutput|float2 Normal|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceOutput|float2 PointA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceOutput|float2 PointB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DistanceOutput|Int32 SimplexCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2DynamicTree|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Int32 CreateProxy(B2Aabb aabb, UInt64 categoryBits, UInt64 userData)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Void Destroy()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Void DestroyProxy(Int32 proxyId)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Void EnlargeProxy(Int32 proxyId, B2Aabb aabb)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|B2Aabb GetAabb(Int32 proxyId)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Single GetAreaRatio()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Int32 GetByteCount()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|UInt64 GetCategoryBits(Int32 proxyId)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Int32 GetHeight()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Int32 GetProxyCount()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|B2Aabb GetRootBounds()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|UInt64 GetUserData(Int32 proxyId)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Void MoveProxy(Int32 proxyId, B2Aabb aabb)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|B2TreeStats Query(B2Aabb aabb, UInt64 maskBits, B2TreeQueryCallbackFcn callback, IntPtr context)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|B2TreeStats RayCast(in B2RayCastInput input, UInt64 maskBits, B2TreeRayCastCallbackFcn callback, IntPtr context)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Int32 Rebuild(Bool8 fullBuild)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Void SetCategoryBits(Int32 proxyId, UInt64 categoryBits)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|B2TreeStats ShapeCast(in B2ShapeCastInput input, UInt64 maskBits, B2TreeShapeCastCallbackFcn callback, IntPtr context)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Void Validate()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2DynamicTree|Void ValidateNoEnlarged()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|Int32* BinIndices|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|Int32 FreeList|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|B2Aabb* LeafBoxes|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|float2* LeafCenters|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|Int32* LeafIndices|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|Int32 NodeCapacity|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|Int32 NodeCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|B2TreeNode* Nodes|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|Int32 ProxyCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|Int32 RebuildCapacity|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2DynamicTree|Int32 Root|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2EnqueueTaskCallback|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2EnqueueTaskCallback|B2EnqueueTaskCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2EnqueueTaskCallback|IAsyncResult BeginInvoke(IntPtr task, Int32 itemCount, Int32 minRange, IntPtr taskContext, IntPtr userContext, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2EnqueueTaskCallback|Void* EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2EnqueueTaskCallback|Void* Invoke(IntPtr task, Int32 itemCount, Int32 minRange, IntPtr taskContext, IntPtr userContext)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ExplosionDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2ExplosionDef|B2ExplosionDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ExplosionDef|B2ExplosionDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ExplosionDef|Single Falloff|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ExplosionDef|Single ImpulsePerLength|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ExplosionDef|UInt64 MaskBits|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ExplosionDef|float2 Position|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ExplosionDef|Single Radius|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Filter|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2Filter|B2Filter()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Filter|UInt64 CategoryBits|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Filter|B2Filter Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Filter|Int32 GroupIndex|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Filter|UInt64 MaskBits|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2FilterJoint|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2FilterJoint|B2FilterJoint()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2FilterJointDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2FilterJointDef|B2FilterJointDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2FilterJointDef|B2Body BodyIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2FilterJointDef|B2Body BodyIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2FilterJointDef|B2FilterJointDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2FilterJointDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2FilterJointDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2FinishTaskCallback|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2FinishTaskCallback|B2FinishTaskCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2FinishTaskCallback|IAsyncResult BeginInvoke(IntPtr userTask, IntPtr userContext, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2FinishTaskCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2FinishTaskCallback|Void Invoke(IntPtr userTask, IntPtr userContext)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2FreeFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2FreeFcn|B2FreeFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2FreeFcn|IAsyncResult BeginInvoke(IntPtr mem, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2FreeFcn|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2FreeFcn|Void Invoke(IntPtr mem)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2FrictionCallback|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2FrictionCallback|B2FrictionCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2FrictionCallback|IAsyncResult BeginInvoke(Single frictionA, Int32 userMaterialIdA, Single frictionB, Int32 userMaterialIdB, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2FrictionCallback|Single EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2FrictionCallback|Single Invoke(Single frictionA, Int32 userMaterialIdA, Single frictionB, Int32 userMaterialIdB)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum|-|B2HexColor|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor AliceBlue = 15792383|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor AntiqueWhite = 16444375|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Aqua = 65535|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Aquamarine = 8388564|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Azure = 15794175|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Beige = 16119260|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Bisque = 16770244|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Black = 0|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor BlanchedAlmond = 16772045|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Blue = 255|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor BlueViolet = 9055202|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Box2DBlue = 3190463|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Box2DGreen = 9226532|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Box2DRed = 14430514|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Box2DYellow = 16772748|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Brown = 10824234|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Burlywood = 14596231|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor CadetBlue = 6266528|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Chartreuse = 8388352|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Chocolate = 13789470|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Coral = 16744272|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor CornflowerBlue = 6591981|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Cornsilk = 16775388|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Crimson = 14423100|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Cyan = 65535|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkBlue = 139|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkCyan = 35723|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkGoldenRod = 12092939|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkGray = 11119017|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkGreen = 25600|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkKhaki = 12433259|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkMagenta = 9109643|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkOliveGreen = 5597999|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkOrange = 16747520|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkOrchid = 10040012|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkRed = 9109504|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkSalmon = 15308410|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkSeaGreen = 9419919|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkSlateBlue = 4734347|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkSlateGray = 3100495|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkTurquoise = 52945|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DarkViolet = 9699539|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DeepPink = 16716947|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DeepSkyBlue = 49151|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DimGray = 6908265|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor DodgerBlue = 2003199|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor FireBrick = 11674146|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor FloralWhite = 16775920|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor ForestGreen = 2263842|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Fuchsia = 16711935|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Gainsboro = 14474460|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor GhostWhite = 16316671|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Gold = 16766720|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor GoldenRod = 14329120|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Gray = 8421504|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Green = 32768|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor GreenYellow = 11403055|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor HoneyDew = 15794160|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor HotPink = 16738740|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor IndianRed = 13458524|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Indigo = 4915330|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Ivory = 16777200|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Khaki = 15787660|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Lavender = 15132410|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LavenderBlush = 16773365|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LawnGreen = 8190976|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LemonChiffon = 16775885|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightBlue = 11393254|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightCoral = 15761536|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightCyan = 14745599|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightGoldenRodYellow = 16448210|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightGray = 13882323|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightGreen = 9498256|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightPink = 16758465|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightSalmon = 16752762|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightSeaGreen = 2142890|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightSkyBlue = 8900346|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightSlateGray = 7833753|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightSteelBlue = 11584734|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LightYellow = 16777184|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Lime = 65280|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor LimeGreen = 3329330|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Linen = 16445670|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Magenta = 16711935|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Maroon = 8388608|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MediumAquaMarine = 6737322|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MediumBlue = 205|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MediumOrchid = 12211667|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MediumPurple = 9662683|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MediumSeaGreen = 3978097|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MediumSlateBlue = 8087790|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MediumSpringGreen = 64154|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MediumTurquoise = 4772300|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MediumVioletRed = 13047173|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MidnightBlue = 1644912|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MintCream = 16121850|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor MistyRose = 16770273|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Moccasin = 16770229|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor NavajoWhite = 16768685|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Navy = 128|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor OldLace = 16643558|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Olive = 8421376|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor OliveDrab = 7048739|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Orange = 16753920|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor OrangeRed = 16729344|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Orchid = 14315734|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor PaleGoldenRod = 15657130|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor PaleGreen = 10025880|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor PaleTurquoise = 11529966|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor PaleVioletRed = 14381203|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor PapayaWhip = 16773077|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor PeachPuff = 16767673|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Peru = 13468991|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Pink = 16761035|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Plum = 14524637|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor PowderBlue = 11591910|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Purple = 8388736|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor RebeccaPurple = 6697881|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Red = 16711680|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor RosyBrown = 12357519|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor RoyalBlue = 4286945|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor SaddleBrown = 9127187|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Salmon = 16416882|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor SandyBrown = 16032864|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor SeaGreen = 3050327|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor SeaShell = 16774638|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Sienna = 10506797|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Silver = 12632256|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor SkyBlue = 8900331|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor SlateBlue = 6970061|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor SlateGray = 7372944|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Snow = 16775930|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor SpringGreen = 65407|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor SteelBlue = 4620980|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Tan = 13808780|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Teal = 32896|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Thistle = 14204888|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Tomato = 16737095|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Turquoise = 4251856|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Violet = 15631086|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Wheat = 16113331|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor White = 16777215|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor WhiteSmoke = 16119285|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor Yellow = 16776960|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2HexColor|B2HexColor YellowGreen = 10145074|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Hull|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Hull|Int32 Count|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Hull|float2_8 Points|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2Joint|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2Joint|B2Joint()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void Dispose()|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Boolean Equals(B2Joint x, B2Joint y)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Single GetAngularSeparation()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|B2Body GetBodyA()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|B2Body GetBodyB()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Bool8 GetCollideConnected()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|float2 GetConstraintForce()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Single GetConstraintTorque()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void GetConstraintTuning(in Single hertz, in Single dampingRatio)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Int32 GetHashCode(B2Joint obj)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|B2JointType GetJointType()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Single GetLinearSeparation()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|float2 GetLocalAnchorA()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|float2 GetLocalAnchorB()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|float2 GetLocalAxisA()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Single GetReferenceAngle()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void* GetUserData()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|B2World GetWorld()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Bool8 IsValid()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void SetCollideConnected(Bool8 shouldCollide)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void SetConstraintTuning(Single hertz, Single dampingRatio)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void SetLocalAnchorA(float2 localAnchor)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void SetLocalAnchorB(float2 localAnchor)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void SetLocalAxisA(float2 localAxis)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void SetReferenceAngle(Single angleInRadians)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void SetUserData(IntPtr userData)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Joint|Void WakeBodies()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Joint|UInt16 Generation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Joint|Int32 Index1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Joint|UInt16 World0|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum|-|B2JointType|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2JointType|B2JointType Distance = 0|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2JointType|B2JointType Filter = 1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2JointType|B2JointType Motor = 2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2JointType|B2JointType Mouse = 3|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2JointType|B2JointType Prismatic = 4|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2JointType|B2JointType Revolute = 5|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2JointType|B2JointType Weld = 6|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2JointType|B2JointType Wheel = 7|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Manifold|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Manifold|float2 Normal|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Manifold|Int32 PointCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Manifold|B2ManifoldPoint_2 Points|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Manifold|Single RollingImpulse|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ManifoldPoint|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint|float2 AnchorA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint|float2 AnchorB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint|UInt16 Id|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint|Single NormalImpulse|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint|Single NormalVelocity|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint|Bool8 Persisted|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint|float2 Point|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint|Single Separation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint|Single TangentImpulse|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint|Single TotalNormalImpulse|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ManifoldPoint_2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ManifoldPoint_2|B2ManifoldPoint Items|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2MassData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MassData|float2 Center|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MassData|Single Mass|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MassData|Single RotationalInertia|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2MotorJoint|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2MotorJoint|B2MotorJoint()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MotorJoint|Single GetAngularOffset()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MotorJoint|Single GetCorrectionFactor()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MotorJoint|float2 GetLinearOffset()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MotorJoint|Single GetMaxForce()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MotorJoint|Single GetMaxTorque()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MotorJoint|Void SetAngularOffset(Single angularOffset)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MotorJoint|Void SetCorrectionFactor(Single correctionFactor)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MotorJoint|Void SetLinearOffset(float2 linearOffset)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MotorJoint|Void SetMaxForce(Single maxForce)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MotorJoint|Void SetMaxTorque(Single maxTorque)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2MotorJointDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2MotorJointDef|B2MotorJointDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|Single AngularOffset|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|B2Body BodyIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|B2Body BodyIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|Bool8 CollideConnected|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|Single CorrectionFactor|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|B2MotorJointDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|float2 LinearOffset|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|Single MaxForce|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|Single MaxTorque|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MotorJointDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2MouseJoint|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2MouseJoint|B2MouseJoint()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MouseJoint|Single GetMaxForce()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MouseJoint|Single GetSpringDampingRatio()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MouseJoint|Single GetSpringHertz()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MouseJoint|float2 GetTarget()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MouseJoint|Void SetMaxForce(Single maxForce)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MouseJoint|Void SetSpringDampingRatio(Single dampingRatio)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MouseJoint|Void SetSpringHertz(Single hertz)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2MouseJoint|Void SetTarget(float2 target)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2MouseJointDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2MouseJointDef|B2MouseJointDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MouseJointDef|B2Body BodyIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MouseJointDef|B2Body BodyIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MouseJointDef|Bool8 CollideConnected|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MouseJointDef|Single DampingRatio|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MouseJointDef|B2MouseJointDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MouseJointDef|Single Hertz|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MouseJointDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MouseJointDef|Single MaxForce|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MouseJointDef|float2 Target|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2MouseJointDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2OverlapResultFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2OverlapResultFcn|B2OverlapResultFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2OverlapResultFcn|IAsyncResult BeginInvoke(B2Shape shapeId, IntPtr context, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2OverlapResultFcn|Bool8 EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2OverlapResultFcn|Bool8 Invoke(B2Shape shapeId, IntPtr context)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Plane|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Plane|float2 Normal|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Plane|Single Offset|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2PlaneResult|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PlaneResult|Bool8 Hit|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PlaneResult|B2Plane Plane|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PlaneResult|float2 Point|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2PlaneResultFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2PlaneResultFcn|B2PlaneResultFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PlaneResultFcn|IAsyncResult BeginInvoke(B2Shape shapeId, B2PlaneResult* plane, IntPtr context, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PlaneResultFcn|Bool8 EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PlaneResultFcn|Bool8 Invoke(B2Shape shapeId, B2PlaneResult* plane, IntPtr context)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2PlaneSolverResult|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PlaneSolverResult|Int32 IterationCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PlaneSolverResult|float2 Translation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Polygon|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Polygon|float2 Centroid|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Polygon|Int32 Count|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Polygon|float2_8 Normals|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Polygon|Single Radius|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Polygon|float2_8 Vertices|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2PreSolveFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2PreSolveFcn|B2PreSolveFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PreSolveFcn|IAsyncResult BeginInvoke(B2Shape shapeIdA, B2Shape shapeIdB, B2Manifold* manifold, IntPtr context, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PreSolveFcn|Bool8 EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PreSolveFcn|Bool8 Invoke(B2Shape shapeIdA, B2Shape shapeIdB, B2Manifold* manifold, IntPtr context)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2PrismaticJoint|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2PrismaticJoint|B2PrismaticJoint()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Void EnableLimit(Bool8 enableLimit)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Void EnableMotor(Bool8 enableMotor)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Void EnableSpring(Bool8 enableSpring)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Single GetLowerLimit()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Single GetMaxMotorForce()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Single GetMotorForce()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Single GetMotorSpeed()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Single GetSpeed()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Single GetSpringDampingRatio()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Single GetSpringHertz()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Single GetTargetTranslation()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Single GetTranslation()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Single GetUpperLimit()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Bool8 IsLimitEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Bool8 IsMotorEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Bool8 IsSpringEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Void SetLimits(Single lower, Single upper)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Void SetMaxMotorForce(Single force)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Void SetMotorSpeed(Single motorSpeed)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Void SetSpringDampingRatio(Single dampingRatio)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Void SetSpringHertz(Single hertz)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2PrismaticJoint|Void SetTargetTranslation(Single translation)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2PrismaticJointDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2PrismaticJointDef|B2PrismaticJointDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|B2Body BodyIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|B2Body BodyIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Bool8 CollideConnected|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Single DampingRatio|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|B2PrismaticJointDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Bool8 EnableLimit|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Bool8 EnableMotor|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Bool8 EnableSpring|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Single Hertz|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|float2 LocalAnchorA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|float2 LocalAnchorB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|float2 LocalAxisA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Single LowerTranslation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Single MaxMotorForce|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Single MotorSpeed|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Single ReferenceAngle|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Single TargetTranslation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Single UpperTranslation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2PrismaticJointDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Profile|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single ApplyRestitution|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single Bullets|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single Collide|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single HitEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single IntegratePositions|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single IntegrateVelocities|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single MergeIslands|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single Pairs|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single PrepareConstraints|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single PrepareStages|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single Refit|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single RelaxImpulses|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single Sensors|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single SleepIslands|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single Solve|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single SolveConstraints|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single SolveImpulses|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single SplitIslands|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single Step|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single StoreImpulses|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single Transforms|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Profile|Single WarmStart|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2QueryFilter|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2QueryFilter|B2QueryFilter()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2QueryFilter|UInt64 CategoryBits|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2QueryFilter|B2QueryFilter Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2QueryFilter|UInt64 MaskBits|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2RayCastInput|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RayCastInput|Single MaxFraction|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RayCastInput|float2 Origin|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RayCastInput|float2 Translation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2RayResult|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RayResult|Single Fraction|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RayResult|Bool8 Hit|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RayResult|Int32 LeafVisits|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RayResult|Int32 NodeVisits|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RayResult|float2 Normal|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RayResult|float2 Point|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RayResult|B2Shape ShapeId|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2RestitutionCallback|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2RestitutionCallback|B2RestitutionCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RestitutionCallback|IAsyncResult BeginInvoke(Single restitutionA, Int32 userMaterialIdA, Single restitutionB, Int32 userMaterialIdB, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RestitutionCallback|Single EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RestitutionCallback|Single Invoke(Single restitutionA, Int32 userMaterialIdA, Single restitutionB, Int32 userMaterialIdB)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2RevoluteJoint|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2RevoluteJoint|B2RevoluteJoint()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Void EnableLimit(Bool8 enableLimit)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Void EnableMotor(Bool8 enableMotor)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Void EnableSpring(Bool8 enableSpring)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Single GetAngle()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Single GetLowerLimit()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Single GetMaxMotorTorque()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Single GetMotorSpeed()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Single GetMotorTorque()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Single GetSpringDampingRatio()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Single GetSpringHertz()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Single GetTargetAngle()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Single GetUpperLimit()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Bool8 IsLimitEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Bool8 IsMotorEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Bool8 IsSpringEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Void SetLimits(Single lower, Single upper)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Void SetMaxMotorTorque(Single torque)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Void SetMotorSpeed(Single motorSpeed)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Void SetSpringDampingRatio(Single dampingRatio)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Void SetSpringHertz(Single hertz)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2RevoluteJoint|Void SetTargetAngle(Single angle)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2RevoluteJointDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2RevoluteJointDef|B2RevoluteJointDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|B2Body BodyIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|B2Body BodyIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Bool8 CollideConnected|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Single DampingRatio|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|B2RevoluteJointDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Single DrawSize|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Bool8 EnableLimit|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Bool8 EnableMotor|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Bool8 EnableSpring|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Single Hertz|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|float2 LocalAnchorA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|float2 LocalAnchorB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Single LowerAngle|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Single MaxMotorTorque|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Single MotorSpeed|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Single ReferenceAngle|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Single TargetAngle|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Single UpperAngle|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2RevoluteJointDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Rot|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2Rot|B2Rot(Single angle)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2Rot|B2Rot(Single sine, Single cosine)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Rot|Single GetAngle()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Rot|float2 GetXAxis()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Rot|float2 GetYAxis()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Rot|Single C|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Rot|B2Rot Identity|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Rot|Single S|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Segment|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Segment|float2 Point1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Segment|float2 Point2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2SegmentDistanceResult|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SegmentDistanceResult|float2 Closest1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SegmentDistanceResult|float2 Closest2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SegmentDistanceResult|Single DistanceSquared|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SegmentDistanceResult|Single Fraction1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SegmentDistanceResult|Single Fraction2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2SensorBeginTouchEvent|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SensorBeginTouchEvent|B2Shape SensorShapeId|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SensorBeginTouchEvent|B2Shape VisitorShapeId|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2SensorEndTouchEvent|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SensorEndTouchEvent|B2Shape SensorShapeId|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SensorEndTouchEvent|B2Shape VisitorShapeId|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2SensorEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SensorEvents|Int32 BeginCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SensorEvents|B2SensorBeginTouchEvent* BeginEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SensorEvents|Int32 EndCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SensorEvents|B2SensorEndTouchEvent* EndEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Shape|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Bool8 AreContactEventsEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Bool8 AreHitEventsEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Bool8 ArePreSolveEventsEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Bool8 AreSensorEventsEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void Dispose(Bool8 updateBodyMass)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void EnableContactEvents(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void EnableHitEvents(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void EnablePreSolveEvents(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void EnableSensorEvents(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Boolean Equals(B2Shape other)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Boolean Equals(B2Shape x, B2Shape y)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2Aabb GetAabb()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2Body GetBody()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2Capsule GetCapsule()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2ChainSegment GetChainSegment()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2Circle GetCircle()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|float2 GetClosestPoint(float2 target)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Int32 GetContactCapacity()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Int32 GetContactData(in B2ContactData contactData, Int32 capacity)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Single GetDensity()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2Filter GetFilter()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Single GetFriction()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Int32 GetHashCode(B2Shape obj)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2MassData GetMassData()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Int32 GetMaterial()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2Chain GetParentChain()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2Polygon GetPolygon()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Single GetRestitution()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2Segment GetSegment()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Int32 GetSensorCapacity()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Int32 GetSensorOverlaps(in B2Shape overlaps, Int32 capacity)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2ShapeType GetShapeType()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2SurfaceMaterial GetSurfaceMaterial()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void* GetUserData()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2World GetWorld()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Bool8 IsSensor()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Bool8 IsValid()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|B2CastOutput RayCast(in B2RayCastInput input)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetCapsule(in B2Capsule capsule)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetCircle(in B2Circle circle)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetDensity(Single density, Bool8 updateBodyMass)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetFilter(B2Filter filter)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetFriction(Single friction)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetMaterial(Int32 material)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetPolygon(in B2Polygon polygon)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetRestitution(Single restitution)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetSegment(in B2Segment segment)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetSurfaceMaterial(B2SurfaceMaterial surfaceMaterial)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Void SetUserData(IntPtr userData)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|Bool8 TestPoint(float2 point)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2Shape|String ToString()|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Shape|UInt16 Generation|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Shape|Int32 Index1|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Shape|UInt16 World0|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ShapeCastInput|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastInput|Bool8 CanEncroach|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastInput|Single MaxFraction|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastInput|B2ShapeProxy Proxy|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastInput|float2 Translation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ShapeCastPairInput|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastPairInput|Bool8 CanEncroach|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastPairInput|Single MaxFraction|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastPairInput|B2ShapeProxy ProxyA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastPairInput|B2ShapeProxy ProxyB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastPairInput|B2Transform TransformA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastPairInput|B2Transform TransformB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeCastPairInput|float2 TranslationB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ShapeDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2ShapeDef|B2ShapeDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|B2ShapeDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|Single Density|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|Bool8 EnableContactEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|Bool8 EnableHitEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|Bool8 EnablePreSolveEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|Bool8 EnableSensorEvents|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|B2Filter Filter|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|Bool8 InvokeContactCreation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|Bool8 IsSensor|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|B2SurfaceMaterial Material|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|Bool8 UpdateBodyMass|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ShapeProxy|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeProxy|Int32 Count|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeProxy|float2_8 Points|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ShapeProxy|Single Radius|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum|-|B2ShapeType|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ShapeType|B2ShapeType Capsule = 1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ShapeType|B2ShapeType ChainSegment = 4|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ShapeType|B2ShapeType Circle = 0|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ShapeType|B2ShapeType Polygon = 3|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ShapeType|B2ShapeType Segment = 2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ShapeType|B2ShapeType TypeCount = 5|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Simplex|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Simplex|Int32 Count|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Simplex|B2SimplexVertex V1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Simplex|B2SimplexVertex V2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Simplex|B2SimplexVertex V3|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2SimplexCache|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexCache|UInt16 Count|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexCache|B2SimplexCache.<IndexA>e__FixedBuffer IndexA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexCache|B2SimplexCache.<IndexB>e__FixedBuffer IndexB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2SimplexCache.<IndexA>e__FixedBuffer|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexCache.<IndexA>e__FixedBuffer|Byte FixedElementField|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2SimplexCache.<IndexB>e__FixedBuffer|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexCache.<IndexB>e__FixedBuffer|Byte FixedElementField|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2SimplexVertex|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexVertex|Single A|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexVertex|Int32 IndexA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexVertex|Int32 IndexB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexVertex|float2 W|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexVertex|float2 WA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SimplexVertex|float2 WB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2SurfaceMaterial|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2SurfaceMaterial|B2SurfaceMaterial()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SurfaceMaterial|UInt32 CustomColor|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SurfaceMaterial|B2SurfaceMaterial Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SurfaceMaterial|Single Friction|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SurfaceMaterial|Single Restitution|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SurfaceMaterial|Single RollingResistance|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SurfaceMaterial|Single TangentSpeed|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2SurfaceMaterial|Int32 UserMaterialId|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Sweep|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Sweep|float2 C1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Sweep|float2 C2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Sweep|float2 LocalCenter|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Sweep|B2Rot Q1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Sweep|B2Rot Q2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2TaskCallback|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2TaskCallback|B2TaskCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TaskCallback|IAsyncResult BeginInvoke(Int32 startIndex, Int32 endIndex, UInt32 workerIndex, IntPtr taskContext, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TaskCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TaskCallback|Void Invoke(Int32 startIndex, Int32 endIndex, UInt32 workerIndex, IntPtr taskContext)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ToiInput|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ToiInput|Single MaxFraction|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ToiInput|B2ShapeProxy ProxyA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ToiInput|B2ShapeProxy ProxyB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ToiInput|B2Sweep SweepA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ToiInput|B2Sweep SweepB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2ToiOutput|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ToiOutput|Single Fraction|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2ToiOutput|B2ToiState State|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum|-|B2ToiState|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ToiState|B2ToiState Failed = 1|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ToiState|B2ToiState Hit = 3|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ToiState|B2ToiState Overlapped = 2|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ToiState|B2ToiState Separated = 4|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|enum-member|B2ToiState|B2ToiState Unknown = 0|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Transform|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2Transform|B2Transform(float2 p, B2Rot q)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Transform|B2Transform Identity|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Transform|float2 P|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Transform|B2Rot Q|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2TreeNode|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2TreeQueryCallbackFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2TreeQueryCallbackFcn|B2TreeQueryCallbackFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TreeQueryCallbackFcn|IAsyncResult BeginInvoke(Int32 proxyId, UInt64 userData, IntPtr context, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TreeQueryCallbackFcn|Bool8 EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TreeQueryCallbackFcn|Bool8 Invoke(Int32 proxyId, UInt64 userData, IntPtr context)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2TreeRayCastCallbackFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2TreeRayCastCallbackFcn|B2TreeRayCastCallbackFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TreeRayCastCallbackFcn|IAsyncResult BeginInvoke(B2RayCastInput* input, Int32 proxyId, UInt64 userData, IntPtr context, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TreeRayCastCallbackFcn|Single EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TreeRayCastCallbackFcn|Single Invoke(B2RayCastInput* input, Int32 proxyId, UInt64 userData, IntPtr context)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2TreeShapeCastCallbackFcn|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2TreeShapeCastCallbackFcn|B2TreeShapeCastCallbackFcn(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TreeShapeCastCallbackFcn|IAsyncResult BeginInvoke(B2ShapeCastInput* input, Int32 proxyId, UInt64 userData, IntPtr context, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TreeShapeCastCallbackFcn|Single EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2TreeShapeCastCallbackFcn|Single Invoke(B2ShapeCastInput* input, Int32 proxyId, UInt64 userData, IntPtr context)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2TreeStats|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2TreeStats|Int32 LeafVisits|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2TreeStats|Int32 NodeVisits|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2Version|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Version|Int32 Major|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Version|Int32 Minor|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2Version|Int32 Revision|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2WeldJoint|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2WeldJoint|B2WeldJoint()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WeldJoint|Single GetAngularDampingRatio()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WeldJoint|Single GetAngularHertz()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WeldJoint|Single GetLinearDampingRatio()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WeldJoint|Single GetLinearHertz()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WeldJoint|Void SetAngularDampingRatio(Single dampingRatio)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WeldJoint|Void SetAngularHertz(Single hertz)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WeldJoint|Void SetLinearDampingRatio(Single dampingRatio)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WeldJoint|Void SetLinearHertz(Single hertz)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2WeldJointDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2WeldJointDef|B2WeldJointDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|Single AngularDampingRatio|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|Single AngularHertz|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|B2Body BodyIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|B2Body BodyIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|Bool8 CollideConnected|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|B2WeldJointDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|Single LinearDampingRatio|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|Single LinearHertz|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|float2 LocalAnchorA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|float2 LocalAnchorB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|Single ReferenceAngle|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WeldJointDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|B2WheelJoint|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2WheelJoint|B2WheelJoint()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Void EnableLimit(Bool8 enableLimit)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Void EnableMotor(Bool8 enableMotor)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Void EnableSpring(Bool8 enableSpring)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Single GetLowerLimit()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Single GetMaxMotorTorque()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Single GetMotorSpeed()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Single GetMotorTorque()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Single GetSpringDampingRatio()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Single GetSpringHertz()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Single GetUpperLimit()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Bool8 IsLimitEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Bool8 IsMotorEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Bool8 IsSpringEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Void SetLimits(Single lower, Single upper)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Void SetMaxMotorTorque(Single torque)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Void SetMotorSpeed(Single motorSpeed)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Void SetSpringDampingRatio(Single dampingRatio)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2WheelJoint|Void SetSpringHertz(Single hertz)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2WheelJointDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2WheelJointDef|B2WheelJointDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|B2Body BodyIdA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|B2Body BodyIdB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Bool8 CollideConnected|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Single DampingRatio|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|B2WheelJointDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Bool8 EnableLimit|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Bool8 EnableMotor|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Bool8 EnableSpring|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Single Hertz|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|float2 LocalAnchorA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|float2 LocalAnchorB|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|float2 LocalAxisA|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Single LowerTranslation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Single MaxMotorTorque|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Single MotorSpeed|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Single UpperTranslation|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WheelJointDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2World|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Single CastMover(in B2Capsule mover, float2 translation, B2QueryFilter filter)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2TreeStats CastRay(float2 origin, float2 translation, B2QueryFilter filter, B2CastResultFcn fcn, IntPtr context)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2RayResult CastRayClosest(float2 origin, float2 translation, B2QueryFilter filter)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2TreeStats CastShape(in B2ShapeProxy proxy, float2 translation, B2QueryFilter filter, B2CastResultFcn fcn, IntPtr context)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void CollideMover(in B2Capsule mover, B2QueryFilter filter, B2PlaneResultFcn fcn, IntPtr context)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2Body CreateBody(in B2BodyDef def)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2DistanceJoint CreateDistanceJoint(in B2DistanceJointDef def)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2FilterJoint CreateFilterJoint(in B2FilterJointDef def)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2MotorJoint CreateMotorJoint(in B2MotorJointDef def)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2MouseJoint CreateMouseJoint(in B2MouseJointDef def)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2PrismaticJoint CreatePrismaticJoint(in B2PrismaticJointDef def)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2RevoluteJoint CreateRevoluteJoint(in B2RevoluteJointDef def)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2WeldJoint CreateWeldJoint(in B2WeldJointDef def)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2WheelJoint CreateWheelJoint(in B2WheelJointDef def)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void Dispose()|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void Draw(in B2DebugDraw draw)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void DumpMemoryStats()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void EnableContinuous(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void EnableSleeping(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void EnableSpeculative(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void EnableWarmStarting(Bool8 flag)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Boolean Equals(B2World other)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Boolean Equals(B2World x, B2World y)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void Explode(in B2ExplosionDef explosionDef)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Int32 GetAwakeBodyCount()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2BodyEvents GetBodyEvents()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2ContactEvents GetContactEvents()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2Counters GetCounters()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|float2 GetGravity()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Int32 GetHashCode(B2World obj)|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Single GetHitEventThreshold()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Single GetMaximumLinearSpeed()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2Profile GetProfile()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Single GetRestitutionThreshold()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2SensorEvents GetSensorEvents()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void* GetUserData()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Bool8 IsContinuousEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Bool8 IsSleepingEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Bool8 IsValid()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Bool8 IsWarmStartingEnabled()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2TreeStats OverlapAabb(B2Aabb aabb, B2QueryFilter filter, B2OverlapResultFcn fcn, IntPtr context)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|B2TreeStats OverlapShape(in B2ShapeProxy proxy, B2QueryFilter filter, B2OverlapResultFcn fcn, IntPtr context)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void RebuildStaticTree()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void SetContactTuning(Single hertz, Single dampingRatio, Single pushSpeed)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void SetCustomFilterCallback(B2CustomFilterFcn fcn, IntPtr context)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void SetFrictionCallback(B2FrictionCallback callback)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void SetGravity(float2 gravity)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void SetHitEventThreshold(Single value)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void SetMaximumLinearSpeed(Single maximumLinearSpeed)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void SetPreSolveCallback(B2PreSolveFcn fcn, IntPtr context)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void SetRestitutionCallback(B2RestitutionCallback callback)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void SetRestitutionThreshold(Single value)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void SetUserData(IntPtr userData)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|Void Step(Single timeStep, Int32 subStepCount)|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|B2World|String ToString()|public virtual|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2World|UInt16 Generation|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2World|UInt16 Index1|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|B2WorldDef|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|constructor|B2WorldDef|B2WorldDef()|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|property|B2WorldDef|B2EnqueueTaskCallback EnqueueTaskCallback|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|property|B2WorldDef|B2FinishTaskCallback FinishTaskCallback|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|property|B2WorldDef|B2FrictionCallback FrictionCallbackCallback|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|property|B2WorldDef|B2RestitutionCallback RestitutionCallbackCallback|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Single ContactDampingRatio|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Single ContactHertz|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|B2WorldDef Default|public readonly|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Bool8 EnableContinuous|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Bool8 EnableSleep|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|float2 Gravity|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Single HitEventThreshold|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Int32 InternalValue|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Single MaxContactPushSpeed|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Single MaximumLinearSpeed|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Single RestitutionThreshold|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Void* UserData|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Void* UserTaskContext|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|B2WorldDef|Int32 WorkerCount|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|class|-|Box2D|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Abs(float2 a)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single AbsFloat(Single a)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Int32 AbsInt(Int32 a)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Add(float2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single Atan2(Single y, Single x)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Clamp(float2 v, float2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single ClampFloat(Single a, Single lower, Single upper)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Int32 ClampInt(Int32 a, Int32 lower, Int32 upper)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 ClipVector(float2 vector, in B2CollisionPlane planes, Int32 count)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollideCapsuleAndCircle(in B2Capsule capsuleA, B2Transform xfA, in B2Circle circleB, B2Transform xfB)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollideCapsules(in B2Capsule capsuleA, B2Transform xfA, in B2Capsule capsuleB, B2Transform xfB)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollideChainSegmentAndCapsule(in B2ChainSegment segmentA, B2Transform xfA, in B2Capsule capsuleB, B2Transform xfB, in B2SimplexCache cache)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollideChainSegmentAndCircle(in B2ChainSegment segmentA, B2Transform xfA, in B2Circle circleB, B2Transform xfB)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollideChainSegmentAndPolygon(in B2ChainSegment segmentA, B2Transform xfA, in B2Polygon polygonB, B2Transform xfB, in B2SimplexCache cache)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollideCircles(in B2Circle circleA, B2Transform xfA, in B2Circle circleB, B2Transform xfB)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollidePolygonAndCapsule(in B2Polygon polygonA, B2Transform xfA, in B2Capsule capsuleB, B2Transform xfB)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollidePolygonAndCircle(in B2Polygon polygonA, B2Transform xfA, in B2Circle circleB, B2Transform xfB)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollidePolygons(in B2Polygon polygonA, B2Transform xfA, in B2Polygon polygonB, B2Transform xfB)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollideSegmentAndCapsule(in B2Segment segmentA, B2Transform xfA, in B2Capsule capsuleB, B2Transform xfB)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollideSegmentAndCircle(in B2Segment segmentA, B2Transform xfA, in B2Circle circleB, B2Transform xfB)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Manifold CollideSegmentAndPolygon(in B2Segment segmentA, B2Transform xfA, in B2Polygon polygonB, B2Transform xfB)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single ComputeAngularVelocity(B2Rot q1, B2Rot q2, Single invH)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Aabb ComputeCapsuleAabb(in B2Capsule shape, B2Transform transform)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2MassData ComputeCapsuleMass(in B2Capsule shape, Single density)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Aabb ComputeCircleAabb(in B2Circle shape, B2Transform transform)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2MassData ComputeCircleMass(in B2Circle shape, Single density)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2CosSin ComputeCosSin(Single radians)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Hull ComputeHull(ReadOnlySpan<float2> points, Int32 count)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Aabb ComputePolygonAabb(in B2Polygon shape, B2Transform transform)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2MassData ComputePolygonMass(in B2Polygon shape, Single density)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Rot ComputeRotationBetweenUnitVectors(float2 v1, float2 v2)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Aabb ComputeSegmentAabb(in B2Segment shape, B2Transform transform)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2World CreateWorld(in B2WorldDef def)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single Cross(float2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 CrossSV(Single s, float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 CrossVS(float2 v, Single s)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single Distance(float2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single DistanceSquared(float2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single Dot(float2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Int32 GetByteCount()|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2x2 GetInverse22(float2x2 a)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 GetLengthAndNormalize(in Single length, float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single GetLengthUnitsPerMeter()|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single GetMilliseconds(UInt64 ticks)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single GetMillisecondsAndReset(in UInt64 ticks)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Transform GetSweepTransform(in B2Sweep sweep, Single time)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|UInt64 GetTicks()|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Version GetVersion()|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|UInt32 Hash(UInt32 hash, Byte* data, Int32 count)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Rot IntegrateRotation(B2Rot q1, Single deltaAngle)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Int32 InternalAssertFcn(Byte* condition, Byte* fileName, Int32 lineNumber)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Rot InvMulRot(B2Rot q, B2Rot r)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Transform InvMulTransforms(B2Transform a, B2Transform b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 InvRotateVector(B2Rot q, float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 InvTransformPoint(B2Transform t, float2 p)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 IsNormalized(float2 a)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 IsNormalizedRot(B2Rot q)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 IsValidAabb(B2Aabb aabb)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 IsValidFloat(Single a)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 IsValidPlane(B2Plane a)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 IsValidRay(in B2RayCastInput input)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 IsValidRotation(B2Rot q)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 IsValidVec2(float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 LeftPerp(float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single Length(float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single LengthSquared(float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Lerp(float2 a, float2 b, Single t)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Aabb MakeAabb(in float2 points, Int32 count, Single radius)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Polygon MakeBox(Single halfWidth, Single halfHeight)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Polygon MakeOffsetBox(Single halfWidth, Single halfHeight, float2 center, B2Rot rotation)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Polygon MakeOffsetPolygon(in B2Hull hull, float2 position, B2Rot rotation)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2ShapeProxy MakeOffsetProxy(in float2 points, Int32 count, Single radius, float2 position, B2Rot rotation)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Polygon MakeOffsetRoundedBox(Single halfWidth, Single halfHeight, float2 center, B2Rot rotation, Single radius)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Polygon MakeOffsetRoundedPolygon(in B2Hull hull, float2 position, B2Rot rotation, Single radius)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Polygon MakePolygon(in B2Hull hull, Single radius)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2ShapeProxy MakeProxy(in float2 points, Int32 count, Single radius)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Rot MakeRot(Single radians)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Polygon MakeRoundedBox(Single halfWidth, Single halfHeight, Single radius)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Polygon MakeSquare(Single halfWidth)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Max(float2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single MaxFloat(Single a, Single b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Int32 MaxInt(Int32 a, Int32 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Min(float2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single MinFloat(Single a, Single b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Int32 MinInt(Int32 a, Int32 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Mul(float2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 MulAdd(float2 a, Single s, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 MulMV(float2x2 a, float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Rot MulRot(B2Rot q, B2Rot r)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 MulSV(Single s, float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 MulSub(float2 a, Single s, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Transform MulTransforms(B2Transform a, B2Transform b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Rot NLerp(B2Rot q1, B2Rot q2, Single t)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Neg(float2 a)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Normalize(float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Rot NormalizeRot(B2Rot q)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single PlaneSeparation(B2Plane plane, float2 point)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 PointInCapsule(float2 point, in B2Capsule shape)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 PointInCircle(float2 point, in B2Circle shape)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 PointInPolygon(float2 point, in B2Polygon shape)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2CastOutput RayCastCapsule(in B2RayCastInput input, in B2Capsule shape)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2CastOutput RayCastCircle(in B2RayCastInput input, in B2Circle shape)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2CastOutput RayCastPolygon(in B2RayCastInput input, in B2Polygon shape)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2CastOutput RayCastSegment(in B2RayCastInput input, in B2Segment shape, Bool8 oneSided)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single RelativeAngle(B2Rot b, B2Rot a)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 RightPerp(float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 RotateVector(B2Rot q, float2 v)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2SegmentDistanceResult SegmentDistance(float2 p1, float2 q1, float2 p2, float2 q2)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Void SetAllocator(B2AllocFcn allocFcn, B2FreeFcn freeFcn)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Void SetAssertFcn(B2AssertFcn assertFcn)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Void SetLengthUnitsPerMeter(Single lengthUnits)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2CastOutput ShapeCast(in B2ShapeCastPairInput input)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2CastOutput ShapeCastCapsule(in B2ShapeCastInput input, in B2Capsule shape)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2CastOutput ShapeCastCircle(in B2ShapeCastInput input, in B2Circle shape)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2CastOutput ShapeCastPolygon(in B2ShapeCastInput input, in B2Polygon shape)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2CastOutput ShapeCastSegment(in B2ShapeCastInput input, in B2Segment shape)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2DistanceOutput ShapeDistance(in B2DistanceInput input, in B2SimplexCache cache, in B2Simplex simplexes, Int32 simplexCapacity)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Solve22(float2x2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2PlaneSolverResult SolvePlanes(float2 targetDelta, in B2CollisionPlane planes, Int32 count)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single SpringDamper(Single hertz, Single dampingRatio, Single position, Single velocity, Single timeStep)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 Sub(float2 a, float2 b)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2ToiOutput TimeOfImpact(in B2ToiInput input)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|float2 TransformPoint(B2Transform t, float2 p)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|B2Polygon TransformPolygon(B2Transform transform, in B2Polygon polygon)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Single UnwindAngle(Single radians)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Bool8 ValidateHull(in B2Hull hull)|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|method|Box2D|Void Yield()|public static|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|interface|-|IBox2DObject<1>|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|struct|-|float2_8|public|Ahwoo.BRUTAL.Box2D@2026.10.2
+Brutal.Box2DApi|field|float2_8|float2 Items|public|Ahwoo.BRUTAL.Box2D@2026.10.2

@@ -1,0 +1,35 @@
+Brutal.Monitor.Logging|class|-|MonitorLoggerProvider|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|constructor|MonitorLoggerProvider|MonitorLoggerProvider()|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|constructor|MonitorLoggerProvider|MonitorLoggerProvider(LogLevel minimumLevel)|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|method|MonitorLoggerProvider|Void AddMessage(LogLevel level, String category, String message)|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|method|MonitorLoggerProvider|Void AddMessage(String message)|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|method|MonitorLoggerProvider|Void Configure(LoggerOptions options, String name)|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|method|MonitorLoggerProvider|ILogger CreateLogger(String categoryName)|public sealed|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|method|MonitorLoggerProvider|Void Dispose()|public sealed|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|method|MonitorLoggerProvider|MonitorLoggingStats GetStats()|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|method|MonitorLoggerProvider|Boolean IsEnabled(LogLevel level)|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|property|MonitorLoggerProvider|String CrashTailPath|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|property|MonitorLoggerProvider|String LogFilePath|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|property|MonitorLoggerProvider|Func<LogLevel, String, String, String> LogFormatter|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|property|MonitorLoggerProvider|LogLevel MinimumLevel|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|struct|-|MonitorLoggingStats|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|constructor|MonitorLoggingStats|MonitorLoggingStats()|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|field|MonitorLoggingStats|Int64 BytesWritten|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|field|MonitorLoggingStats|Int64 LinesDiscarded|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|field|MonitorLoggingStats|Int64 LinesDropped|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|field|MonitorLoggingStats|Int64 LinesWritten|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|field|MonitorLoggingStats|Int32 QueueCapacity|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|field|MonitorLoggingStats|Int32 QueueDepth|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|field|MonitorLoggingStats|Int64 RingSequence|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|field|MonitorLoggingStats|Int32 RingSlotCount|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|field|MonitorLoggingStats|Int32 RingSlotSize|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor.Logging|field|MonitorLoggingStats|Boolean WriterFailed|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor|class|-|Monitor|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor|constructor|Monitor|Monitor(String name, LogLevel minimumLevel)|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor|method|Monitor|Void AddCollector(CollectorOptions collectorOptions)|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor|method|Monitor|Void AddLogger(LoggerOptions loggerOptions)|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor|method|Monitor|Void Dispose()|public sealed|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor|method|Monitor|Void Stop()|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor|property|Monitor|MonitorLoggerProvider LogProvider|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor|property|Monitor|Int32 SubprocessExitCode|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3
+Brutal.Monitor|property|Monitor|Boolean SubprocessRunning|public|Ahwoo.BRUTAL.Monitor.Host@2026.10.3

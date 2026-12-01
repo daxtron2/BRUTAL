@@ -1,0 +1,66 @@
+Brutal.Concurrency.Jobs|enum|-|ExecutionResult|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|enum-member|ExecutionResult|ExecutionResult Aborted = 2|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|enum-member|ExecutionResult|ExecutionResult NoJobs = 1|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|enum-member|ExecutionResult|ExecutionResult Success = 0|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|interface|-|IJob|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|IJob|Void Run()|public abstract|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|class|-|JobRunner|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|constructor|JobRunner|JobRunner(String name, ThreadPriority threadPriority, Int32 capacity, Lock lock)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner|Void ExecuteJobs(JobRunner.JobCompletedDelegate onCompleteHandler)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner|JobRunnerMetrics GetMetrics()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner|JobRunnerMetrics GetMetricsUnsafe()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner|ReadOnlySpan<IJob> GetQueuedJobs()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner|Void Queue(IJob job)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner|Void RequestAbort()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner|Void ResetMetrics()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner|Void ResetMetricsUnsafe()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner|Void Wait()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|property|JobRunner|String Name|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|property|JobRunner|JobState State|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|property|JobRunner|ThreadPriority ThreadPriority|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|field|JobRunner|Int32 DEFAULT_CAPACITY|public const|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|field|JobRunner|ThreadPriority DEFAULT_THREAD_PRIORITY|public const|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|class|-|JobRunner.JobCompletedDelegate|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|constructor|JobRunner.JobCompletedDelegate|JobRunner.JobCompletedDelegate(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner.JobCompletedDelegate|IAsyncResult BeginInvoke(JobRunner runner, ExecutionResult result, Double lastTickTimeMillis, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner.JobCompletedDelegate|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobRunner.JobCompletedDelegate|Void Invoke(JobRunner runner, ExecutionResult result, Double lastTickTimeMillis)|public virtual|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|struct|-|JobRunnerMetrics|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|field|JobRunnerMetrics|Double AverageTickTimeMillis|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|field|JobRunnerMetrics|Double LastTickTimeMillis|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|field|JobRunnerMetrics|Double MaxTickTimeMillis|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|class|-|JobScheduler|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|constructor|JobScheduler|JobScheduler(UInt32 jobRunnerCount, String debugName, ThreadPriority threadPriority)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|Void AbortJobs(Boolean waitForCompletion)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|Void ExecuteJobs()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|Double GetMaxLastTickTime()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|Void GetMetrics(Span<JobRunnerMetrics> targetMetrics)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|ReadOnlySpan<JobRunnerMetrics> GetMetricsUnsafe()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|Void GetMetricsUnsafe(Span<JobRunnerMetrics> targetMetrics)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|ReadOnlySpan<JobRunner> GetRunners()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|ReadOnlySpan<Int32> GetWorkLoads()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|Void Queue(IJob job, Int32 timeCostEstimate)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|Void ResetMetrics()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|Void ResetMetricsUnsafe()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|Void SetThreadPriority(ThreadPriority threadPriority)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|method|JobScheduler|Void Wait()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|property|JobScheduler|Boolean IsExecuting|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|property|JobScheduler|String Name|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|enum|-|JobState|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|enum-member|JobState|JobState Abort = 3|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|enum-member|JobState|JobState Idle = 0|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|enum-member|JobState|JobState Running = 2|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Jobs|enum-member|JobState|JobState Scheduled = 1|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|class|-|MovingAverage<1>|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|constructor|MovingAverage<1>|MovingAverage<1>(UInt32 maxWindowSampleCount)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|method|MovingAverage<1>|Void Reset()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|method|MovingAverage<1>|TNumber Update(TNumber sample)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|property|MovingAverage<1>|TNumber CurrentAverage|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|property|MovingAverage<1>|UInt32 SampleCount|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|class|-|Sampler<1>|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|constructor|Sampler<1>|Sampler<1>()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|method|Sampler<1>|Void Add(TNumber value)|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|method|Sampler<1>|Void Reset()|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|property|Sampler<1>|TNumber Average|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|property|Sampler<1>|TNumber Last|public|Ahwoo.BRUTAL.Concurrency@2026.10.2
+Brutal.Concurrency.Statistics|property|Sampler<1>|TNumber Max|public|Ahwoo.BRUTAL.Concurrency@2026.10.2

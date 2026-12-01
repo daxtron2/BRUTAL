@@ -1,0 +1,213 @@
+Brutal.RenderDocApi|struct|-|ApiVersion|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|constructor|ApiVersion|ApiVersion(Int32 Major, Int32 Minor, Int32 Patch)|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|ApiVersion|Int32 CompareTo(ApiVersion other)|public sealed|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|ApiVersion|Void Deconstruct(out Int32 Major, out Int32 Minor, out Int32 Patch)|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|ApiVersion|Boolean Equals(ApiVersion other)|public sealed|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|ApiVersion|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|ApiVersion|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|ApiVersion|String ToString()|public virtual|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|ApiVersion|Boolean TryFormat(Span<Byte> utf8Destination, out Int32 bytesWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public sealed|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|ApiVersion|Boolean TryFormat(Span<Char> utf16Destination, out Int32 charsWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public sealed|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|ApiVersion|Int32 Major|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|ApiVersion|Int32 Minor|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|ApiVersion|Int32 Patch|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|class|-|ApiVersionAttribute|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|constructor|ApiVersionAttribute|ApiVersionAttribute(Int32 major, Int32 minor, Int32 patch)|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|ApiVersionAttribute|ApiVersion MinVersion|public readonly|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum|-|ApiVersions|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_0_0 = 10000|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_0_1 = 10001|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_0_2 = 10002|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_1_0 = 10100|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_1_1 = 10101|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_1_2 = 10102|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_2_0 = 10200|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_3_0 = 10300|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_4_0 = 10400|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_4_1 = 10401|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_4_2 = 10402|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_5_0 = 10500|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|ApiVersions|ApiVersions V1_6_0 = 10600|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum|-|CaptureOption|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption APIValidation = 2|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption AllowFullscreen = 1|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption AllowUnsupportedVendorExtensions = 12|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption AllowVSync = 0|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption CaptureAllCmdLists = 10|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption CaptureCallstacks = 3|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption CaptureCallstacksOnlyActions = 4|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption DebugOutputMute = 11|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption DelayForDebugger = 5|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption HookIntoChildren = 7|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption RefAllResources = 8|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption SaveAllInitials = 9|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption SoftMemoryLimit = 13|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|CaptureOption|CaptureOption VerifyBufferAccess = 6|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum|-|InputButton|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton A = 65|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton B = 66|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Backspace = 279|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton C = 67|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton D = 68|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Delete = 276|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Divide = 257|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton E = 69|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton End = 274|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F = 70|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F1 = 261|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F10 = 270|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F11 = 271|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F12 = 272|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F2 = 262|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F3 = 263|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F4 = 264|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F5 = 265|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F6 = 266|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F7 = 267|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F8 = 268|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton F9 = 269|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton G = 71|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton H = 72|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Home = 273|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton I = 73|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Insert = 275|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton J = 74|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton K = 75|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton L = 76|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton M = 77|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Max = 283|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Multiply = 258|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton N = 78|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton NonPrintable = 256|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Num0 = 48|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Num1 = 49|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Num2 = 50|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Num3 = 51|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Num4 = 52|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Num5 = 53|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Num6 = 54|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Num7 = 55|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Num8 = 56|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Num9 = 57|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton O = 79|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton P = 80|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton PageDn = 278|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton PageUp = 277|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Pause = 282|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Plus = 260|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton PrtScrn = 281|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Q = 81|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton R = 82|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton S = 83|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Subtract = 259|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton T = 84|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Tab = 280|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton U = 85|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton V = 86|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton W = 87|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton X = 88|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Y = 89|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|InputButton|InputButton Z = 90|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|class|-|Logger|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|Logger|LogCategory Log|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum|-|OverlayBits|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|OverlayBits|OverlayBits All = 134217727|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|OverlayBits|OverlayBits CaptureList = 8|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|OverlayBits|OverlayBits Default = 15|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|OverlayBits|OverlayBits Enabled = 1|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|OverlayBits|OverlayBits FrameNumber = 4|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|OverlayBits|OverlayBits FrameRate = 2|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|OverlayBits|OverlayBits None = 0|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|class|-|RenderDoc|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|UInt32 DiscardFrameCapture(IntPtr device, IntPtr wndHandle)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|UInt32 EndFrameCapture(IntPtr device, IntPtr wndHandle)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void GetApiVersion(out Int32 major, out Int32 minor, out Int32 patch)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Boolean GetCapture(UInt32 idx, Span<Byte> filename, out UInt32 pathlength, out UInt64 timestamp)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Boolean GetCaptureOptionBool(CaptureOption opt)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Single GetCaptureOptionF32(CaptureOption opt)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|UInt32 GetCaptureOptionU32(CaptureOption opt)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Boolean Initialize()|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Boolean Initialize(RenderDoc.InitOptions options)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Boolean LaunchReplayUI(Boolean connectTargetControl, ReadOnlySpan<Byte> cmdline)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Boolean LoadApi(ApiVersions minimumRequired, ReadOnlySpan<String> customSearchPaths)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void MaskOverlayBits(OverlayBits And, OverlayBits Or)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void RemoveHooks()|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void SetActiveWindow(IntPtr device, IntPtr wndHandle)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void SetCaptureFileComments(ReadOnlySpan<Byte> filePath, ReadOnlySpan<Byte> comments)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void SetCaptureFilePathTemplate(ReadOnlySpan<Byte> pathtemplate)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void SetCaptureKeys(ReadOnlySpan<InputButton> keys)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Int32 SetCaptureOption(CaptureOption opt, Single val)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Int32 SetCaptureOption(CaptureOption opt, UInt32 val)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void SetCaptureOption(CaptureOption opt, Boolean value)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void SetCaptureTitle(ReadOnlySpan<Byte> title)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void SetFocusToggleKeys(ReadOnlySpan<InputButton> keys)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Boolean ShowReplayUI()|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void StartFrameCapture(IntPtr device, IntPtr wndHandle)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void TriggerCapture()|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void TriggerMultiFrameCapture(UInt32 numFrames)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Boolean TryGetCapture(Int32 index, out String8 path, out DateTime time)|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|method|RenderDoc|Void UnloadCrashHandler()|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc|Boolean ApiLoaded|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc|ReadOnlySpan<Byte> CaptureFilePathTemplate|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc|Boolean IsAvailable|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc|Boolean IsFrameCapturing|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc|Boolean IsTargetControlConnected|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc|UInt32 NumCaptures|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc|OverlayBits OverlayBits|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc|RenderDoc.ControllerState State|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc|ApiVersion Version|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDoc|Boolean VersionCheckEnabled|public static|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|class|-|RenderDoc.CaptureOptions|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean APIValidation|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean AllowFullscreen|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean AllowUnsupportedVendorExtensions|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean AllowVSync|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean CaptureAllCmdLists|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean CaptureCallstacks|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean CaptureCallstacksOnlyActions|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean DebugOutputMute|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Single DelayForDebugger|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean HookIntoChildren|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean RefAllResources|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean SaveAllInitials|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|UInt32 SoftMemoryLimit|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|property|RenderDoc.CaptureOptions|Boolean VerifyBufferAccess|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum|-|RenderDoc.ControllerState|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|RenderDoc.ControllerState|RenderDoc.ControllerState LoadFail = 1|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|RenderDoc.ControllerState|RenderDoc.ControllerState LoadSuccess = 2|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|enum-member|RenderDoc.ControllerState|RenderDoc.ControllerState NotLoaded = 0|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|struct|-|RenderDoc.InitOptions|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|constructor|RenderDoc.InitOptions|RenderDoc.InitOptions()|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|constructor|RenderDoc.InitOptions|RenderDoc.InitOptions(String[] commandLineArgs)|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDoc.InitOptions|ApiVersions MinimumRequired|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDoc.InitOptions|String[] SearchPaths|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDoc.InitOptions|Boolean ShowOverlay|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|struct|-|RenderDocApi|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|constructor|RenderDocApi|RenderDocApi()|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| DiscardFrameCapture|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| EndFrameCapture|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| GetAPIVersion|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| GetCapture|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| GetCaptureFilePathTemplate|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| GetCaptureOptionF32|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| GetCaptureOptionU32|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| GetNumCaptures|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| GetOverlayBits|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| IsFrameCapturing|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| IsTargetControlConnected|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| LaunchReplayUI|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| MaskOverlayBits|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| RemoveHooks|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| SetActiveWindow|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| SetCaptureFileComments|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| SetCaptureFilePathTemplate|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| SetCaptureKeys|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| SetCaptureOptionF32|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| SetCaptureOptionU32|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| SetCaptureTitle|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| SetFocusToggleKeys|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| ShowReplayUI|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| StartFrameCapture|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| TriggerCapture|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| TriggerMultiFrameCapture|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3
+Brutal.RenderDocApi|field|RenderDocApi| UnloadCrashHandler|public|Ahwoo.BRUTAL.RenderDoc@2026.10.3

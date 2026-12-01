@@ -1,0 +1,409 @@
+Brutal.SdlApi.Mixer|struct|-|MixAudio|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio|Void Destroy()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio|Void Dispose()|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio|Int64 FramesToMS(Int64 frames)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio|Int64 GetDuration()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio|Void GetFormat(SdlAudioSpec* spec)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio|UInt32 GetProperties()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio|Int64 MSToFrames(Int64 ms)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|property|MixAudio|MixAudio.Handle Pointer|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixAudio.Handle|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixAudio.Handle|MixAudio.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio.Handle|Boolean Equals(MixAudio.Handle other)|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudio.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|property|MixAudio.Handle|IntPtr Value|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixAudioDecoder|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder|Int32 DecodeAudio(Void* buffer, Int32 buflen, SdlAudioSpec* spec)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder|Void Destroy()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder|Void Dispose()|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder|Void GetFormat(SdlAudioSpec* spec)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder|UInt32 GetProperties()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|property|MixAudioDecoder|MixAudioDecoder.Handle Pointer|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixAudioDecoder.Handle|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixAudioDecoder.Handle|MixAudioDecoder.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder.Handle|Boolean Equals(MixAudioDecoder.Handle other)|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixAudioDecoder.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|property|MixAudioDecoder.Handle|IntPtr Value|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixGroup|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroup|Void Destroy()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroup|Void Dispose()|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroup|MixMixer GetMixer()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroup|UInt32 GetProperties()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroup|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|property|MixGroup|MixGroup.Handle Pointer|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixGroup.Handle|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixGroup.Handle|MixGroup.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroup.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroup.Handle|Boolean Equals(MixGroup.Handle other)|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroup.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroup.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroup.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|property|MixGroup.Handle|IntPtr Value|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|MixGroupMixCallback|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixGroupMixCallback|MixGroupMixCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroupMixCallback|IAsyncResult BeginInvoke(Void* userdata, MixGroup group, SdlAudioSpec* spec, Single* pcm, Int32 samples, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroupMixCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroupMixCallback|Void Invoke(Void* userdata, MixGroup group, SdlAudioSpec* spec, Single* pcm, Int32 samples)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|MixGroupMixHandler|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixGroupMixHandler|MixGroupMixHandler(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroupMixHandler|IAsyncResult BeginInvoke(MixGroup group, in SdlAudioSpec spec, Span<Single> pcm, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroupMixHandler|Void EndInvoke(in SdlAudioSpec spec, IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixGroupMixHandler|Void Invoke(MixGroup group, in SdlAudioSpec spec, Span<Single> pcm)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixMixer|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|MixGroup CreateGroup()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|MixAudio CreateSineWaveAudio(Int32 hz, Single amplitude, Int64 ms)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|MixTrack CreateTrack()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void Destroy()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void Dispose()|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Int32 Generate(Void* buffer, Int32 buflen)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void GetFormat(SdlAudioSpec* spec)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Single GetFrequencyRatio()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Single GetGain()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|UInt32 GetProperties()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|MixTrack[] GetTaggedTracks(String tag)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|MixAudio LoadAudio(String path, Boolean predecode)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|MixAudio LoadAudioIO(IntPtr io, Boolean predecode, Boolean closeio)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|MixAudio LoadAudioNoCopy(Void* data, UIntPtr datalen, Boolean free_when_done)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|MixAudio LoadRawAudio(Void* data, UIntPtr datalen, SdlAudioSpec* spec)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|MixAudio LoadRawAudioIO(IntPtr io, SdlAudioSpec* spec, Boolean closeio)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|MixAudio LoadRawAudioNoCopy(Void* data, UIntPtr datalen, SdlAudioSpec* spec, Boolean free_when_done)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void Lock()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void PauseAllTracks()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void PauseTag(String tag)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void PlayAudio(MixAudio audio)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void PlayTag(String tag, UInt32 options)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void ResumeAllTracks()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void ResumeTag(String tag)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void SetFrequencyRatio(Single ratio)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void SetGain(Single gain)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void SetTagGain(String tag, Single gain)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void StopAllTracks(Int64 fade_out_ms)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void StopTag(String tag, Int64 fade_out_ms)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer|Void Unlock()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|property|MixMixer|MixMixer.Handle Pointer|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixMixer.Handle|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixMixer.Handle|MixMixer.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer.Handle|Boolean Equals(MixMixer.Handle other)|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixMixer.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|property|MixMixer.Handle|IntPtr Value|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixPoint3D|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|MixPoint3D|Single x|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|MixPoint3D|Single y|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|MixPoint3D|Single z|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|MixPostMixCallback|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixPostMixCallback|MixPostMixCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixPostMixCallback|IAsyncResult BeginInvoke(Void* userdata, MixMixer mixer, SdlAudioSpec* spec, Single* pcm, Int32 samples, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixPostMixCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixPostMixCallback|Void Invoke(Void* userdata, MixMixer mixer, SdlAudioSpec* spec, Single* pcm, Int32 samples)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|MixPostMixHandler|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixPostMixHandler|MixPostMixHandler(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixPostMixHandler|IAsyncResult BeginInvoke(MixMixer mixer, in SdlAudioSpec spec, Span<Single> pcm, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixPostMixHandler|Void EndInvoke(in SdlAudioSpec spec, IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixPostMixHandler|Void Invoke(MixMixer mixer, in SdlAudioSpec spec, Span<Single> pcm)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixStereoGains|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|MixStereoGains|Single left|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|MixStereoGains|Single right|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixTrack|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void Destroy()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void Dispose()|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Int64 FramesToMS(Int64 frames)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|MixAudio GetAudio()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|SdlAudioStream GetAudioStream()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Int64 GetFadeFrames()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Single GetFrequencyRatio()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Single GetGain()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Int32 GetLoops()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|MixMixer GetMixer()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Int64 GetPlaybackPosition()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|UInt32 GetProperties()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Int64 GetRemaining()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|String[] GetTags()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void GetTrack3DPosition(MixPoint3D* position)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Int64 MSToFrames(Int64 ms)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void Pause()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Boolean Paused()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void Play(UInt32 options)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Boolean Playing()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void Resume()|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetAudio(MixAudio audio)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetAudioStream(SdlAudioStream stream)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetFrequencyRatio(Single ratio)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetGain(Single gain)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetGroup(MixGroup group)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetIOStream(IntPtr io, Boolean closeio)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetLoops(Int32 num_loops)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetOutputChannelMap(Int32* chmap, Int32 count)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetPlaybackPosition(Int64 frames)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetRawIOStream(IntPtr io, SdlAudioSpec* spec, Boolean closeio)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetStereo(MixStereoGains* gains)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void SetTrack3DPosition(MixPoint3D* position)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void Stop(Int64 fade_out_frames)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void Tag(String tag)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack|Void Untag(String tag)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|property|MixTrack|MixTrack.Handle Pointer|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|struct|-|MixTrack.Handle|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixTrack.Handle|MixTrack.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack.Handle|Boolean Equals(MixTrack.Handle other)|public sealed|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrack.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|property|MixTrack.Handle|IntPtr Value|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|MixTrackMixCallback|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixTrackMixCallback|MixTrackMixCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackMixCallback|IAsyncResult BeginInvoke(Void* userdata, MixTrack track, SdlAudioSpec* spec, Single* pcm, Int32 samples, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackMixCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackMixCallback|Void Invoke(Void* userdata, MixTrack track, SdlAudioSpec* spec, Single* pcm, Int32 samples)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|MixTrackMixHandler|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixTrackMixHandler|MixTrackMixHandler(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackMixHandler|IAsyncResult BeginInvoke(MixTrack track, in SdlAudioSpec spec, Span<Single> pcm, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackMixHandler|Void EndInvoke(in SdlAudioSpec spec, IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackMixHandler|Void Invoke(MixTrack track, in SdlAudioSpec spec, Span<Single> pcm)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|MixTrackStoppedCallback|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixTrackStoppedCallback|MixTrackStoppedCallback(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackStoppedCallback|IAsyncResult BeginInvoke(Void* userdata, MixTrack track, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackStoppedCallback|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackStoppedCallback|Void Invoke(Void* userdata, MixTrack track)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|MixTrackStoppedHandler|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|constructor|MixTrackStoppedHandler|MixTrackStoppedHandler(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackStoppedHandler|IAsyncResult BeginInvoke(MixTrack track, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackStoppedHandler|Void EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|MixTrackStoppedHandler|Void Invoke(MixTrack track)|public virtual|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|SdlMixer|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int64 AudioFramesToMS(MixAudio audio, Int64 frames)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int64 AudioMSToFrames(MixAudio audio, Int64 ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudioDecoder CreateAudioDecoder(String path, UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudioDecoder CreateAudioDecoderIO(IntPtr io, Boolean closeio, UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixGroup CreateGroup(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixMixer CreateMixer(SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixMixer CreateMixerDevice(UInt32 devid, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudio CreateSineWaveAudio(MixMixer mixer, Int32 hz, Single amplitude, Int64 ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixTrack CreateTrack(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int32 DecodeAudio(MixAudioDecoder audiodecoder, Void* buffer, Int32 buflen, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void DestroyAudio(MixAudio audio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void DestroyAudioDecoder(MixAudioDecoder audiodecoder)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void DestroyGroup(MixGroup group)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void DestroyMixer(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void DestroyTrack(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int64 FramesToMS(Int32 sample_rate, Int64 frames)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int32 Generate(MixMixer mixer, Void* buffer, Int32 buflen)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|String GetAudioDecoder(Int32 index)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void GetAudioDecoderFormat(MixAudioDecoder audiodecoder, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|UInt32 GetAudioDecoderProperties(MixAudioDecoder audiodecoder)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int64 GetAudioDuration(MixAudio audio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void GetAudioFormat(MixAudio audio, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|UInt32 GetAudioProperties(MixAudio audio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixMixer GetGroupMixer(MixGroup group)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|UInt32 GetGroupProperties(MixGroup group)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void GetMixerFormat(MixMixer mixer, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Single GetMixerFrequencyRatio(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Single GetMixerGain(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|UInt32 GetMixerProperties(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int32 GetNumAudioDecoders()|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixTrack[] GetTaggedTracks(MixMixer mixer, String tag)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void GetTrack3DPosition(MixTrack track, MixPoint3D* position)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudio GetTrackAudio(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|SdlAudioStream GetTrackAudioStream(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int64 GetTrackFadeFrames(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Single GetTrackFrequencyRatio(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Single GetTrackGain(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int32 GetTrackLoops(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixMixer GetTrackMixer(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int64 GetTrackPlaybackPosition(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|UInt32 GetTrackProperties(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int64 GetTrackRemaining(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|String[] GetTrackTags(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void Init()|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudio LoadAudio(MixMixer mixer, String path, Boolean predecode)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudio LoadAudioIO(MixMixer mixer, IntPtr io, Boolean predecode, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudio LoadAudioNoCopy(MixMixer mixer, Void* data, UIntPtr datalen, Boolean free_when_done)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudio LoadAudioWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudio LoadRawAudio(MixMixer mixer, Void* data, UIntPtr datalen, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudio LoadRawAudioIO(MixMixer mixer, IntPtr io, SdlAudioSpec* spec, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|MixAudio LoadRawAudioNoCopy(MixMixer mixer, Void* data, UIntPtr datalen, SdlAudioSpec* spec, Boolean free_when_done)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void LockMixer(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int64 MSToFrames(Int32 sample_rate, Int64 ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void PauseAllTracks(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void PauseTag(MixMixer mixer, String tag)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void PauseTrack(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void PlayAudio(MixMixer mixer, MixAudio audio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void PlayTag(MixMixer mixer, String tag, UInt32 options)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void PlayTrack(MixTrack track, UInt32 options)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void Quit()|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void ResumeAllTracks(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void ResumeTag(MixMixer mixer, String tag)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void ResumeTrack(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetGroupPostMixCallback(MixGroup group, MixGroupMixHandler callback)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetMixerFrequencyRatio(MixMixer mixer, Single ratio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetMixerGain(MixMixer mixer, Single gain)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetPostMixCallback(MixMixer mixer, MixPostMixHandler callback)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTagGain(MixMixer mixer, String tag, Single gain)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrack3DPosition(MixTrack track, MixPoint3D* position)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackAudio(MixTrack track, MixAudio audio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackAudioStream(MixTrack track, SdlAudioStream stream)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackCookedCallback(MixTrack track, MixTrackMixHandler callback)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackFrequencyRatio(MixTrack track, Single ratio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackGain(MixTrack track, Single gain)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackGroup(MixTrack track, MixGroup group)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackIOStream(MixTrack track, IntPtr io, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackLoops(MixTrack track, Int32 num_loops)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackOutputChannelMap(MixTrack track, Int32* chmap, Int32 count)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackPlaybackPosition(MixTrack track, Int64 frames)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackRawCallback(MixTrack track, MixTrackMixHandler callback)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackRawIOStream(MixTrack track, IntPtr io, SdlAudioSpec* spec, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackStereo(MixTrack track, MixStereoGains* gains)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void SetTrackStoppedCallback(MixTrack track, MixTrackStoppedHandler callback)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void StopAllTracks(MixMixer mixer, Int64 fade_out_ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void StopTag(MixMixer mixer, String tag, Int64 fade_out_ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void StopTrack(MixTrack track, Int64 fade_out_frames)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void TagTrack(MixTrack track, String tag)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void ThrowPendingCallbackExceptions()|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int64 TrackFramesToMS(MixTrack track, Int64 frames)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int64 TrackMSToFrames(MixTrack track, Int64 ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Boolean TrackPaused(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Boolean TrackPlaying(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void UnlockMixer(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Void UntagTrack(MixTrack track, String tag)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer|Int32 Version()|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|SdlMixer.Constants|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|Int32 DurationInfinite|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|Int32 DurationUnknown|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropAudioDecoderString|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropAudioLoadCloseioBoolean|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropAudioLoadIgnoreLoopsBoolean|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropAudioLoadIostreamPointer|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropAudioLoadPredecodeBoolean|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropAudioLoadPreferredMixerPointer|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropAudioLoadSkipMetadataTagsBoolean|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropMetadataAlbumString|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropMetadataArtistString|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropMetadataCopyrightString|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropMetadataDurationFramesNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropMetadataDurationInfiniteBoolean|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropMetadataTitleString|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropMetadataTotalTracksNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropMetadataTrackNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropMetadataYearNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropMixerDeviceNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayAppendSilenceFramesNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayAppendSilenceMillisecondsNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayFadeInFramesNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayFadeInMillisecondsNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayFadeInStartGainFloat|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayHaltWhenExhaustedBoolean|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayLoopStartFrameNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayLoopStartMillisecondNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayLoopsNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayMaxFrameNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayMaxMillisecondsNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayStartFrameNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayStartMillisecondNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|field|SdlMixer.Constants|String PropPlayStartOrderNumber|public const|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|class|-|SdlMixer.PInvoke|public|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int64 AudioFramesToMS(MixAudio audio, Int64 frames)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int64 AudioMSToFrames(MixAudio audio, Int64 ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudioDecoder CreateAudioDecoder(String path, UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudioDecoder CreateAudioDecoderIO(IntPtr io, Byte closeio, UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixGroup CreateGroup(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixMixer CreateMixer(SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixMixer CreateMixerDevice(UInt32 devid, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudio CreateSineWaveAudio(MixMixer mixer, Int32 hz, Single amplitude, Int64 ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixTrack CreateTrack(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int32 DecodeAudio(MixAudioDecoder audiodecoder, Void* buffer, Int32 buflen, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Void DestroyAudio(MixAudio audio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Void DestroyAudioDecoder(MixAudioDecoder audiodecoder)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Void DestroyGroup(MixGroup group)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Void DestroyMixer(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Void DestroyTrack(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int64 FramesToMS(Int32 sample_rate, Int64 frames)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int32 Generate(MixMixer mixer, Void* buffer, Int32 buflen)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|String GetAudioDecoder(Int32 index)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte GetAudioDecoderFormat(MixAudioDecoder audiodecoder, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|UInt32 GetAudioDecoderProperties(MixAudioDecoder audiodecoder)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int64 GetAudioDuration(MixAudio audio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte GetAudioFormat(MixAudio audio, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|UInt32 GetAudioProperties(MixAudio audio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixMixer GetGroupMixer(MixGroup group)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|UInt32 GetGroupProperties(MixGroup group)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte GetMixerFormat(MixMixer mixer, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Single GetMixerFrequencyRatio(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Single GetMixerGain(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|UInt32 GetMixerProperties(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int32 GetNumAudioDecoders()|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixTrack* GetTaggedTracks(MixMixer mixer, String tag, Int32* count)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte GetTrack3DPosition(MixTrack track, MixPoint3D* position)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudio GetTrackAudio(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|SdlAudioStream GetTrackAudioStream(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int64 GetTrackFadeFrames(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Single GetTrackFrequencyRatio(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Single GetTrackGain(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int32 GetTrackLoops(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixMixer GetTrackMixer(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int64 GetTrackPlaybackPosition(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|UInt32 GetTrackProperties(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int64 GetTrackRemaining(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte** GetTrackTags(MixTrack track, Int32* count)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte Init()|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudio LoadAudio(MixMixer mixer, String path, Byte predecode)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudio LoadAudioIO(MixMixer mixer, IntPtr io, Byte predecode, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudio LoadAudioNoCopy(MixMixer mixer, Void* data, UIntPtr datalen, Byte free_when_done)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudio LoadAudioWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudio LoadRawAudio(MixMixer mixer, Void* data, UIntPtr datalen, SdlAudioSpec* spec)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudio LoadRawAudioIO(MixMixer mixer, IntPtr io, SdlAudioSpec* spec, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|MixAudio LoadRawAudioNoCopy(MixMixer mixer, Void* data, UIntPtr datalen, SdlAudioSpec* spec, Byte free_when_done)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Void LockMixer(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int64 MSToFrames(Int32 sample_rate, Int64 ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte PauseAllTracks(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte PauseTag(MixMixer mixer, String tag)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte PauseTrack(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte PlayAudio(MixMixer mixer, MixAudio audio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte PlayTag(MixMixer mixer, String tag, UInt32 options)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte PlayTrack(MixTrack track, UInt32 options)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Void Quit()|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte ResumeAllTracks(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte ResumeTag(MixMixer mixer, String tag)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte ResumeTrack(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetGroupPostMixCallback(MixGroup group,  cb, Void* userdata)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetMixerFrequencyRatio(MixMixer mixer, Single ratio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetMixerGain(MixMixer mixer, Single gain)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetPostMixCallback(MixMixer mixer,  cb, Void* userdata)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTagGain(MixMixer mixer, String tag, Single gain)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrack3DPosition(MixTrack track, MixPoint3D* position)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackAudio(MixTrack track, MixAudio audio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackAudioStream(MixTrack track, SdlAudioStream stream)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackCookedCallback(MixTrack track,  cb, Void* userdata)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackFrequencyRatio(MixTrack track, Single ratio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackGain(MixTrack track, Single gain)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackGroup(MixTrack track, MixGroup group)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackIOStream(MixTrack track, IntPtr io, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackLoops(MixTrack track, Int32 num_loops)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackOutputChannelMap(MixTrack track, Int32* chmap, Int32 count)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackPlaybackPosition(MixTrack track, Int64 frames)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackRawCallback(MixTrack track,  cb, Void* userdata)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackRawIOStream(MixTrack track, IntPtr io, SdlAudioSpec* spec, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackStereo(MixTrack track, MixStereoGains* gains)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte SetTrackStoppedCallback(MixTrack track,  cb, Void* userdata)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte StopAllTracks(MixMixer mixer, Int64 fade_out_ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte StopTag(MixMixer mixer, String tag, Int64 fade_out_ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte StopTrack(MixTrack track, Int64 fade_out_frames)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte TagTrack(MixTrack track, String tag)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int64 TrackFramesToMS(MixTrack track, Int64 frames)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int64 TrackMSToFrames(MixTrack track, Int64 ms)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte TrackPaused(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Byte TrackPlaying(MixTrack track)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Void UnlockMixer(MixMixer mixer)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Void UntagTrack(MixTrack track, String tag)|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3
+Brutal.SdlApi.Mixer|method|SdlMixer.PInvoke|Int32 Version()|public static|Ahwoo.BRUTAL.Sdl.Mixer@2026.10.3

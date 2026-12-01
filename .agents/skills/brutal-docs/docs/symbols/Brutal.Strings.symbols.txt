@@ -1,0 +1,294 @@
+Brutal.Strings|enum|-|ByteSpanDebugView.Kind|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|enum-member|ByteSpanDebugView.Kind|ByteSpanDebugView.Kind Ansi = 4|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|enum-member|ByteSpanDebugView.Kind|ByteSpanDebugView.Kind Ascii = 3|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|enum-member|ByteSpanDebugView.Kind|ByteSpanDebugView.Kind Binary = 1|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|enum-member|ByteSpanDebugView.Kind|ByteSpanDebugView.Kind BinaryMaybe = 2|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|enum-member|ByteSpanDebugView.Kind|ByteSpanDebugView.Kind NotEvaluated = 0|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|enum-member|ByteSpanDebugView.Kind|ByteSpanDebugView.Kind Unicode = 5|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|struct|-|ByteSpanDebugView.KindContainer|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|ByteSpanDebugView.KindContainer|ByteSpanDebugView.KindContainer(ByteSpanDebugView.Kind Kind)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ByteSpanDebugView.KindContainer|Void Deconstruct(out ByteSpanDebugView.Kind Kind)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ByteSpanDebugView.KindContainer|Boolean Equals(ByteSpanDebugView.KindContainer other)|public sealed|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ByteSpanDebugView.KindContainer|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ByteSpanDebugView.KindContainer|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ByteSpanDebugView.KindContainer|String ToString()|public virtual|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|ByteSpanDebugView.KindContainer|ByteSpanDebugView.Kind Kind|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|CharSpanExtensions|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|CharSpanExtensions|ValueStringBuilder<Byte> ToStringBuilder(Span<Byte> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|CharSpanExtensions|ValueStringBuilder<Char> ToStringBuilder(Span<Char> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings.Extensions|class|-|SpanExtensions|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings.Extensions|method|SpanExtensions|String ToString16(ReadOnlySpan<Byte> span)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings.Extensions|method|SpanExtensions|String ToString16(Span<Byte> span)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|interface|-|IString8|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|IString8|String ToString16()|public abstract|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|IString8Extensions|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|IString8Extensions|Void CopyTo<T>(T source, Span<Byte> destination)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|interface|-|IString<1>|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|IString<1>|ReadOnlySpan<TChar> AsSpan()|public abstract|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|IString<1>|ReadOnlySpan<TChar> Chars|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|IString<1>|Boolean IsEmpty|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|IString<1>|TChar Item[Int32 index]|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|IString<1>|Int32 Length|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|struct|-|RefString8|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|RefString8|RefString8(Ptr<Byte> pointer)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|RefString8|RefString8(ReadOnlySpan<Byte> cString)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8|ReadOnlySpan<Byte> AsSpan()|public sealed|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8|Byte& GetPinnableReference()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8|String ToString16()|public sealed|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|RefString8|ReadOnlySpan<Byte> Chars|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|RefString8|RefString8 Empty|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|RefString8|Byte& FirstChar|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|RefString8|Boolean IsEmpty|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|RefString8|Byte Item[Int32 index]|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|RefString8|ReadOnlySpan<Byte> Item[Range range]|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|RefString8|Int32 Length|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|struct|-|RefString8Array|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|RefString8Array|RefString8Array(ElementCount length, ByteSize numBytes)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|RefString8Array|RefString8Array(ReadOnlySpan<String8> strings)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|RefString8Array|RefString8Array(ReadOnlySpan<String> strings)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8Array|Void AppendString(ReadOnlySpan<Byte> str)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8Array|Byte** CommitFixedRegion(Byte* fixedPointer)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8Array|Void Dispose()|public sealed|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8Array|Byte& GetPinnableReference()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8Array|ByteSize GetTotalByteCount(ReadOnlySpan<String8> strings)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8Array|ByteSize GetTotalByteCount(ReadOnlySpan<String> strings)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|RefString8Array|ElementCount Count|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|RefString8Array|ElementCount Length|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|RefString8Array|ByteSize NumBytes|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|RefString8Marshaller|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8Marshaller|RefString8 ConvertToManaged(Byte* unmanaged)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8Marshaller|Byte* ConvertToUnmanaged(RefString8 managed)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|RefString8Marshaller|Byte& GetPinnableReference(RefString8 managed)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|String8|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|String8|String8()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|String8|String8(ReadOnlySpan<Byte> bytes)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|String8|String8(ReadOnlySpan<Char> characters)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|ReadOnlySpan<Byte> AsSpan()|public sealed|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|Object Clone()|public sealed|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|Int32 CompareTo(String8 other)|public sealed|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|Int32 CompareTo(Object obj)|public sealed|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|Boolean Equals(String8 other)|public sealed|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|Byte& GetPinnableReference()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|String8 Move(Byte[] bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|String8 Slice(Int32 startIndex)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|String8 Slice(Int32 startIndex, Int32 count)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8|String ToString16()|public sealed|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|String8|ReadOnlySpan<Byte> Chars|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|String8|Boolean IsEmpty|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|String8|String8 Item[Range range]|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|String8|Byte Item[Int32 index]|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|String8|Int32 Length|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|String8|String8 Empty|public readonly|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|String8Extensions|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 Compare<TString8>(TString8 strA, Int32 indexA, ReadOnlySpan<Byte> strB, Int32 indexB, Int32 length)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 Compare<TString8>(TString8 strA, ReadOnlySpan<Byte> strB)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Boolean Contains<TString8>(TString8 str, Byte value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Boolean Contains<TString8>(TString8 str, ReadOnlySpan<Byte> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Boolean EndsWith<TString8>(TString8 str, Byte value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Boolean EndsWith<TString8>(TString8 str, ReadOnlySpan<Byte> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 IndexOf<TString8>(TString8 str, Byte value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 IndexOf<TString8>(TString8 str, Byte value, Int32 startIndex)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 IndexOf<TString8>(TString8 str, Byte value, Int32 startIndex, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 IndexOf<TString8>(TString8 str, ReadOnlySpan<Byte> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 IndexOf<TString8>(TString8 str, ReadOnlySpan<Byte> value, Int32 startIndex)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 IndexOf<TString8>(TString8 str, ReadOnlySpan<Byte> value, Int32 startIndex, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 IndexOfAny<TString8>(TString8 str, ReadOnlySpan<Byte> anyOf)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 IndexOfAny<TString8>(TString8 str, ReadOnlySpan<Byte> anyOf, Int32 startIndex)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 IndexOfAny<TString8>(TString8 str, ReadOnlySpan<Byte> anyOf, Int32 startIndex, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 LastIndexOf<TString8>(TString8 str, Byte value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 LastIndexOf<TString8>(TString8 str, Byte value, Int32 startIndex)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 LastIndexOf<TString8>(TString8 str, Byte value, Int32 startIndex, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 LastIndexOf<TString8>(TString8 str, ReadOnlySpan<Byte> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 LastIndexOf<TString8>(TString8 str, ReadOnlySpan<Byte> value, Int32 startIndex)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 LastIndexOf<TString8>(TString8 str, ReadOnlySpan<Byte> value, Int32 startIndex, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 LastIndexOfAny<TString8>(TString8 str, ReadOnlySpan<Byte> anyOf)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 LastIndexOfAny<TString8>(TString8 str, ReadOnlySpan<Byte> anyOf, Int32 startIndex)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Int32 LastIndexOfAny<TString8>(TString8 str, ReadOnlySpan<Byte> anyOf, Int32 startIndex, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Boolean StartsWith<TString8>(TString8 str, Byte value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|String8Extensions|Boolean StartsWith<TString8>(TString8 str, ReadOnlySpan<Byte> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|StringBuilderPool<1>|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|StringBuilderPool<1>|StringBuilderPool<1>()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|StringBuilderPool<1>|StringBuilderPool<1>(IPooledObjectPolicy<StringBuilder<TChar>> policy)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|StringBuilderPool<1>|StringBuilderPool<1>(IPooledObjectPolicy<StringBuilder<TChar>> policy, Int32 maximumRetained)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|StringBuilderPool<1>|StringBuilderPool<1>(Int32 maximumRetained)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|StringBuilderPool<1>|StringBuilderPool<TChar> Shared|public readonly|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|StringBuilderUtility.<G>$0B944F42ACBC0AB67AFBA83C11F0A6E2<1>|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilderUtility.<G>$0B944F42ACBC0AB67AFBA83C11F0A6E2<1>|ReadOnlySpan<Char> AsChar16()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilderUtility.<G>$0B944F42ACBC0AB67AFBA83C11F0A6E2<1>|ReadOnlySpan<Byte> AsChar8()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilderUtility.<G>$0B944F42ACBC0AB67AFBA83C11F0A6E2<1>|String ToString16()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|StringBuilderUtility.<G>$0B944F42ACBC0AB67AFBA83C11F0A6E2<1>.<M>$20B94546E57702844159CDC556C4E04A|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|StringBuilderUtility.<G>$CA0245E85452D2D5BCCA1F301E6652F1<1>|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilderUtility.<G>$CA0245E85452D2D5BCCA1F301E6652F1<1>|Span<Char> AsChar16()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilderUtility.<G>$CA0245E85452D2D5BCCA1F301E6652F1<1>|Span<Byte> AsChar8()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|StringBuilderUtility.<G>$CA0245E85452D2D5BCCA1F301E6652F1<1>.<M>$926F836A8865DCFC520A6CA77D833A90|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|StringBuilder<1>|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|StringBuilder<1>|StringBuilder<1>(Int32 capacity, Int32 maxCapacity)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void Advance(Int32 count)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void AlignFrom(Int32 start, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void Append(ref StringBuilder<TChar> handler)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void Append(ReadOnlySpan<Byte> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void Append(ReadOnlySpan<Char> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void Append<T>(T value, Int32 alignment, String format, IFormatProvider provider)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void AppendLine()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void AppendLine(ref StringBuilder<TChar> handler)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void AppendLine(ReadOnlySpan<Byte> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void AppendLine(ReadOnlySpan<Char> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void AppendLine<T>(T value, Int32 alignment, String format, IFormatProvider provider)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Void Clear()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|String ToString()|public virtual|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Boolean TryAppend(ReadOnlySpan<Byte> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Boolean TryAppend(ReadOnlySpan<Char> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Boolean TryAppend<T>(T value, Int32 alignment, String format, IFormatProvider provider)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Boolean TryAppendLine()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Boolean TryAppendLine(ReadOnlySpan<Byte> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Boolean TryAppendLine(ReadOnlySpan<Char> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>|Boolean TryAppendLine<T>(T value, Int32 alignment, String format, IFormatProvider provider)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|StringBuilder<1>|Int32 Capacity|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|StringBuilder<1>|Int32 Length|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|StringBuilder<1>|Int32 Position|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|StringBuilder<1>|ReadOnlySpan<TChar> WrittenSpan|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|StringBuilder<1>|Int32 MaxCapacity|public readonly|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|StringBuilder<1>|String NewLine|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|struct|-|StringBuilder<1>.Interpolator|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|StringBuilder<1>.Interpolator|StringBuilder<1>.Interpolator(Int32 literalLength, Int32 formattedCount, StringBuilder<TChar> parent)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|StringBuilder<1>.Interpolator|StringBuilder<1>.Interpolator(Int32 literalLength, Int32 formattedCount, StringBuilder<TChar> sb)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>.Interpolator|Void AppendFormatted(StringBuilder<TChar> nested, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>.Interpolator|Void AppendFormatted(ReadOnlySpan<Byte> value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>.Interpolator|Void AppendFormatted(ReadOnlySpan<Char> value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>.Interpolator|Void AppendFormatted(String value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>.Interpolator|Void AppendFormatted<T>(T value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|StringBuilder<1>.Interpolator|Void AppendLiteral(String value)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|Unicode|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Unicode|Int32 GetGraphemeCount(ReadOnlySpan<Byte> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Unicode|Int32 GetGraphemeCount(ReadOnlySpan<Char> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Unicode|Int32 GetGraphemeCount<TChar>(ReadOnlySpan<TChar> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Unicode|Int32 GetRuneCount(ReadOnlySpan<Byte> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Unicode|Int32 GetRuneCount(ReadOnlySpan<Char> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Unicode|Int32 GetRuneCount<TChar>(ReadOnlySpan<TChar> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|Utf16|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf16|Int32 GetCharCount(Ptr<Char> chars)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf16|ReadOnlySpan<Char> GetNullTerminatedSpan(Ptr<Char> chars)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf16|Boolean TryFormat(Boolean value, Span<Char> destination, out Int32 elementsWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf16|Boolean TryFormat(Char value, Span<Char> destination, out Int32 elementsWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf16|Boolean TryFormat<T>(T value, Span<Char> destination, out Int32 elementsWritten, String format, IFormatProvider provider)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|Utf16Formatter|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf16Formatter|Boolean TryFormat(Boolean value, Span<Char> destination, out Int32 charsWritten, StandardFormat format)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|Utf8|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 EvaluateLength(ReadOnlySpan<Byte> utf8Buffer)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|OperationStatus FromUtf16(ReadOnlySpan<Char> source, Span<Byte> destination, out Int32 charsRead, out Int32 bytesWritten, Boolean replaceInvalidSequences, Boolean isFinalBlock)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetByteCount(Ptr<Byte> bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetByteCount(Ptr<Char> chars, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetByteCount(Char[] chars)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetByteCount(Char[] chars, Int32 index, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetByteCount(ReadOnlySpan<Char> chars)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetByteCount(String str)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetByteCount(String s, Int32 index, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|ScratchSpan<Byte> GetBytes(ReadOnlySpan<Char> value, Span<Byte> stackBuffer, out Span<Byte> bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Byte[] GetBytes(Char[] chars)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Byte[] GetBytes(Char[] chars, Int32 index, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Byte[] GetBytes(String s)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Byte[] GetBytes(String s, Int32 index, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetBytes(Ptr<Char> chars, Int32 charCount, Ptr<Byte> bytes, Int32 byteCount)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetBytes(Char[] chars, Int32 charIndex, Int32 charCount, Byte[] bytes, Int32 byteIndex)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetBytes(ReadOnlySpan<Char> chars, Span<Byte> bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetBytes(String s, Int32 charIndex, Int32 charCount, Byte[] bytes, Int32 byteIndex)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetCharCount(Ptr<Byte> bytes, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetCharCount(Byte[] bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetCharCount(Byte[] bytes, Int32 index, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetCharCount(ReadOnlySpan<Byte> bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|ScratchSpan<Char> GetChars(ReadOnlySpan<Byte> value, Span<Char> stackBuffer, out Span<Char> chars)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Char[] GetChars(Byte[] bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Char[] GetChars(Byte[] bytes, Int32 index, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetChars(Ptr<Byte> bytes, Int32 byteCount, Ptr<Char> chars, Int32 charCount)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetChars(Byte[] bytes, Int32 byteIndex, Int32 byteCount, Char[] chars, Int32 charIndex)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetChars(ReadOnlySpan<Byte> bytes, Span<Char> chars)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetMaxByteCount(Int32 charCount)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Int32 GetMaxCharCount(Int32 byteCount)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|ReadOnlySpan<Byte> GetNullTerminatedSpan(Ptr<Byte> bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|String GetString(Ptr<Byte> bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|String GetString(Ptr<Byte> bytes, Int32 byteCount)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|String GetString(Byte[] bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|String GetString(Byte[] bytes, Int32 index, Int32 count)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|String GetString(ReadOnlySpan<Byte> bytes)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Boolean IsValid(ReadOnlySpan<Byte> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|OperationStatus ToUtf16(ReadOnlySpan<Byte> source, Span<Char> destination, out Int32 bytesRead, out Int32 charsWritten, Boolean replaceInvalidSequences, Boolean isFinalBlock)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Boolean TryFormat(Boolean value, Span<Byte> destination, out Int32 elementsWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Boolean TryFormat(Char value, Span<Byte> destination, out Int32 elementsWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Boolean TryFormat<T>(T value, Span<Byte> destination, out Int32 elementsWritten, String format, IFormatProvider provider)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Boolean TryGetBytes(ReadOnlySpan<Char> chars, Span<Byte> bytes, out Int32 bytesWritten)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Boolean TryGetChars(ReadOnlySpan<Byte> bytes, Span<Char> chars, out Int32 charsWritten)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Boolean TryWrite(Span<Byte> destination, IFormatProvider provider, ref Utf8.TryWriteInterpolatedStringHandler handler, out Int32 bytesWritten)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8|Boolean TryWrite(Span<Byte> destination, ref Utf8.TryWriteInterpolatedStringHandler handler, out Int32 bytesWritten)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|Utf8.Path|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|String8 ChangeExtension(ReadOnlySpan<Byte> path, ReadOnlySpan<Byte> extension)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|String8 Combine(ReadOnlySpan<Byte> a, ReadOnlySpan<Byte> b)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|String8 Combine(ReadOnlySpan<Byte> a, ReadOnlySpan<Byte> b, ReadOnlySpan<Byte> c)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|String8 Combine(ReadOnlySpan<Byte> a, ReadOnlySpan<Byte> b, ReadOnlySpan<Byte> c, ReadOnlySpan<Byte> d)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|Boolean Exists(ReadOnlySpan<Byte> path)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|ReadOnlySpan<Byte> GetDirectoryName(ReadOnlySpan<Byte> path)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|ReadOnlySpan<Byte> GetExtension(ReadOnlySpan<Byte> path)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|ReadOnlySpan<Byte> GetFileName(ReadOnlySpan<Byte> path)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|ReadOnlySpan<Byte> GetFileNameWithoutExtension(ReadOnlySpan<Byte> path)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|String8 GetRelativePath(ReadOnlySpan<Byte> relativeTo, ReadOnlySpan<Byte> path)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|Boolean HasExtension(ReadOnlySpan<Byte> path)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|Boolean IsPathFullyQualified(ReadOnlySpan<Byte> path)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|String8 Join(ReadOnlySpan<Byte> a, ReadOnlySpan<Byte> b)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|String8 Join(ReadOnlySpan<Byte> a, ReadOnlySpan<Byte> b, ReadOnlySpan<Byte> c)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|String8 Join(ReadOnlySpan<Byte> a, ReadOnlySpan<Byte> b, ReadOnlySpan<Byte> c, ReadOnlySpan<Byte> d)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|Boolean TryJoin(ReadOnlySpan<Byte> path1, ReadOnlySpan<Byte> path2, ReadOnlySpan<Byte> path3, Span<Byte> destination, out Int32 charsWritten)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf8.Path|Boolean TryJoin(ReadOnlySpan<Byte> path1, ReadOnlySpan<Byte> path2, Span<Byte> destination, out Int32 charsWritten)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|Utf8.Path|Byte AltDirectorySeparatorChar|public readonly|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|Utf8.Path|Byte DirectorySeparatorChar|public readonly|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|Utf8.Path|Byte PathSeparator|public readonly|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|Utf8.Path|Byte VolumeSeparatorChar|public readonly|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|class|-|Utf<1>|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|Int32 GetElementCount(ReadOnlySpan<Byte> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|Int32 GetElementCount(ReadOnlySpan<Char> value)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|Void GetElements(ReadOnlySpan<Byte> value, Span<TChar> destination)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|Void GetElements(ReadOnlySpan<Char> value, Span<TChar> destination)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|ReadOnlySpan<TChar> GetNullTerminatedSpan(Ptr<TChar> first)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|TChar[] ToElementArray(String text)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|Boolean TryAlign(Span<TChar> destination, ref Int32 elementsWritten, Int32 alignment)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|Boolean TryAppendOrInsertAlignmentIfNeeded(Span<TChar> destination, ref Int32 position, Int32 startingPos, Int32 alignment)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|Boolean TryFormat<T>(T value, Span<TChar> destination, out Int32 elementsWritten, String format, IFormatProvider provider)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|Boolean TryGetElements(ReadOnlySpan<Byte> value, Span<TChar> destination, out Int32 elementsWritten)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|Boolean TryGetElements(ReadOnlySpan<Char> value, Span<TChar> destination, out Int32 elementsWritten)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|Utf<1>|Boolean TryGetElements<TSource>(ReadOnlySpan<TSource> value, Span<TChar> destination, out Int32 elementsWritten)|public static|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|struct|-|ValueStringBuilder<1>|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|ValueStringBuilder<1>|ValueStringBuilder<1>(Span<TChar> buffer)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void Advance(Int32 count)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void AlignFrom(Int32 start, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void Append(ref ValueStringBuilder<TChar> handler)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void Append(ReadOnlySpan<Byte> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void Append(ReadOnlySpan<Char> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void Append<T>(T value, Int32 alignment, String format, IFormatProvider provider)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void AppendLine()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void AppendLine(ref ValueStringBuilder<TChar> handler)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void AppendLine(ReadOnlySpan<Byte> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void AppendLine(ReadOnlySpan<Char> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void AppendLine<T>(T value, Int32 alignment, String format, IFormatProvider provider)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Void Clear()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Boolean TryAppend(ReadOnlySpan<Byte> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Boolean TryAppend(ReadOnlySpan<Char> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Boolean TryAppend<T>(T value, Int32 alignment, String format, IFormatProvider provider)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Boolean TryAppendLine()|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Boolean TryAppendLine(ReadOnlySpan<Byte> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Boolean TryAppendLine(ReadOnlySpan<Char> value, Int32 alignment)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>|Boolean TryAppendLine<T>(T value, Int32 alignment, String format, IFormatProvider provider)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|ValueStringBuilder<1>|Int32 Capacity|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|ValueStringBuilder<1>|Int32 Length|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|ValueStringBuilder<1>|Int32 Position|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|ValueStringBuilder<1>|ReadOnlySpan<TChar> WrittenSpan|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|field|ValueStringBuilder<1>|String NewLine|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|struct|-|ValueStringBuilder<1>.Interpolator|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|ValueStringBuilder<1>.Interpolator|ValueStringBuilder<1>.Interpolator(Int32 literalLength, Int32 formattedCount, ValueStringBuilder<TChar> parent)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|constructor|ValueStringBuilder<1>.Interpolator|ValueStringBuilder<1>.Interpolator(Int32 literalLength, Int32 formattedCount, ValueStringBuilder<TChar> sb)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>.Interpolator|Void AppendFormatted(ValueStringBuilder<TChar> nested, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>.Interpolator|Void AppendFormatted(ReadOnlySpan<Byte> value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>.Interpolator|Void AppendFormatted(ReadOnlySpan<Char> value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>.Interpolator|Void AppendFormatted(String value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>.Interpolator|Void AppendFormatted<T>(T value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|method|ValueStringBuilder<1>.Interpolator|Void AppendLiteral(String value)|public|Ahwoo.BRUTAL.Strings@2026.10.2
+Brutal.Strings|property|ValueStringBuilder<1>.Interpolator|Int32 Position|public|Ahwoo.BRUTAL.Strings@2026.10.2

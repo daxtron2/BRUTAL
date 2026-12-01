@@ -1,0 +1,51 @@
+Brutal.Logging|class|-|DefaultCategory|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|field|DefaultCategory|LogCategory Log|public readonly|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|struct|-|Critical|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|property|Critical|LogLevel Level|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|struct|-|Debug|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|property|Debug|LogLevel Level|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|struct|-|Dynamic|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|property|Dynamic|LogLevel Level|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|struct|-|Error|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|property|Error|LogLevel Level|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|interface|-|ILogLevel|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|property|ILogLevel|LogLevel Level|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|struct|-|Information|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|property|Information|LogLevel Level|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|struct|-|LogString<1>|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|constructor|LogString<1>|LogString<1>(Int32 literalLength, Int32 formattedCount, LogCategory category, LogLevel logLevel, out Boolean shouldAppend)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|constructor|LogString<1>|LogString<1>(Int32 literalLength, Int32 formattedCount, LogCategory category, out Boolean shouldAppend)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|method|LogString<1>|Void AppendFormatted(ReadOnlySpan<Byte> value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|method|LogString<1>|Void AppendFormatted(ReadOnlySpan<Char> value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|method|LogString<1>|Void AppendFormatted(String value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|method|LogString<1>|Void AppendFormatted<T>(T value, Int32 alignment, String format)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|method|LogString<1>|Void AppendLiteral(String value)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|struct|-|Trace|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|property|Trace|LogLevel Level|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|struct|-|Warning|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging.Internal|property|Warning|LogLevel Level|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|class|-|LogCategory|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Void Critical(LogString<Critical> message, String sourceMemberName, String sourceFilePath, Int32 sourceLineNumber)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Void Critical(Exception exception, String sourceMemberName, String sourceFilePath, Int32 sourceLineNumber)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Void Debug(LogString<Debug> message, String sourceMemberName, String sourceFilePath, Int32 sourceLineNumber)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Void Error(LogString<Error> message, String sourceMemberName, String sourceFilePath, Int32 sourceLineNumber)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Void Error(Exception exception, String sourceMemberName, String sourceFilePath, Int32 sourceLineNumber)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|LogCategory Get(String categoryName)|public static|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Void Info(LogString<Information> message, String sourceMemberName, String sourceFilePath, Int32 sourceLineNumber)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Boolean IsEnabled(LogLevel level)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Void Log(LogLevel logLevel, LogString<Dynamic> message, String sourceMemberName, String sourceFilePath, Int32 sourceLineNumber)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|LogCategory Make(String categoryName)|public static|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Void Trace(LogString<Trace> message, String sourceMemberName, String sourceFilePath, Int32 sourceLineNumber)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Boolean TryGet(String categoryName, out LogCategory category)|public static|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogCategory|Void Warning(LogString<Warning> message, String sourceMemberName, String sourceFilePath, Int32 sourceLineNumber)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|property|LogCategory|ILogger Logger|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|property|LogCategory|String Name|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|field|LogCategory|Boolean AppendCallerInfo|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|field|LogCategory|Boolean IsCategoryEnabled|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|class|-|LogException|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|constructor|LogException|LogException(String message)|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|class|-|LogNotInitializedException|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|constructor|LogNotInitializedException|LogNotInitializedException()|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|class|-|LogSystem|public|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|method|LogSystem|Void Initialize(Action<ILoggingBuilder> builder)|public static|Ahwoo.BRUTAL.Logging@2026.10.3
+Brutal.Logging|field|LogSystem|Boolean IsEnabled|public static|Ahwoo.BRUTAL.Logging@2026.10.3

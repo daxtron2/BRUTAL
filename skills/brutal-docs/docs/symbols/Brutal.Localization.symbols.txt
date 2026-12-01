@@ -1,0 +1,142 @@
+Brutal.Localization|class|-|DefaultOptions|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|DefaultOptions|Regex ReplacementPattern()|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|field|DefaultOptions|ElementCount FormatInitialSpanLength|public readonly|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|interface|-|IFixedBufferWriter<1>|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|method|IFixedBufferWriter<1>|Void Advance(ElementCount count)|public abstract|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|method|IFixedBufferWriter<1>|Span<T> GetSpan(ElementCount lengthHint)|public abstract|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|method|IFixedBufferWriter<1>|Boolean TryGetSpan(ElementCount lengthHint, out Span<T> spanOut)|public abstract|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|class|-|LengthHint|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|field|LengthHint|ElementCount MaxLengthHint|public readonly|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|field|LengthHint|ElementCount NonZeroLengthHint|public readonly|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|struct|-|RingBufferWriter<1>|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|constructor|RingBufferWriter<1>|RingBufferWriter<1>(Span<T> span)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|method|RingBufferWriter<1>|Void Advance(ElementCount count)|public sealed|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|method|RingBufferWriter<1>|Span<T> GetSpan(ElementCount lengthHint)|public sealed|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|method|RingBufferWriter<1>|Boolean TryGetSpan(ElementCount lengthHint, out Span<T> spanOut)|public sealed|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|class|-|TryWriteInterpolatedStringHandlerExtensions|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|method|TryWriteInterpolatedStringHandlerExtensions|Int32 ElementsWritten(MemoryExtensions.TryWriteInterpolatedStringHandler handler)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|class|-|TryWriteInterpolatedStringHandlerExtensions.<G>$D256A18C2FE956A7DF146BED3EB92256|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|method|TryWriteInterpolatedStringHandlerExtensions.<G>$D256A18C2FE956A7DF146BED3EB92256|Int32 ElementsWritten()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.FixedBuffers|class|-|TryWriteInterpolatedStringHandlerExtensions.<G>$D256A18C2FE956A7DF146BED3EB92256.<M>$D2619FA2611703883CDB2CFD9122E6C7|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|class|-|LString|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|constructor|LString|LString(LStringId id, String templateString, Regex replacementPattern)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|constructor|LString|LString(String id, String templateString, Regex replacementPattern)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter, T0, T1, T2, T3, T4, T5, T6, T7, T8, T9>(TWriter spanWriter, in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5, in T5 replacement6, in T6 replacement7, in T7 replacement8, in T8 replacement9, in T9 replacement10)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter, T0, T1, T2, T3, T4, T5, T6, T7, T8>(TWriter spanWriter, in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5, in T5 replacement6, in T6 replacement7, in T7 replacement8, in T8 replacement9)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter, T0, T1, T2, T3, T4, T5, T6, T7>(TWriter spanWriter, in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5, in T5 replacement6, in T6 replacement7, in T7 replacement8)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter, T0, T1, T2, T3, T4, T5, T6>(TWriter spanWriter, in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5, in T5 replacement6, in T6 replacement7)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter, T0, T1, T2, T3, T4, T5>(TWriter spanWriter, in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5, in T5 replacement6)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter, T0, T1, T2, T3, T4>(TWriter spanWriter, in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter, T0, T1, T2, T3>(TWriter spanWriter, in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter, T0, T1, T2>(TWriter spanWriter, in T0 replacement1, in T1 replacement2, in T2 replacement3)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter, T0, T1>(TWriter spanWriter, in T0 replacement1, in T1 replacement2)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter, T0>(TWriter spanWriter, in T0 replacement1)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Span<Char> Format<TWriter>(TWriter spanWriter)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format<T0, T1, T2, T3, T4, T5, T6, T7, T8, T9>(in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5, in T5 replacement6, in T6 replacement7, in T7 replacement8, in T8 replacement9, in T9 replacement10)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format<T0, T1, T2, T3, T4, T5, T6, T7, T8>(in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5, in T5 replacement6, in T6 replacement7, in T7 replacement8, in T8 replacement9)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format<T0, T1, T2, T3, T4, T5, T6, T7>(in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5, in T5 replacement6, in T6 replacement7, in T7 replacement8)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format<T0, T1, T2, T3, T4, T5, T6>(in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5, in T5 replacement6, in T6 replacement7)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format<T0, T1, T2, T3, T4, T5>(in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5, in T5 replacement6)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format<T0, T1, T2, T3, T4>(in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4, in T4 replacement5)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format<T0, T1, T2, T3>(in T0 replacement1, in T1 replacement2, in T2 replacement3, in T3 replacement4)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format<T0, T1, T2>(in T0 replacement1, in T1 replacement2, in T2 replacement3)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format<T0, T1>(in T0 replacement1, in T1 replacement2)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|String Format<T0>(in T0 replacement1)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Void Localize(String localizedString)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LString|Void RemoveLocalization()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|property|LString|LStringId Id|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|property|LString|String Localized|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|property|LString|Regex ReplacementPattern|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|property|LString|String Template|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|class|-|LStringGlobalOptions|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|property|LStringGlobalOptions|ElementCount FormatInitialSpanLength|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|struct|-|LStringId|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|constructor|LStringId|LStringId(ReadOnlySpan<Char> id)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|constructor|LStringId|LStringId(String id)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStringId|Boolean Equals(LStringId other)|public sealed|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStringId|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStringId|LStringId From(String id)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStringId|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStringId|String ToString()|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|class|-|LStrings|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStrings|LString Create(LStringId id, String templateString)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStrings|LString Create(String id, String templateString)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStrings|LString GetOrCreate(LStringId id, String templateString)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStrings|LString GetOrCreate(String id, String templateString)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStrings|Boolean Remove(LStringId id)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStrings|Void RemoveAll()|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStrings|Void RemoveLocalizedStringProvider()|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStrings|Void SetLocalizedStringProvider(LocalizedStrings.GetLocalizedStringDelegate stringProvider)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LStrings|Boolean TryGet(LStringId id, out LString localizedString)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|property|LStrings|IReadOnlyDictionary<LStringId, LString> LStringInstances|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|property|LStrings|LocalizedStrings.GetLocalizedStringDelegate LocalizedStringProvider|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|class|-|LStringsOptions|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|field|LStringsOptions|Regex ReplacementPattern|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|class|-|LocalizedStrings|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|constructor|LocalizedStrings|LocalizedStrings(Regex replacementPattern)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings|LString Create(LStringId id, String templateString)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings|LString Create(String id, String templateString)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings|LString GetOrCreate(LStringId id, String templateString)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings|LString GetOrCreate(String id, String templateString)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings|Boolean Remove(LStringId id)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings|Void RemoveAll()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings|Void RemoveLocalizedStringProvider()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings|Void SetLocalizedStringProvider(LocalizedStrings.GetLocalizedStringDelegate stringProvider)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings|Boolean TryGet(LStringId id, out LString localizedString)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|property|LocalizedStrings|IReadOnlyDictionary<LStringId, LString> LStringInstances|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|property|LocalizedStrings|LocalizedStrings.GetLocalizedStringDelegate LocalizedStringProvider|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|class|-|LocalizedStrings.GetLocalizedStringDelegate|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|constructor|LocalizedStrings.GetLocalizedStringDelegate|LocalizedStrings.GetLocalizedStringDelegate(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings.GetLocalizedStringDelegate|IAsyncResult BeginInvoke(LString lString, out String localizedTemplateString, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings.GetLocalizedStringDelegate|Boolean EndInvoke(out String localizedTemplateString, IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization|method|LocalizedStrings.GetLocalizedStringDelegate|Boolean Invoke(LString lString, out String localizedTemplateString)|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|class|-|ResXBadRootTagException|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXBadRootTagException|ResXBadRootTagException()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXBadRootTagException|ResXBadRootTagException(String message)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXBadRootTagException|ResXBadRootTagException(String message, Exception innerException)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|class|-|ResXConvert|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXConvert|String ToCSharp(ResXFile resx)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXConvert|String ToJson(ResXFile resx, Boolean unsafeEncoder, Boolean prettify)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXConvert|Task<String> ToJsonAsync(ResXFile resx, Boolean unsafeEncoder, Boolean prettify)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXConvert|String ToMarkdown(ResXFile resx)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|class|-|ResXData|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXData|ResXData(String Name, String Value, String Comment)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXData|ResXData <Clone>$()|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXData|Void Deconstruct(out String Name, out String Value, out String Comment)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXData|Boolean Equals(ResXData other)|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXData|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXData|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXData|String ToString()|public virtual|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|property|ResXData|String Comment|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|property|ResXData|String Name|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|property|ResXData|String Value|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|class|-|ResXFile|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXFile|ResXFile()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXFile|ResXFile(Dictionary<String, ResXData> dataList)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXFile|ResXFile(IEnumerable<ResXData> dataList)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXFile|String Build()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXFile|Dictionary<String, ResXData> Parse(String rawText)|public static|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|property|ResXFile|Dictionary<String, ResXData> DataDictionary|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|field|ResXFile|String RootHeader|public const|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|class|-|ResXNoAttributeException|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXNoAttributeException|ResXNoAttributeException()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXNoAttributeException|ResXNoAttributeException(String message)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXNoAttributeException|ResXNoAttributeException(String message, Exception innerException)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|class|-|ResXNoValueException|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXNoValueException|ResXNoValueException()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXNoValueException|ResXNoValueException(String message)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXNoValueException|ResXNoValueException(String message, Exception innerException)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|class|-|ResXReader|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXReader|ResXReader(TextReader reader)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXReader|ResXReader(String filePath)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXReader|Void Close()|public sealed|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXReader|Void Dispose()|public sealed|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXReader|IDictionaryEnumerator GetEnumerator()|public sealed|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|property|ResXReader|IReadOnlyDictionary<String, ResXData> Data|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|class|-|ResXWriter|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXWriter|ResXWriter(TextWriter writer)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|constructor|ResXWriter|ResXWriter(String filePath)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXWriter|Void AddString(String name, String value, String comment)|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXWriter|Void Close()|public|Ahwoo.BRUTAL.Localization@2026.10.3
+Brutal.Localization.ResX|method|ResXWriter|Void Dispose()|public sealed|Ahwoo.BRUTAL.Localization@2026.10.3

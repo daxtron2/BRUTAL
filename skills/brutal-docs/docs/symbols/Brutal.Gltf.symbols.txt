@@ -1,0 +1,746 @@
+Brutal.GltfApi|class|-|Accessor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Accessor|Accessor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Accessor|ByteSize ElementSize()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Accessor|Boolean ShouldSerializeBufferView()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Accessor|Boolean ShouldSerializeByteOffset()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Accessor|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Accessor|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Accessor|Boolean ShouldSerializeMax()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Accessor|Boolean ShouldSerializeMin()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Accessor|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Accessor|Boolean ShouldSerializeNormalized()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Accessor|Boolean ShouldSerializeSparse()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|Nullable<Int32> BufferView|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|Int32 ByteOffset|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|Accessor.ComponentTypeEnum ComponentType|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|Int32 Count|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|Single[] Max|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|Single[] Min|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|Boolean Normalized|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|AccessorSparse Sparse|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Accessor|Accessor.TypeEnum Type|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|Accessor.ComponentTypeEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.ComponentTypeEnum|Accessor.ComponentTypeEnum Byte = 5120|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.ComponentTypeEnum|Accessor.ComponentTypeEnum Float = 5126|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.ComponentTypeEnum|Accessor.ComponentTypeEnum Short = 5122|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.ComponentTypeEnum|Accessor.ComponentTypeEnum UnsignedByte = 5121|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.ComponentTypeEnum|Accessor.ComponentTypeEnum UnsignedInt = 5125|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.ComponentTypeEnum|Accessor.ComponentTypeEnum UnsignedShort = 5123|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|Accessor.TypeEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.TypeEnum|Accessor.TypeEnum Mat2 = 4|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.TypeEnum|Accessor.TypeEnum Mat3 = 5|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.TypeEnum|Accessor.TypeEnum Mat4 = 6|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.TypeEnum|Accessor.TypeEnum Scalar = 0|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.TypeEnum|Accessor.TypeEnum Vec2 = 1|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.TypeEnum|Accessor.TypeEnum Vec3 = 2|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Accessor.TypeEnum|Accessor.TypeEnum Vec4 = 3|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|AccessorSparse|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|AccessorSparse|AccessorSparse()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AccessorSparse|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AccessorSparse|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AccessorSparse|Boolean ShouldSerializeIndices()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AccessorSparse|Boolean ShouldSerializeValues()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparse|Int32 Count|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparse|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparse|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparse|AccessorSparseIndices Indices|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparse|AccessorSparseValues Values|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|AccessorSparseIndices|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|AccessorSparseIndices|AccessorSparseIndices()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AccessorSparseIndices|Boolean ShouldSerializeByteOffset()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AccessorSparseIndices|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AccessorSparseIndices|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparseIndices|Int32 BufferView|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparseIndices|Int32 ByteOffset|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparseIndices|AccessorSparseIndices.ComponentTypeEnum ComponentType|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparseIndices|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparseIndices|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|AccessorSparseIndices.ComponentTypeEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|AccessorSparseIndices.ComponentTypeEnum|AccessorSparseIndices.ComponentTypeEnum UnsignedByte = 5121|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|AccessorSparseIndices.ComponentTypeEnum|AccessorSparseIndices.ComponentTypeEnum UnsignedInt = 5125|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|AccessorSparseIndices.ComponentTypeEnum|AccessorSparseIndices.ComponentTypeEnum UnsignedShort = 5123|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|AccessorSparseValues|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|AccessorSparseValues|AccessorSparseValues()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AccessorSparseValues|Boolean ShouldSerializeByteOffset()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AccessorSparseValues|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AccessorSparseValues|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparseValues|Int32 BufferView|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparseValues|Int32 ByteOffset|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparseValues|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AccessorSparseValues|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Animation|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Animation|Animation()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Animation|Boolean ShouldSerializeChannels()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Animation|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Animation|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Animation|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Animation|Boolean ShouldSerializeSamplers()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Animation|AnimationChannel[] Channels|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Animation|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Animation|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Animation|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Animation|AnimationSampler[] Samplers|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|AnimationChannel|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|AnimationChannel|AnimationChannel()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AnimationChannel|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AnimationChannel|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AnimationChannel|Boolean ShouldSerializeTarget()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationChannel|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationChannel|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationChannel|Int32 Sampler|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationChannel|AnimationChannelTarget Target|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|AnimationChannelTarget|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|AnimationChannelTarget|AnimationChannelTarget()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AnimationChannelTarget|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AnimationChannelTarget|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AnimationChannelTarget|Boolean ShouldSerializeNode()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationChannelTarget|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationChannelTarget|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationChannelTarget|Nullable<Int32> Node|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationChannelTarget|AnimationChannelTarget.PathEnum Path|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|AnimationChannelTarget.PathEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|AnimationChannelTarget.PathEnum|AnimationChannelTarget.PathEnum Rotation = 1|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|AnimationChannelTarget.PathEnum|AnimationChannelTarget.PathEnum Scale = 2|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|AnimationChannelTarget.PathEnum|AnimationChannelTarget.PathEnum Translation = 0|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|AnimationChannelTarget.PathEnum|AnimationChannelTarget.PathEnum Weights = 3|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|AnimationSampler|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|AnimationSampler|AnimationSampler()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AnimationSampler|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AnimationSampler|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|AnimationSampler|Boolean ShouldSerializeInterpolation()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationSampler|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationSampler|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationSampler|Int32 Input|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationSampler|AnimationSampler.InterpolationEnum Interpolation|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|AnimationSampler|Int32 Output|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|AnimationSampler.InterpolationEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|AnimationSampler.InterpolationEnum|AnimationSampler.InterpolationEnum Cubicspline = 2|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|AnimationSampler.InterpolationEnum|AnimationSampler.InterpolationEnum Linear = 0|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|AnimationSampler.InterpolationEnum|AnimationSampler.InterpolationEnum Step = 1|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Asset|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Asset|Asset()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Asset|Boolean ShouldSerializeCopyright()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Asset|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Asset|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Asset|Boolean ShouldSerializeGenerator()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Asset|Boolean ShouldSerializeMinVersion()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Asset|Boolean ShouldSerializeVersion()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Asset|String Copyright|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Asset|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Asset|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Asset|String Generator|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Asset|String MinVersion|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Asset|String Version|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Buffer|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Buffer|Buffer()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Buffer|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Buffer|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Buffer|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Buffer|Boolean ShouldSerializeUri()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Buffer|Int32 ByteLength|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Buffer|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Buffer|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Buffer|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Buffer|String Uri|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|BufferView|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|BufferView|BufferView()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|BufferView|Boolean ShouldSerializeByteOffset()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|BufferView|Boolean ShouldSerializeByteStride()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|BufferView|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|BufferView|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|BufferView|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|BufferView|Boolean ShouldSerializeTarget()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|BufferView|Int32 Buffer|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|BufferView|Int32 ByteLength|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|BufferView|Int32 ByteOffset|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|BufferView|Nullable<Int32> ByteStride|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|BufferView|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|BufferView|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|BufferView|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|BufferView|Nullable<BufferView.TargetEnum> Target|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|BufferView.TargetEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|BufferView.TargetEnum|BufferView.TargetEnum ArrayBuffer = 34962|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|BufferView.TargetEnum|BufferView.TargetEnum ElementArrayBuffer = 34963|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Camera|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Camera|Camera()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Camera|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Camera|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Camera|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Camera|Boolean ShouldSerializeOrthographic()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Camera|Boolean ShouldSerializePerspective()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Camera|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Camera|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Camera|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Camera|CameraOrthographic Orthographic|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Camera|CameraPerspective Perspective|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Camera|Camera.TypeEnum Type|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|Camera.TypeEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Camera.TypeEnum|Camera.TypeEnum Orthographic = 1|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Camera.TypeEnum|Camera.TypeEnum Perspective = 0|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|CameraOrthographic|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|CameraOrthographic|CameraOrthographic()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|CameraOrthographic|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|CameraOrthographic|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraOrthographic|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraOrthographic|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraOrthographic|Single Xmag|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraOrthographic|Single Ymag|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraOrthographic|Single Zfar|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraOrthographic|Single Znear|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|CameraPerspective|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|CameraPerspective|CameraPerspective()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|CameraPerspective|Boolean ShouldSerializeAspectRatio()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|CameraPerspective|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|CameraPerspective|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|CameraPerspective|Boolean ShouldSerializeZfar()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraPerspective|Nullable<Single> AspectRatio|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraPerspective|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraPerspective|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraPerspective|Single Yfov|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraPerspective|Nullable<Single> Zfar|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|CameraPerspective|Single Znear|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|DracoMeshCompressionGltfMeshPrimitiveExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|DracoMeshCompressionGltfMeshPrimitiveExtension|DracoMeshCompressionGltfMeshPrimitiveExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|DracoMeshCompressionGltfMeshPrimitiveExtension|Boolean ShouldSerializeAttributes()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|DracoMeshCompressionGltfMeshPrimitiveExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|DracoMeshCompressionGltfMeshPrimitiveExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|DracoMeshCompressionGltfMeshPrimitiveExtension|Dictionary<String, Int32> Attributes|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|DracoMeshCompressionGltfMeshPrimitiveExtension|Int32 BufferView|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|DracoMeshCompressionGltfMeshPrimitiveExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|DracoMeshCompressionGltfMeshPrimitiveExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Extension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Extension|Extension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Extras|Extras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Gltf|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Gltf|Gltf()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeAccessors()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeAnimations()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeAsset()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeBufferViews()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeBuffers()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeCameras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeExtensionsRequired()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeExtensionsUsed()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeImages()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeMaterials()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeMeshes()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeNodes()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeSamplers()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeScene()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeScenes()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeSkins()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Gltf|Boolean ShouldSerializeTextures()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Accessor[] Accessors|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Animation[] Animations|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Asset Asset|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|BufferView[] BufferViews|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Buffer[] Buffers|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Camera[] Cameras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|String[] ExtensionsRequired|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|String[] ExtensionsUsed|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Image[] Images|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|LightsPunctualGltfDocumentExtension LightData|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Material[] Materials|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Mesh[] Meshes|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Node[] Nodes|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Sampler[] Samplers|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Nullable<Int32> Scene|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Scene[] Scenes|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Skin[] Skins|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Gltf|Texture[] Textures|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|GltfChildOfRootProperty|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|GltfChildOfRootProperty|GltfChildOfRootProperty()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfChildOfRootProperty|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfChildOfRootProperty|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfChildOfRootProperty|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfChildOfRootProperty|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfChildOfRootProperty|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfChildOfRootProperty|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|GltfExtensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfExtensions|T GetExtension<T>(IExtensionGltfObject obj, String extensionName)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfExtensions|T GetExtension<T>(IExtensionGltfObject obj, String extensionName, JsonTypeInfo<T> jsonTypeInfo)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|GltfLoader|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|GltfLoader|GltfLoader(String filePath)|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoader|Void Dispose()|public sealed|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoader|ReadOnlySpan<Byte> GetBufferView(Int32 bufferViewIndex)|public sealed|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoader|ReadOnlySpan<Byte> GetOrLoadBuffer(Int32 bufferIndex)|public sealed|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoader|ITexture GetOrLoadImage(Int32 imageIndex, TextureLoadSettings loadInfo)|public sealed|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoader|Void SaveAsGlb(Stream outputStream)|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoader|Void SaveAsGlb(String outputFilePath)|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfLoader|Func<String, Byte[]> ExternalResolveBuffer|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfLoader|Func<String, Byte[]> ExternalResolveImage|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfLoader|String FilePath|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfLoader|Gltf GltfJson|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfLoader|Byte[][] LoadedBuffers|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfLoader|ITexture[] LoadedImages|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|GltfLoaderExtensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|Void FlipHandedness(GltfLoader loader)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|Void FlipXAxis(GltfLoader loader)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|Void FlipYAxis(GltfLoader loader)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|Void FlipZAxis(GltfLoader loader)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|ReadOnlySpan<Byte> GetAccessorBufferSpan(IGltfLoader loader, Int32 accessorIndex)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|Void SaveAsGltf(IGltfLoader loader, Stream stream)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|Void SaveAsGltf(IGltfLoader loader, String filePath)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|Void Scale(GltfLoader loader, Single scale)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|Void SwapXYAxes(GltfLoader loader)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|Void SwapXZAxes(GltfLoader loader)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfLoaderExtensions|Void SwapYZAxes(GltfLoader loader)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|GltfProperty|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|GltfProperty|GltfProperty()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfProperty|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfProperty|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfProperty|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|GltfProperty|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|GltfUtility|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Gltf DeserializeModelJson(String fileData)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Boolean IsEmbedded(Image image)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Byte[] LoadBinaryBuffer(Gltf model, Int32 bufferIndex, Func<String, Byte[]> externalReferenceSolver)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Byte[] LoadBinaryBuffer(Gltf model, Int32 bufferIndex, String baseFilePath)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Gltf LoadModel(Stream stream)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Gltf LoadModel(String filePath)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Byte[] MergeBuffers(Gltf model, Byte[][] buffers)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Byte[] OpenEmbeddedImage(Image image, out String extension)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Stream OpenImageFile(Gltf model, Int32 imageIndex, Func<String, Byte[]> externalReferenceSolver)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Stream OpenImageFile(Gltf model, Int32 imageIndex, String baseFilePath)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void Pack(String inputGltfFilePath, String outputGlbFile)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveBinaryModel(Gltf model, Byte[] buffer, BinaryWriter binaryWriter)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveBinaryModel(Gltf model, Byte[] buffer, Stream stream)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveBinaryModel(Gltf model, Byte[] buffer, String filePath)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveBinaryModelPacked(Gltf model, BinaryWriter binaryWriter, Byte[][] buffers, Func<String, Byte[]> externalResolveImage)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveBinaryModelPacked(Gltf model, BinaryWriter binaryWriter, Byte[][] buffers, String gltfFilePath)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveBinaryModelPacked(Gltf model, BinaryWriter binaryWriter, String gltfFilePath, Byte[] glbBinChunk)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveBinaryModelPacked(Gltf model, String outputFile, Byte[][] buffers, Func<String, Byte[]> externalResolveImage)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveBinaryModelPacked(Gltf model, String outputFile, Byte[][] buffers, String gltfFilePath)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveBinaryModelPacked(Gltf model, String outputFile, String gltfFilePath, Byte[] glbBinChunk)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveModel(Gltf model, Stream stream)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void SaveModel(Gltf model, String path)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|String SerializeModelJson(Gltf model)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|GltfUtility|Void Unpack(String inputFilePath, String outputDirectoryPath)|public static|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|interface|-|IExtensionGltfObject|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|IExtensionGltfObject|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|interface|-|IGltfCachedLoader|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|IGltfCachedLoader|ReadOnlySpan<Byte> GetOrLoadBuffer(Int32 bufferIndex)|public abstract|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|IGltfCachedLoader|ITexture GetOrLoadImage(Int32 imageIndex, TextureLoadSettings loadInfo)|public abstract|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|interface|-|IGltfLoader|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|IGltfLoader|ReadOnlySpan<Byte> GetBufferView(Int32 bufferViewIndex)|public abstract|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|IGltfLoader|Gltf GltfJson|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Image|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Image|Image()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Image|Boolean ShouldSerializeBufferView()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Image|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Image|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Image|Boolean ShouldSerializeMimeType()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Image|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Image|Boolean ShouldSerializeUri()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Image|Nullable<Int32> BufferView|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Image|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Image|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Image|String MimeType|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Image|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Image|String Uri|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|field|Image|String MimeTypeJpeg|public const|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|field|Image|String MimeTypeKtx2|public const|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|field|Image|String MimeTypePng|public const|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|JsonHelpers|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|JsonHelpers.Float3JsonConverter|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|JsonHelpers.Float3JsonConverter|JsonHelpers.Float3JsonConverter()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|JsonHelpers.Float3JsonConverter|float3 Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)|public virtual|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|JsonHelpers.Float3JsonConverter|Void Write(Utf8JsonWriter writer, float3 value, JsonSerializerOptions options)|public virtual|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|JsonHelpers.Float4JsonConverter|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|JsonHelpers.Float4JsonConverter|JsonHelpers.Float4JsonConverter()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|JsonHelpers.Float4JsonConverter|float4 Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)|public virtual|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|JsonHelpers.Float4JsonConverter|Void Write(Utf8JsonWriter writer, float4 value, JsonSerializerOptions options)|public virtual|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|JsonHelpers.Float4X4JsonConverter|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|JsonHelpers.Float4X4JsonConverter|JsonHelpers.Float4X4JsonConverter()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|JsonHelpers.Float4X4JsonConverter|float4x4 Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)|public virtual|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|JsonHelpers.Float4X4JsonConverter|Void Write(Utf8JsonWriter writer, float4x4 value, JsonSerializerOptions options)|public virtual|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|JsonHelpers.FloatQuatJsonConverter|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|JsonHelpers.FloatQuatJsonConverter|JsonHelpers.FloatQuatJsonConverter()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|JsonHelpers.FloatQuatJsonConverter|floatQuat Read(ref Utf8JsonReader reader, Type typeToConvert, JsonSerializerOptions options)|public virtual|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|JsonHelpers.FloatQuatJsonConverter|Void Write(Utf8JsonWriter writer, floatQuat value, JsonSerializerOptions options)|public virtual|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|LightsPunctualGltfDocumentExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|LightsPunctualGltfDocumentExtension|LightsPunctualGltfDocumentExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualGltfDocumentExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualGltfDocumentExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualGltfDocumentExtension|Boolean ShouldSerializeLights()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualGltfDocumentExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualGltfDocumentExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualGltfDocumentExtension|LightsPunctualLightProperties[] Lights|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|LightsPunctualLightProperties|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|LightsPunctualLightProperties|LightsPunctualLightProperties()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightProperties|Boolean ShouldSerializeColor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightProperties|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightProperties|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightProperties|Boolean ShouldSerializeIntensity()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightProperties|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightProperties|Boolean ShouldSerializeRange()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightProperties|Boolean ShouldSerializeSpot()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightProperties|Boolean ShouldSerializeType()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightProperties|Single[] Color|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightProperties|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightProperties|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightProperties|Single Intensity|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightProperties|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightProperties|Nullable<Single> Range|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightProperties|LightsPunctualLightSpotProperties Spot|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightProperties|String Type|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|LightsPunctualLightSpotProperties|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|LightsPunctualLightSpotProperties|LightsPunctualLightSpotProperties()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightSpotProperties|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightSpotProperties|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightSpotProperties|Boolean ShouldSerializeInnerConeAngle()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|LightsPunctualLightSpotProperties|Boolean ShouldSerializeOuterConeAngle()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightSpotProperties|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightSpotProperties|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightSpotProperties|Single InnerConeAngle|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|LightsPunctualLightSpotProperties|Single OuterConeAngle|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Material|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Material|Material()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializeAlphaCutoff()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializeAlphaMode()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializeDoubleSided()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializeEmissiveFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializeEmissiveTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializeNormalTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializeOcclusionTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Material|Boolean ShouldSerializePbrMetallicRoughness()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|Single AlphaCutoff|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|Material.AlphaModeEnum AlphaMode|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|Boolean DoubleSided|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|float3 EmissiveFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|TextureInfo EmissiveTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|MaterialNormalTextureInfo NormalTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|MaterialOcclusionTextureInfo OcclusionTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Material|MaterialPbrMetallicRoughness PbrMetallicRoughness|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|Material.AlphaModeEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Material.AlphaModeEnum|Material.AlphaModeEnum Blend = 2|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Material.AlphaModeEnum|Material.AlphaModeEnum Mask = 1|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Material.AlphaModeEnum|Material.AlphaModeEnum Opaque = 0|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialNormalTextureInfo|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialNormalTextureInfo|MaterialNormalTextureInfo()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialNormalTextureInfo|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialNormalTextureInfo|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialNormalTextureInfo|Boolean ShouldSerializeScale()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialNormalTextureInfo|Boolean ShouldSerializeTexCoord()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialNormalTextureInfo|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialNormalTextureInfo|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialNormalTextureInfo|Int32 Index|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialNormalTextureInfo|Single Scale|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialNormalTextureInfo|Int32 TexCoord|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialOcclusionTextureInfo|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialOcclusionTextureInfo|MaterialOcclusionTextureInfo()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialOcclusionTextureInfo|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialOcclusionTextureInfo|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialOcclusionTextureInfo|Boolean ShouldSerializeStrength()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialOcclusionTextureInfo|Boolean ShouldSerializeTexCoord()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialOcclusionTextureInfo|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialOcclusionTextureInfo|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialOcclusionTextureInfo|Int32 Index|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialOcclusionTextureInfo|Single Strength|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialOcclusionTextureInfo|Int32 TexCoord|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialPbrMetallicRoughness|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialPbrMetallicRoughness|MaterialPbrMetallicRoughness()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialPbrMetallicRoughness|Boolean ShouldSerializeBaseColorFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialPbrMetallicRoughness|Boolean ShouldSerializeBaseColorTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialPbrMetallicRoughness|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialPbrMetallicRoughness|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialPbrMetallicRoughness|Boolean ShouldSerializeMetallicFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialPbrMetallicRoughness|Boolean ShouldSerializeMetallicRoughnessTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialPbrMetallicRoughness|Boolean ShouldSerializeRoughnessFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialPbrMetallicRoughness|float4 BaseColorFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialPbrMetallicRoughness|TextureInfo BaseColorTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialPbrMetallicRoughness|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialPbrMetallicRoughness|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialPbrMetallicRoughness|Single MetallicFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialPbrMetallicRoughness|TextureInfo MetallicRoughnessTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialPbrMetallicRoughness|Single RoughnessFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialsAnisotropyGltfMaterialExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialsAnisotropyGltfMaterialExtension|MaterialsAnisotropyGltfMaterialExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsAnisotropyGltfMaterialExtension|Boolean ShouldSerializeAnisotropyRotation()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsAnisotropyGltfMaterialExtension|Boolean ShouldSerializeAnisotropyStrength()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsAnisotropyGltfMaterialExtension|Boolean ShouldSerializeAnisotropyTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsAnisotropyGltfMaterialExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsAnisotropyGltfMaterialExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsAnisotropyGltfMaterialExtension|Single AnisotropyRotation|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsAnisotropyGltfMaterialExtension|Single AnisotropyStrength|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsAnisotropyGltfMaterialExtension|TextureInfo AnisotropyTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsAnisotropyGltfMaterialExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsAnisotropyGltfMaterialExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialsClearcoatGltfMaterialExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialsClearcoatGltfMaterialExtension|MaterialsClearcoatGltfMaterialExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsClearcoatGltfMaterialExtension|Boolean ShouldSerializeClearcoatFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsClearcoatGltfMaterialExtension|Boolean ShouldSerializeClearcoatNormalTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsClearcoatGltfMaterialExtension|Boolean ShouldSerializeClearcoatRoughnessFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsClearcoatGltfMaterialExtension|Boolean ShouldSerializeClearcoatRoughnessTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsClearcoatGltfMaterialExtension|Boolean ShouldSerializeClearcoatTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsClearcoatGltfMaterialExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsClearcoatGltfMaterialExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsClearcoatGltfMaterialExtension|Single ClearcoatFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsClearcoatGltfMaterialExtension|MaterialNormalTextureInfo ClearcoatNormalTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsClearcoatGltfMaterialExtension|Single ClearcoatRoughnessFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsClearcoatGltfMaterialExtension|TextureInfo ClearcoatRoughnessTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsClearcoatGltfMaterialExtension|TextureInfo ClearcoatTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsClearcoatGltfMaterialExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsClearcoatGltfMaterialExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialsEmissiveStrengthGltfMaterialExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialsEmissiveStrengthGltfMaterialExtension|MaterialsEmissiveStrengthGltfMaterialExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsEmissiveStrengthGltfMaterialExtension|Boolean ShouldSerializeEmissiveStrength()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsEmissiveStrengthGltfMaterialExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsEmissiveStrengthGltfMaterialExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsEmissiveStrengthGltfMaterialExtension|Single EmissiveStrength|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsEmissiveStrengthGltfMaterialExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsEmissiveStrengthGltfMaterialExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialsIridescenceGltfMaterialExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialsIridescenceGltfMaterialExtension|MaterialsIridescenceGltfMaterialExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsIridescenceGltfMaterialExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsIridescenceGltfMaterialExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsIridescenceGltfMaterialExtension|Boolean ShouldSerializeIridescenceFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsIridescenceGltfMaterialExtension|Boolean ShouldSerializeIridescenceIor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsIridescenceGltfMaterialExtension|Boolean ShouldSerializeIridescenceTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsIridescenceGltfMaterialExtension|Boolean ShouldSerializeIridescenceThicknessMaximum()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsIridescenceGltfMaterialExtension|Boolean ShouldSerializeIridescenceThicknessMinimum()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsIridescenceGltfMaterialExtension|Boolean ShouldSerializeIridescenceThicknessTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsIridescenceGltfMaterialExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsIridescenceGltfMaterialExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsIridescenceGltfMaterialExtension|Single IridescenceFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsIridescenceGltfMaterialExtension|Single IridescenceIor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsIridescenceGltfMaterialExtension|TextureInfo IridescenceTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsIridescenceGltfMaterialExtension|Single IridescenceThicknessMaximum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsIridescenceGltfMaterialExtension|Single IridescenceThicknessMinimum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsIridescenceGltfMaterialExtension|TextureInfo IridescenceThicknessTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialsSheenGltfMaterialExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialsSheenGltfMaterialExtension|MaterialsSheenGltfMaterialExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSheenGltfMaterialExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSheenGltfMaterialExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSheenGltfMaterialExtension|Boolean ShouldSerializeSheenColorFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSheenGltfMaterialExtension|Boolean ShouldSerializeSheenColorTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSheenGltfMaterialExtension|Boolean ShouldSerializeSheenRoughnessFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSheenGltfMaterialExtension|Boolean ShouldSerializeSheenRoughnessTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSheenGltfMaterialExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSheenGltfMaterialExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSheenGltfMaterialExtension|float3 SheenColorFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSheenGltfMaterialExtension|TextureInfo SheenColorTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSheenGltfMaterialExtension|Single SheenRoughnessFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSheenGltfMaterialExtension|TextureInfo SheenRoughnessTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialsSpecularGltfMaterialExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialsSpecularGltfMaterialExtension|MaterialsSpecularGltfMaterialExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSpecularGltfMaterialExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSpecularGltfMaterialExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSpecularGltfMaterialExtension|Boolean ShouldSerializeSpecularColorFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSpecularGltfMaterialExtension|Boolean ShouldSerializeSpecularColorTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSpecularGltfMaterialExtension|Boolean ShouldSerializeSpecularFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsSpecularGltfMaterialExtension|Boolean ShouldSerializeSpecularTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSpecularGltfMaterialExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSpecularGltfMaterialExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSpecularGltfMaterialExtension|float3 SpecularColorFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSpecularGltfMaterialExtension|TextureInfo SpecularColorTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSpecularGltfMaterialExtension|Single SpecularFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsSpecularGltfMaterialExtension|TextureInfo SpecularTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialsTransmissionGltfMaterialExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialsTransmissionGltfMaterialExtension|MaterialsTransmissionGltfMaterialExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsTransmissionGltfMaterialExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsTransmissionGltfMaterialExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsTransmissionGltfMaterialExtension|Boolean ShouldSerializeTransmissionFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsTransmissionGltfMaterialExtension|Boolean ShouldSerializeTransmissionTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsTransmissionGltfMaterialExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsTransmissionGltfMaterialExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsTransmissionGltfMaterialExtension|Single TransmissionFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsTransmissionGltfMaterialExtension|TextureInfo TransmissionTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialsUnlitGltfMaterialExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialsUnlitGltfMaterialExtension|MaterialsUnlitGltfMaterialExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsUnlitGltfMaterialExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsUnlitGltfMaterialExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsUnlitGltfMaterialExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsUnlitGltfMaterialExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MaterialsVolumeGltfMaterialExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MaterialsVolumeGltfMaterialExtension|MaterialsVolumeGltfMaterialExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsVolumeGltfMaterialExtension|Boolean ShouldSerializeAttenuationColor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsVolumeGltfMaterialExtension|Boolean ShouldSerializeAttenuationDistance()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsVolumeGltfMaterialExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsVolumeGltfMaterialExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsVolumeGltfMaterialExtension|Boolean ShouldSerializeThicknessFactor()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MaterialsVolumeGltfMaterialExtension|Boolean ShouldSerializeThicknessTexture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsVolumeGltfMaterialExtension|float3 AttenuationColor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsVolumeGltfMaterialExtension|Nullable<Single> AttenuationDistance|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsVolumeGltfMaterialExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsVolumeGltfMaterialExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsVolumeGltfMaterialExtension|Single ThicknessFactor|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MaterialsVolumeGltfMaterialExtension|TextureInfo ThicknessTexture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Mesh|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Mesh|Mesh()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Mesh|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Mesh|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Mesh|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Mesh|Boolean ShouldSerializePrimitives()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Mesh|Boolean ShouldSerializeWeights()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Mesh|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Mesh|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Mesh|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Mesh|MeshPrimitive[] Primitives|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Mesh|Single[] Weights|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|MeshPrimitive|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|MeshPrimitive|MeshPrimitive()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MeshPrimitive|Boolean ShouldSerializeAttributes()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MeshPrimitive|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MeshPrimitive|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MeshPrimitive|Boolean ShouldSerializeIndices()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MeshPrimitive|Boolean ShouldSerializeMaterial()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MeshPrimitive|Boolean ShouldSerializeMode()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|MeshPrimitive|Boolean ShouldSerializeTargets()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MeshPrimitive|Dictionary<String, Int32> Attributes|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MeshPrimitive|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MeshPrimitive|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MeshPrimitive|Nullable<Int32> Indices|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MeshPrimitive|Nullable<Int32> Material|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MeshPrimitive|MeshPrimitive.ModeEnum Mode|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|MeshPrimitive|Dictionary<String, Int32>[] Targets|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|MeshPrimitive.ModeEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|MeshPrimitive.ModeEnum|MeshPrimitive.ModeEnum LineLoop = 2|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|MeshPrimitive.ModeEnum|MeshPrimitive.ModeEnum LineStrip = 3|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|MeshPrimitive.ModeEnum|MeshPrimitive.ModeEnum Lines = 1|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|MeshPrimitive.ModeEnum|MeshPrimitive.ModeEnum Points = 0|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|MeshPrimitive.ModeEnum|MeshPrimitive.ModeEnum TriangleFan = 6|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|MeshPrimitive.ModeEnum|MeshPrimitive.ModeEnum TriangleStrip = 5|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|MeshPrimitive.ModeEnum|MeshPrimitive.ModeEnum Triangles = 4|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Node|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Node|Node()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeCamera()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeChildren()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeMatrix()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeMesh()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeRotation()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeScale()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeSkin()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeTranslation()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Node|Boolean ShouldSerializeWeights()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|Nullable<Int32> Camera|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|Int32[] Children|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|Nullable<Int32> LightIndex|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|float4x4 Matrix|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|Nullable<Int32> Mesh|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|floatQuat Rotation|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|float3 Scale|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|Nullable<Int32> Skin|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|float3 Translation|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Node|Single[] Weights|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Sampler|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Sampler|Sampler()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Sampler|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Sampler|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Sampler|Boolean ShouldSerializeMagFilter()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Sampler|Boolean ShouldSerializeMinFilter()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Sampler|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Sampler|Boolean ShouldSerializeWrapS()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Sampler|Boolean ShouldSerializeWrapT()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Sampler|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Sampler|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Sampler|Nullable<Sampler.MagFilterEnum> MagFilter|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Sampler|Nullable<Sampler.MinFilterEnum> MinFilter|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Sampler|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Sampler|Sampler.WrapSEnum WrapS|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Sampler|Sampler.WrapTEnum WrapT|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|Sampler.MagFilterEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.MagFilterEnum|Sampler.MagFilterEnum Linear = 9729|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.MagFilterEnum|Sampler.MagFilterEnum Nearest = 9728|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|Sampler.MinFilterEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.MinFilterEnum|Sampler.MinFilterEnum Linear = 9729|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.MinFilterEnum|Sampler.MinFilterEnum LinearMipmapLinear = 9987|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.MinFilterEnum|Sampler.MinFilterEnum LinearMipmapNearest = 9985|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.MinFilterEnum|Sampler.MinFilterEnum Nearest = 9728|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.MinFilterEnum|Sampler.MinFilterEnum NearestMipmapLinear = 9986|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.MinFilterEnum|Sampler.MinFilterEnum NearestMipmapNearest = 9984|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|Sampler.WrapSEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.WrapSEnum|Sampler.WrapSEnum ClampToEdge = 33071|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.WrapSEnum|Sampler.WrapSEnum MirroredRepeat = 33648|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.WrapSEnum|Sampler.WrapSEnum Repeat = 10497|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum|-|Sampler.WrapTEnum|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.WrapTEnum|Sampler.WrapTEnum ClampToEdge = 33071|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.WrapTEnum|Sampler.WrapTEnum MirroredRepeat = 33648|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|enum-member|Sampler.WrapTEnum|Sampler.WrapTEnum Repeat = 10497|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Scene|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Scene|Scene()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Scene|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Scene|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Scene|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Scene|Boolean ShouldSerializeNodes()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Scene|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Scene|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Scene|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Scene|Int32[] Nodes|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Skin|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Skin|Skin()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Skin|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Skin|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Skin|Boolean ShouldSerializeInverseBindMatrices()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Skin|Boolean ShouldSerializeJoints()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Skin|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Skin|Boolean ShouldSerializeSkeleton()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Skin|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Skin|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Skin|Nullable<Int32> InverseBindMatrices|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Skin|Int32[] Joints|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Skin|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Skin|Nullable<Int32> Skeleton|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|Texture|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|Texture|Texture()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Texture|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Texture|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Texture|Boolean ShouldSerializeName()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Texture|Boolean ShouldSerializeSampler()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|Texture|Boolean ShouldSerializeSource()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Texture|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Texture|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Texture|String Name|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Texture|Nullable<Int32> Sampler|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|Texture|Nullable<Int32> Source|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|TextureBasisuGltfTextureExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|TextureBasisuGltfTextureExtension|TextureBasisuGltfTextureExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureBasisuGltfTextureExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureBasisuGltfTextureExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureBasisuGltfTextureExtension|Boolean ShouldSerializeSource()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureBasisuGltfTextureExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureBasisuGltfTextureExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureBasisuGltfTextureExtension|Nullable<Int32> Source|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|TextureInfo|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|TextureInfo|TextureInfo()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureInfo|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureInfo|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureInfo|Boolean ShouldSerializeTexCoord()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureInfo|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureInfo|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureInfo|Int32 Index|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureInfo|Int32 TexCoord|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|class|-|TextureTransformGltfTextureinfoExtension|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|constructor|TextureTransformGltfTextureinfoExtension|TextureTransformGltfTextureinfoExtension()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureTransformGltfTextureinfoExtension|Boolean ShouldSerializeExtensions()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureTransformGltfTextureinfoExtension|Boolean ShouldSerializeExtras()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureTransformGltfTextureinfoExtension|Boolean ShouldSerializeOffset()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureTransformGltfTextureinfoExtension|Boolean ShouldSerializeRotation()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureTransformGltfTextureinfoExtension|Boolean ShouldSerializeScale()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|method|TextureTransformGltfTextureinfoExtension|Boolean ShouldSerializeTexCoord()|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureTransformGltfTextureinfoExtension|Dictionary<String, Object> Extensions|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureTransformGltfTextureinfoExtension|Extras Extras|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureTransformGltfTextureinfoExtension|float2 Offset|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureTransformGltfTextureinfoExtension|Single Rotation|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureTransformGltfTextureinfoExtension|float2 Scale|public|Ahwoo.BRUTAL.Gltf@2026.10.3
+Brutal.GltfApi|property|TextureTransformGltfTextureinfoExtension|Nullable<Int32> TexCoord|public|Ahwoo.BRUTAL.Gltf@2026.10.3

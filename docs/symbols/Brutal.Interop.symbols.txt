@@ -1,0 +1,18 @@
+Brutal.Interop|interface|-|IInteropHandle<2>|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|property|IInteropHandle<2>|THandle Pointer|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|class|-|InteropHandleAttribute|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|constructor|InteropHandleAttribute|InteropHandleAttribute()|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|class|-|InteropHandleMarshaller<2>|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|method|InteropHandleMarshaller<2>|T ConvertToManaged(THandle unmanaged)|public static|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|method|InteropHandleMarshaller<2>|THandle ConvertToUnmanaged(T managed)|public static|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|class|-|InteropNullableStringMarshaller|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|class|-|InteropNullableStringMarshaller.ManagedToUnmanagedOut|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|method|InteropNullableStringMarshaller.ManagedToUnmanagedOut|String ConvertToManaged(Byte* unmanaged)|public static|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|class|-|InteropStringMarshaller|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|struct|-|InteropStringMarshaller.ManagedToUnmanagedIn|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|method|InteropStringMarshaller.ManagedToUnmanagedIn|Void Free()|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|method|InteropStringMarshaller.ManagedToUnmanagedIn|Void FromManaged(String managed, Span<Byte> buffer)|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|method|InteropStringMarshaller.ManagedToUnmanagedIn|Byte* ToUnmanaged()|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|property|InteropStringMarshaller.ManagedToUnmanagedIn|Int32 BufferSize|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|class|-|InteropStringMarshaller.ManagedToUnmanagedOut|public|Ahwoo.BRUTAL.Interop@2026.10.2
+Brutal.Interop|method|InteropStringMarshaller.ManagedToUnmanagedOut|String ConvertToManaged(Byte* unmanaged)|public static|Ahwoo.BRUTAL.Interop@2026.10.2

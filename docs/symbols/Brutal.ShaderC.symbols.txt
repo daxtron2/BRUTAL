@@ -1,0 +1,372 @@
+Brutal.ShaderCApi|struct|-|CompilationResult|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult|Void Dispose()|public sealed|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult|Byte* GetBytes()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult|CompilationStatus GetCompilationStatus()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult|String GetErrorMessage()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult|ByteSize64 GetLength()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult|ByteSize64 GetNumErrors()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult|ByteSize64 GetNumWarnings()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|property|CompilationResult|CompilationResult.Handle Pointer|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|struct|-|CompilationResult.Handle|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|CompilationResult.Handle|CompilationResult.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult.Handle|Boolean Equals(CompilationResult.Handle other)|public sealed|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilationResult.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|property|CompilationResult.Handle|IntPtr Value|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|CompilationStatus|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|CompilationStatus|CompilationStatus CompilationError = 2|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|CompilationStatus|CompilationStatus ConfigurationError = 8|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|CompilationStatus|CompilationStatus InternalError = 3|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|CompilationStatus|CompilationStatus InvalidAssembly = 5|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|CompilationStatus|CompilationStatus InvalidStage = 1|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|CompilationStatus|CompilationStatus NullResultObject = 4|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|CompilationStatus|CompilationStatus Success = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|CompilationStatus|CompilationStatus TransformationError = 7|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|CompilationStatus|CompilationStatus ValidationError = 6|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|struct|-|CompileOptions|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void AddMacroDefinition(ReadOnlySpan<Byte> name, ReadOnlySpan<Byte> value)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|CompileOptions Clone()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void Dispose()|public sealed|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetAutoBindUniforms(Bool8 autoBind)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetAutoCombinedImageSampler(Bool8 upgrade)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetAutoMapLocations(Bool8 autoMap)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetBindingBase(UniformKind kind, UInt32 base)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetBindingBaseForStage(ShaderKind shaderKind, UniformKind kind, UInt32 base)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetDefaultIncludeCallbacks()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetEmitNonsemanticShaderDebugInfo()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetForcedVersionProfile(Int32 version, Profile profile)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetGenerateDebugInfo()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetHlsl16BitTypes(Bool8 enable)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetHlslFunctionality1(Bool8 enable)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetHlslIoMapping(Bool8 hlslIomap)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetHlslOffsets(Bool8 hlslOffsets)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetHlslRegisterSetAndBinding(RefString8 reg, RefString8 set, RefString8 binding)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetHlslRegisterSetAndBindingForStage(ShaderKind shaderKind, RefString8 reg, RefString8 set, RefString8 binding)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetIncludeCallbacks(IncludeResolveFn resolver, IncludeResultReleaseFn resultReleaser, Void* userData)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetInvertY(Bool8 enable)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetLimit(Limit limit, Int32 value)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetMaxIdBound(UInt32 maxIdBound)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetNanClamp(Bool8 enable)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetOptimizationLevel(OptimizationLevel level)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetPreserveBindings(Bool8 preserveBindings)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetSourceLanguage(SourceLanguage lang)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetSuppressWarnings()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetTargetEnv(TargetEnv target, UInt32 version)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetTargetSpirv(SpirvVersion version)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetVulkanRulesRelaxed(Bool8 enable)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions|Void SetWarningsAsErrors()|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|property|CompileOptions|CompileOptions.Handle Pointer|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|struct|-|CompileOptions.Handle|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|CompileOptions.Handle|CompileOptions.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions.Handle|Boolean Equals(CompileOptions.Handle other)|public sealed|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompileOptions.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|property|CompileOptions.Handle|IntPtr Value|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|struct|-|Compiler|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler|CompilationResult AssembleIntoSpv(ReadOnlySpan<Byte> sourceAssembly, CompileOptions additionalOptions)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler|CompilationResult CompileIntoPreprocessedText(ReadOnlySpan<Byte> sourceText, ShaderKind shaderKind, RefString8 inputFileName, RefString8 entryPointName, CompileOptions additionalOptions)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler|CompilationResult CompileIntoSpv(ReadOnlySpan<Byte> sourceText, ShaderKind shaderKind, RefString8 inputFileName, RefString8 entryPointName, CompileOptions additionalOptions)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler|CompilationResult CompileIntoSpvAssembly(ReadOnlySpan<Byte> sourceText, ShaderKind shaderKind, RefString8 inputFileName, RefString8 entryPointName, CompileOptions additionalOptions)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler|Void Dispose()|public sealed|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|property|Compiler|Compiler.Handle Pointer|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|struct|-|Compiler.Handle|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|Compiler.Handle|Compiler.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler.Handle|Boolean Equals(Compiler.Handle other)|public sealed|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|Compiler.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|property|Compiler.Handle|IntPtr Value|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|CompilerExtensions|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilerExtensions|CompilationResult Assemble(in Compiler c, ReadOnlySpan<Byte> sourceAssembly, CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilerExtensions|CompilationResult Compile(in Compiler c, ReadOnlySpan<Byte> source, ShaderKind kind, RefString8 inputFileName, RefString8 entryPoint, CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilerExtensions|CompilationResult Compile(in Compiler c, String source, ShaderKind kind, String inputFileName, String entryPoint, CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilerExtensions|CompilationResult CompileFile(in Compiler c, String path, ShaderKind kind, String entryPoint, CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilerExtensions|CompilationResult Preprocess(in Compiler c, ReadOnlySpan<Byte> source, ShaderKind kind, RefString8 inputFileName, RefString8 entryPoint, CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|CompilerExtensions|CompilationResult ThrowIfFailed(in CompilationResult result)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|EnvVersion|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|EnvVersion|EnvVersion Opengl_4_5 = 450|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|EnvVersion|EnvVersion Vulkan_1_0 = 4194304|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|EnvVersion|EnvVersion Vulkan_1_1 = 4198400|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|EnvVersion|EnvVersion Vulkan_1_2 = 4202496|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|EnvVersion|EnvVersion Vulkan_1_3 = 4206592|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|EnvVersion|EnvVersion Vulkan_1_4 = 4210688|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|EnvVersion|EnvVersion Webgpu = 451|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|struct|-|IncludeResolveFn|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|IncludeResolveFn|IncludeResolveFn( handle)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|field|IncludeResolveFn| Invoke|public readonly|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|struct|-|IncludeResult|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|field|IncludeResult|Byte* Content|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|field|IncludeResult|ByteSize64 ContentLength|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|field|IncludeResult|Byte* SourceName|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|field|IncludeResult|ByteSize64 SourceNameLength|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|field|IncludeResult|Void* UserData|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|struct|-|IncludeResultReleaseFn|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|IncludeResultReleaseFn|IncludeResultReleaseFn( handle)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|field|IncludeResultReleaseFn| Invoke|public readonly|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|IncludeType|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|IncludeType|IncludeType Relative = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|IncludeType|IncludeType Standard = 1|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|Limit|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxAtomicCounterBindings = 70|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxAtomicCounterBufferSize = 77|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxClipDistances = 19|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxClipPlanes = 1|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxCombinedAtomicCounterBuffers = 76|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxCombinedAtomicCounters = 69|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxCombinedClipAndCullDistances = 81|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxCombinedImageUniforms = 45|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxCombinedImageUnitsAndFragmentOutputs = 37|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxCombinedShaderOutputResources = 38|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxCombinedTextureImageUnits = 8|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeAtomicCounterBuffers = 30|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeAtomicCounters = 29|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeImageUniforms = 28|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeTextureImageUnits = 27|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeUniformComponents = 26|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeWorkGroupCountX = 20|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeWorkGroupCountY = 21|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeWorkGroupCountZ = 22|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeWorkGroupSizeX = 23|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeWorkGroupSizeY = 24|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxComputeWorkGroupSizeZ = 25|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxCullDistances = 80|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxDrawBuffers = 11|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxDualSourceDrawBuffersExt = 101|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxFragmentAtomicCounterBuffers = 75|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxFragmentAtomicCounters = 68|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxFragmentImageUniforms = 44|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxFragmentInputComponents = 35|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxFragmentInputVectors = 16|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxFragmentUniformComponents = 10|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxFragmentUniformVectors = 14|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxGeometryAtomicCounterBuffers = 74|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxGeometryAtomicCounters = 67|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxGeometryImageUniforms = 43|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxGeometryInputComponents = 33|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxGeometryOutputComponents = 34|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxGeometryOutputVertices = 47|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxGeometryTextureImageUnits = 46|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxGeometryTotalOutputComponents = 48|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxGeometryUniformComponents = 49|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxGeometryVaryingComponents = 50|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxImageSamples = 39|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxImageUnits = 36|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxLights = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshOutputPrimitivesExt = 93|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshOutputPrimitivesNv = 84|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshOutputVerticesExt = 92|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshOutputVerticesNv = 83|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshViewCountExt = 100|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshViewCountNv = 91|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshWorkGroupSizeXExt = 94|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshWorkGroupSizeXNv = 85|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshWorkGroupSizeYExt = 95|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshWorkGroupSizeYNv = 86|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshWorkGroupSizeZExt = 96|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxMeshWorkGroupSizeZNv = 87|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxPatchVertices = 61|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxProgramTexelOffset = 18|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxSamples = 82|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTaskWorkGroupSizeXExt = 97|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTaskWorkGroupSizeXNv = 88|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTaskWorkGroupSizeYExt = 98|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTaskWorkGroupSizeYNv = 89|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTaskWorkGroupSizeZExt = 99|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTaskWorkGroupSizeZNv = 90|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessControlAtomicCounterBuffers = 72|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessControlAtomicCounters = 65|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessControlImageUniforms = 41|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessControlInputComponents = 51|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessControlOutputComponents = 52|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessControlTextureImageUnits = 53|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessControlTotalOutputComponents = 55|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessControlUniformComponents = 54|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessEvaluationAtomicCounterBuffers = 73|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessEvaluationAtomicCounters = 66|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessEvaluationImageUniforms = 42|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessEvaluationInputComponents = 56|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessEvaluationOutputComponents = 57|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessEvaluationTextureImageUnits = 58|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessEvaluationUniformComponents = 59|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessGenLevel = 62|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTessPatchComponents = 60|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTextureCoords = 3|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTextureImageUnits = 9|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTextureUnits = 2|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTransformFeedbackBuffers = 78|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxTransformFeedbackInterleavedComponents = 79|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVaryingComponents = 31|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVaryingFloats = 6|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVaryingVectors = 13|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVertexAtomicCounterBuffers = 71|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVertexAtomicCounters = 64|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVertexAttribs = 4|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVertexImageUniforms = 40|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVertexOutputComponents = 32|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVertexOutputVectors = 15|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVertexTextureImageUnits = 7|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVertexUniformComponents = 5|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxVertexUniformVectors = 12|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MaxViewports = 63|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Limit|Limit MinProgramTexelOffset = 17|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|OptimizationLevel|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|OptimizationLevel|OptimizationLevel Performance = 2|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|OptimizationLevel|OptimizationLevel Size = 1|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|OptimizationLevel|OptimizationLevel Zero = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|Profile|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Profile|Profile Compatibility = 2|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Profile|Profile Core = 1|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Profile|Profile Es = 3|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|Profile|Profile None = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderC|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC|Compiler CreateCompiler()|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC|CompileOptions CreateCompilerOptions()|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC|Void GetSpvVersion(out UInt32 version, out UInt32 revision)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC|ShaderKind InferShaderKind(ReadOnlySpan<Char> path)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC|Boolean TryInferShaderKind(ReadOnlySpan<Char> path, out ShaderKind kind)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC|Boolean TryParseVersionProfile(ReadOnlySpan<Byte> str, out Int32 version, out Profile profile)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderC.Callbacks|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.Callbacks|Void Release(Void* data, IncludeResult* result)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.Callbacks|IncludeResult* Resolve(Void* data, Byte* source, IncludeType type, Byte* requestingSource, UIntPtr depth)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderC.PInvoke|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|CompilationResult shaderc_assemble_into_spv(Compiler compiler, Byte* sourceAssembly, ByteSize64 sourceAssemblySize, CompileOptions additionalOptions)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|CompilationResult shaderc_compile_into_preprocessed_text(Compiler compiler, Byte* sourceText, ByteSize64 sourceTextSize, ShaderKind shaderKind, Byte* inputFileName, Byte* entryPointName, CompileOptions additionalOptions)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|CompilationResult shaderc_compile_into_spv(Compiler compiler, Byte* sourceText, ByteSize64 sourceTextSize, ShaderKind shaderKind, Byte* inputFileName, Byte* entryPointName, CompileOptions additionalOptions)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|CompilationResult shaderc_compile_into_spv_assembly(Compiler compiler, Byte* sourceText, ByteSize64 sourceTextSize, ShaderKind shaderKind, Byte* inputFileName, Byte* entryPointName, CompileOptions additionalOptions)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_add_macro_definition(CompileOptions options, Byte* name, ByteSize64 nameLength, Byte* value, ByteSize64 valueLength)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|CompileOptions shaderc_compile_options_clone(CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|CompileOptions shaderc_compile_options_initialize()|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_release(CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_auto_bind_uniforms(CompileOptions options, Bool8 autoBind)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_auto_combined_image_sampler(CompileOptions options, Bool8 upgrade)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_auto_map_locations(CompileOptions options, Bool8 autoMap)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_binding_base(CompileOptions options, UniformKind kind, UInt32 base)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_binding_base_for_stage(CompileOptions options, ShaderKind shaderKind, UniformKind kind, UInt32 base)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_emit_nonsemantic_shader_debug_info(CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_forced_version_profile(CompileOptions options, Int32 version, Profile profile)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_generate_debug_info(CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_hlsl_16bit_types(CompileOptions options, Bool8 enable)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_hlsl_functionality1(CompileOptions options, Bool8 enable)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_hlsl_io_mapping(CompileOptions options, Bool8 hlslIomap)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_hlsl_offsets(CompileOptions options, Bool8 hlslOffsets)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_hlsl_register_set_and_binding(CompileOptions options, Byte* reg, Byte* set, Byte* binding)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_hlsl_register_set_and_binding_for_stage(CompileOptions options, ShaderKind shaderKind, Byte* reg, Byte* set, Byte* binding)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_include_callbacks(CompileOptions options, IncludeResolveFn resolver, IncludeResultReleaseFn resultReleaser, Void* userData)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_invert_y(CompileOptions options, Bool8 enable)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_limit(CompileOptions options, Limit limit, Int32 value)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_max_id_bound(CompileOptions options, UInt32 maxIdBound)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_nan_clamp(CompileOptions options, Bool8 enable)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_optimization_level(CompileOptions options, OptimizationLevel level)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_preserve_bindings(CompileOptions options, Bool8 preserveBindings)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_source_language(CompileOptions options, SourceLanguage lang)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_suppress_warnings(CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_target_env(CompileOptions options, TargetEnv target, UInt32 version)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_target_spirv(CompileOptions options, SpirvVersion version)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_vulkan_rules_relaxed(CompileOptions options, Bool8 enable)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compile_options_set_warnings_as_errors(CompileOptions options)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Compiler shaderc_compiler_initialize()|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_compiler_release(Compiler arg)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_get_spv_version(UInt32* version, UInt32* revision)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Bool8 shaderc_parse_version_profile(Byte* str, Int32* version, Profile* profile)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Byte* shaderc_result_get_bytes(CompilationResult result)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|CompilationStatus shaderc_result_get_compilation_status(CompilationResult arg)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|String shaderc_result_get_error_message(CompilationResult result)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|ByteSize64 shaderc_result_get_length(CompilationResult result)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|ByteSize64 shaderc_result_get_num_errors(CompilationResult result)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|ByteSize64 shaderc_result_get_num_warnings(CompilationResult result)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|method|ShaderC.PInvoke|Void shaderc_result_release(CompilationResult result)|public static|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderCompilationException|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|ShaderCompilationException|ShaderCompilationException(in CompilationResult result)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderConfigurationException|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|ShaderConfigurationException|ShaderConfigurationException(in CompilationResult result)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderException|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|ShaderException|ShaderException(in CompilationResult result)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderInternalException|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|ShaderInternalException|ShaderInternalException(in CompilationResult result)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderInvalidAssemblyException|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|ShaderInvalidAssemblyException|ShaderInvalidAssemblyException(in CompilationResult result)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderInvalidStageException|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|ShaderInvalidStageException|ShaderInvalidStageException(in CompilationResult result)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|ShaderKind|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind AnyHitShader = 15|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind CallableShader = 19|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind ClosestHitShader = 16|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind ComputeShader = 2|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind FragmentShader = 1|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GeometryShader = 3|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslAnyHitShader = 15|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslCallableShader = 19|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslClosestHitShader = 16|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslComputeShader = 2|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultAnyHitShader = 21|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultCallableShader = 25|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultClosestHitShader = 22|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultComputeShader = 9|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultFragmentShader = 8|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultGeometryShader = 10|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultIntersectionShader = 24|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultMeshShader = 29|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultMissShader = 23|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultRayGenShader = 20|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultTaskShader = 28|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultTessControlShader = 11|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultTessEvaluationShader = 12|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslDefaultVertexShader = 7|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslFragmentShader = 1|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslGeometryShader = 3|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslInferFromSource = 6|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslIntersectionShader = 18|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslMeshShader = 27|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslMissShader = 17|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslRayGenShader = 14|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslTaskShader = 26|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslTessControlShader = 4|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslTessEvaluationShader = 5|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind GlslVertexShader = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind IntersectionShader = 18|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind MeshShader = 27|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind MissShader = 17|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind RayGenShader = 14|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind SpirvAssembly = 13|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind TaskShader = 26|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind TessControlShader = 4|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind TessEvaluationShader = 5|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|ShaderKind|ShaderKind VertexShader = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderNullResultObjectException|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|ShaderNullResultObjectException|ShaderNullResultObjectException(in CompilationResult result)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderTransformationException|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|ShaderTransformationException|ShaderTransformationException(in CompilationResult result)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|class|-|ShaderValidationException|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|constructor|ShaderValidationException|ShaderValidationException(in CompilationResult result)|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|SourceLanguage|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|SourceLanguage|SourceLanguage Glsl = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|SourceLanguage|SourceLanguage Hlsl = 1|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|SpirvVersion|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|SpirvVersion|SpirvVersion _1_0 = 65536|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|SpirvVersion|SpirvVersion _1_1 = 65792|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|SpirvVersion|SpirvVersion _1_2 = 66048|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|SpirvVersion|SpirvVersion _1_3 = 66304|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|SpirvVersion|SpirvVersion _1_4 = 66560|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|SpirvVersion|SpirvVersion _1_5 = 66816|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|SpirvVersion|SpirvVersion _1_6 = 67072|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|TargetEnv|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|TargetEnv|TargetEnv Default = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|TargetEnv|TargetEnv Opengl = 1|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|TargetEnv|TargetEnv OpenglCompat = 2|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|TargetEnv|TargetEnv Vulkan = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|TargetEnv|TargetEnv Webgpu = 3|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum|-|UniformKind|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|UniformKind|UniformKind Buffer = 3|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|UniformKind|UniformKind Image = 0|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|UniformKind|UniformKind Sampler = 1|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|UniformKind|UniformKind StorageBuffer = 4|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|UniformKind|UniformKind Texture = 2|public|Ahwoo.BRUTAL.ShaderC@2026.10.3
+Brutal.ShaderCApi|enum-member|UniformKind|UniformKind UnorderedAccessView = 5|public|Ahwoo.BRUTAL.ShaderC@2026.10.3

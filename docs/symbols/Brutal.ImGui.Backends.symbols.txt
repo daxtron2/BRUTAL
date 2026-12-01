@@ -1,0 +1,66 @@
+Brutal.ImGuiApi.Backends|class|-|GlfwBackend|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|constructor|GlfwBackend|GlfwBackend(GlfwWindow window, GlfwBackend.ClientApi clientApi)|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|GlfwBackend|Int32 CreateVkSurface(ImGuiViewportPtr viewport, IntPtr vkInstance, IntPtr allocator, IntPtr* outVkSurface)|public static|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|GlfwBackend|Void Dispose()|public sealed|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|GlfwBackend|Void NewFrame()|public sealed|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|enum|-|GlfwBackend.ClientApi|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|enum-member|GlfwBackend.ClientApi|GlfwBackend.ClientApi OpenGL = 1|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|enum-member|GlfwBackend.ClientApi|GlfwBackend.ClientApi Unknown = 0|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|enum-member|GlfwBackend.ClientApi|GlfwBackend.ClientApi Vulkan = 2|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|class|-|GlfwBackend.WindowsNative.Constants|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 GWLP_WNDPROC|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 GWL_EXSTYLE|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_LBUTTONDBLCLK|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_LBUTTONDOWN|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_LBUTTONUP|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_MBUTTONDBLCLK|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_MBUTTONDOWN|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_MBUTTONUP|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_MOUSEMOVE|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_NCMOUSEMOVE|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_RBUTTONDBLCLK|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_RBUTTONDOWN|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_RBUTTONUP|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_XBUTTONDBLCLK|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_XBUTTONDOWN|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WM_XBUTTONUP|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WS_EX_APPWINDOW|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|GlfwBackend.WindowsNative.Constants|Int32 WS_EX_TOOLWINDOW|public const|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|interface|-|IPlatformBackend|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|IPlatformBackend|Void NewFrame()|public abstract|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|interface|-|IRendererBackend|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|IRendererBackend|Void NewFrame()|public abstract|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|class|-|OpenGlBackend|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|constructor|OpenGlBackend|OpenGlBackend()|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|OpenGlBackend|Void Dispose()|public sealed|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|OpenGlBackend|Void NewFrame()|public sealed|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|OpenGlBackend|Void RenderDrawData(ImDrawDataPtr drawData)|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|struct|-|OpenGlBackend.GlStateBackup.<_lastPolygonMode>e__FixedBuffer|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|OpenGlBackend.GlStateBackup.<_lastPolygonMode>e__FixedBuffer|Int32 FixedElementField|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|struct|-|OpenGlBackend.GlStateBackup.<_lastScissorBox>e__FixedBuffer|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|OpenGlBackend.GlStateBackup.<_lastScissorBox>e__FixedBuffer|Int32 FixedElementField|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|struct|-|OpenGlBackend.GlStateBackup.<_lastViewport>e__FixedBuffer|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|OpenGlBackend.GlStateBackup.<_lastViewport>e__FixedBuffer|Int32 FixedElementField|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|struct|-|OpenGlBackend.Shader.AttributeLocations|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|OpenGlBackend.Shader.AttributeLocations|Int32 Color|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|OpenGlBackend.Shader.AttributeLocations|Int32 Position|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|OpenGlBackend.Shader.AttributeLocations|Int32 Projection|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|OpenGlBackend.Shader.AttributeLocations|Int32 Tex|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|OpenGlBackend.Shader.AttributeLocations|Int32 Uv|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|class|-|VulkanBackend|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|constructor|VulkanBackend|VulkanBackend(in VulkanBackend.CreateInfo info)|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|VulkanBackend|ImTextureRef AddTexture(VkSampler sampler, VkImageView imageView, VkImageLayout imageLayout)|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|VulkanBackend|Void Dispose()|public sealed|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|VulkanBackend|Void NewFrame()|public sealed|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|VulkanBackend|Void RemoveTexture(ImTextureRef texture)|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|method|VulkanBackend|Void RenderDrawData(ImDrawDataPtr drawData, CommandBuffer commandBuffer)|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|struct|-|VulkanBackend.CreateInfo|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|VulkanBackend.CreateInfo|Int32 DescriptorPoolSize|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|VulkanBackend.CreateInfo|DeviceEx Device|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|VulkanBackend.CreateInfo|Queue GraphicsQueue|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|VulkanBackend.CreateInfo|Int32 ImageCount|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|VulkanBackend.CreateInfo|ByteSize MinAllocationSize|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|VulkanBackend.CreateInfo|Int32 MinImageCount|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|VulkanBackend.CreateInfo|VkRenderPass RenderPass|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|VulkanBackend.CreateInfo|VkSampleCountFlags SampleCount|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3
+Brutal.ImGuiApi.Backends|field|VulkanBackend.CreateInfo|Int32 SubPass|public|Ahwoo.BRUTAL.ImGui.Backends@2026.10.3

@@ -1,0 +1,897 @@
+Brutal.KtxApi.Abstractions|class|-|GpuUploadUtils|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|method|GpuUploadUtils|Boolean IsRowSize4BytePadded(KtxTextureHandle textureHandle, Int32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|class|-|KtxTextureExtensions|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|method|KtxTextureExtensions|KtxTexture1Handle AsKtxTexture1Handle(KtxTextureHandle handle)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|method|KtxTextureExtensions|KtxTexture2Handle AsKtxTexture2Handle(KtxTextureHandle handle)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|method|KtxTextureExtensions|int3 GetBlockExtent(KtxTextureHandle textureHandle)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|method|KtxTextureExtensions|KtxErrorCode GetImageData(KtxTexture1Handle textureHandle, UInt32 level, UInt32 layer, UInt32 faceSlice, out Span<Byte> data)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|method|KtxTextureExtensions|KtxErrorCode GetImageData(KtxTexture2Handle textureHandle, UInt32 level, UInt32 layer, UInt32 faceSlice, out Span<Byte> data)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|method|KtxTextureExtensions|KtxErrorCode GetImageData(KtxTextureHandle textureHandle, UInt32 level, UInt32 layer, UInt32 faceSlice, out Span<Byte> data)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|method|KtxTextureExtensions|KtxErrorCode WriteToNamedFile(KtxTexture1Handle textureHandle, String filePath)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|method|KtxTextureExtensions|KtxErrorCode WriteToNamedFile(KtxTexture2Handle textureHandle, String filePath)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi.Abstractions|method|KtxTextureExtensions|KtxErrorCode WriteToNamedFile(KtxTextureHandle textureHandle, String filePath)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|ClassId|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|ClassId|ClassId Texture1C = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|ClassId|ClassId Texture2C = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|class|-|IterateCallbackDelegate|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|constructor|IterateCallbackDelegate|IterateCallbackDelegate(Object object, IntPtr method)|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|IterateCallbackDelegate|IAsyncResult BeginInvoke(Int32 miplevel, Int32 face, Int32 width, Int32 height, Int32 depth, UInt64 faceLodSize, IntPtr pixels, IntPtr userdata, AsyncCallback callback, Object object)|public virtual|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|IterateCallbackDelegate|KtxErrorCode EndInvoke(IAsyncResult result)|public virtual|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|IterateCallbackDelegate|KtxErrorCode Invoke(Int32 miplevel, Int32 face, Int32 width, Int32 height, Int32 depth, UInt64 faceLodSize, IntPtr pixels, IntPtr userdata)|public virtual|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KhrDfModel|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Astc = 162|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Ati1N = 131|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Ati2NXy = 132|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Bc1A = 128|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Bc2 = 129|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Bc3 = 130|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Bc4 = 131|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Bc5 = 132|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Bc6H = 133|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Bc7 = 134|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Ciexyy = 15|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Ciexyz = 14|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Cmyka = 5|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Dxn = 132|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Dxt1A = 128|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Dxt2 = 129|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Dxt3 = 129|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Dxt4 = 130|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Dxt5 = 130|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Dxt5A = 131|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Etc1 = 160|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Etc1S = 163|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Etc2 = 161|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel HslaAng = 8|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel HslaHex = 10|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel HsvaAng = 7|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel HsvaHex = 9|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Ictcp = 13|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Labsda = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Max = 255|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Pvrtc = 164|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Pvrtc2 = 165|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Rgbsda = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Uastc = 166|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Unspecified = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Xyzw = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Yccbccrc = 12|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Ycgcoa = 11|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Yiqsda = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfModel|KhrDfModel Yuvsda = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KhrDfPrimaries|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Aces = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Acescc = 7|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Adobergb = 11|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Bt2020 = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Bt2100 = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Bt601Ebu = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Bt601Smpte = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Bt709 = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Ciexyz = 5|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Displayp3 = 10|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Max = 255|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Ntsc1953 = 8|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Pal525 = 9|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Srgb = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfPrimaries|KhrDfPrimaries Unspecified = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KhrDfTransfer|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Acescc = 16|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer AcesccOetf = 16|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Acescct = 17|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer AcescctOetf = 17|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Adobergb = 18|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer AdobergbEotf = 18|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Bt1886 = 7|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Bt1886Eotf = 7|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Bt2020 = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Bt2020Oetf = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Bt601 = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Bt601Oetf = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Bt709 = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Bt709Oetf = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Dcip3 = 12|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Dcip3Eotf = 12|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer HlgEotf = 9|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer HlgOetf = 8|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer HlgUnnormalizedOetf = 19|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Itu = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer ItuOetf = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Linear = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Max = 255|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Ntsc = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer NtscEotf = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Pal625Eotf = 14|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer PalOetf = 13|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer PqEotf = 10|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer PqOetf = 11|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Scrgb = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer ScrgbEotf = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Slog = 5|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Slog2 = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Slog2Oetf = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer SlogOetf = 5|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Smtpe170M = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Smtpe170MEotf = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Smtpe170MOetf = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Srgb = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer SrgbEotf = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer St240 = 15|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer St240Eotf = 15|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer St240Oetf = 15|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KhrDfTransfer|KhrDfTransfer Unspecified = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxAstcParams|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|constructor|KtxAstcParams|KtxAstcParams()|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxAstcParams|KtxAstcParams Create()|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxAstcParams|UInt32 BlockDimension|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxAstcParams|KtxAstcParams.<InputSwizzle>e__FixedBuffer InputSwizzle|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxAstcParams|UInt32 Mode|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxAstcParams|Bool8 NormalMap|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxAstcParams|Bool8 Perceptual|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxAstcParams|UInt32 QualityLevel|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxAstcParams|UInt32 StructSize|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxAstcParams|UInt32 ThreadCount|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxAstcParams|Bool8 Verbose|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxAstcParams.<InputSwizzle>e__FixedBuffer|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxAstcParams.<InputSwizzle>e__FixedBuffer|Byte FixedElementField|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxBasisParams|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|constructor|KtxBasisParams|KtxBasisParams()|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxBasisParams|KtxBasisParams Create()|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|UInt32 CompressionLevel|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Single EndpointRdoThreshold|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|KtxBasisParams.<InputSwizzle>e__FixedBuffer InputSwizzle|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|UInt32 MaxEndpoints|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|UInt32 MaxSelectors|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 NoEndpointRdo|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 NoSelectorRdo|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 NoSse|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 NormalMap|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 PreSwizzle|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|UInt32 QualityLevel|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Single SelectorRdoThreshold|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 SeparateRgtORgbA|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|UInt32 StructSize|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|UInt32 ThreadCount|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 Uastc|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|KtxPackUastcFlagBits UastcFlags|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 UastcRdo|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|UInt32 UastcRdoDictSize|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 UastcRdoDontFavorSimplerModes|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Single UastcRdoMaxSmoothBlockErrorScale|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Single UastcRdoMaxSmoothBlockStdDev|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 UastcRdoNoMultithreading|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Single UastcRdoQualityScalar|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams|Bool8 Verbose|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxBasisParams.<InputSwizzle>e__FixedBuffer|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxBasisParams.<InputSwizzle>e__FixedBuffer|Byte FixedElementField|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KtxErrorCode|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode DecompressChecksumError = 20|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode DecompressLengthError = 19|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode ErrorMaxEnum = 20|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode FileDataError = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode FileIspipe = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode FileOpenFailed = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode FileOverflow = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode FileReadError = 5|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode FileSeekError = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode FileUnexpectedEof = 7|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode FileWriteError = 8|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode GlError = 9|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode InvalidOperation = 10|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode InvalidValue = 11|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode LibraryNotLinked = 18|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode NotFound = 12|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode OutOfMemory = 13|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode Success = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode TranscodeFailed = 14|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode UnknownFileFormat = 15|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode UnsupportedFeature = 17|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxErrorCode|KtxErrorCode UnsupportedTextureType = 16|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxFormatSize|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxFormatSize|UInt32 BlockDepth|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxFormatSize|UInt32 BlockHeight|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxFormatSize|UInt32 BlockSizeInBits|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxFormatSize|UInt32 BlockWidth|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxFormatSize|UInt32 Flags|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxFormatSize|UInt32 MinBlocksX|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxFormatSize|UInt32 MinBlocksY|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxFormatSize|UInt32 PaletteSizeInBits|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxNativeBuffer|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxNativeBuffer|Void Dispose()|public sealed|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxNativeBuffer|UInt64 Length|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxNativeBuffer|Byte* Pointer|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxNativeBuffer|ReadOnlySpan<Byte> Span|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KtxPackAstcBlockDimension|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension10X10 = 11|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension10X5 = 7|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension10X6 = 8|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension10X8 = 10|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension12X10 = 12|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension12X12 = 13|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension3X3X3 = 14|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension4X3X3 = 15|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension4X4 = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension4X4X3 = 16|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension4X4X4 = 17|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension5X4 = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension5X4X4 = 18|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension5X5 = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension5X5X4 = 19|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension5X5X5 = 20|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension6X5 = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension6X5X5 = 21|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension6X6 = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension6X6X5 = 22|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension6X6X6 = 23|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension8X5 = 5|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension8X6 = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimension8X8 = 9|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcBlockDimension|KtxPackAstcBlockDimension BlockDimensionMax = 23|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KtxPackAstcQualityLevels|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcQualityLevels|KtxPackAstcQualityLevels Exhaustive = 100|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcQualityLevels|KtxPackAstcQualityLevels Fast = 10|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcQualityLevels|KtxPackAstcQualityLevels Fastest = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcQualityLevels|KtxPackAstcQualityLevels Max = 100|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcQualityLevels|KtxPackAstcQualityLevels Medium = 60|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackAstcQualityLevels|KtxPackAstcQualityLevels Thorough = 98|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KtxPackUastcFlagBits|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits Etc1DisableFlipAndIndividual = 256|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits Etc1FasterHints = 64|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits Etc1FastestHints = 128|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits FavorBc7Error = 16|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits FavorUastcError = 8|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits LevelDefault = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits LevelFaster = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits LevelFastest = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits LevelMask = 15|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits LevelSlower = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits LevelVeryslow = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxPackUastcFlagBits|KtxPackUastcFlagBits MaxLevel = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KtxSupercmpScheme|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxSupercmpScheme|KtxSupercmpScheme BasisLz = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxSupercmpScheme|KtxSupercmpScheme BeginRange = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxSupercmpScheme|KtxSupercmpScheme BeginReserved = 131072|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxSupercmpScheme|KtxSupercmpScheme BeginVendorRange = 65536|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxSupercmpScheme|KtxSupercmpScheme EndRange = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxSupercmpScheme|KtxSupercmpScheme EndVendorRange = 131071|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxSupercmpScheme|KtxSupercmpScheme None = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxSupercmpScheme|KtxSupercmpScheme Zlib = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxSupercmpScheme|KtxSupercmpScheme Zstd = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|class|-|KtxTexture|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|KtxErrorCode CreateFromMemory(ReadOnlySpan<Byte> bytes, KtxTextureCreateFlagBits createFlags, out KtxTextureHandle newTex)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|KtxErrorCode CreateFromNamedFile(ReadOnlySpan<Byte> filename, KtxTextureCreateFlagBits createFlags, out KtxTextureHandle newTex)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|Void Destroy(KtxTextureHandle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|Byte* GetData(KtxTextureHandle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|UInt64 GetDataSize(KtxTextureHandle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|UInt64 GetDataSizeUncompressed(KtxTextureHandle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|UInt32 GetElementSize(KtxTextureHandle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|KtxErrorCode GetImageOffset(KtxTextureHandle thisParam, UInt32 level, UInt32 layer, UInt32 faceSlice, out UInt64 pOffset)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|UInt64 GetImageSize(KtxTextureHandle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|UInt64 GetLevelSize(KtxTextureHandle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|UInt32 GetRowPitch(KtxTextureHandle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|VkFormat GetVkFormat(KtxTextureHandle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|KtxErrorCode IterateLevelFaces(KtxTextureHandle thisParam, IterateCallbackDelegate iterCb, IntPtr userdata)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|KtxErrorCode IterateLevels(KtxTextureHandle thisParam, IterateCallbackDelegate iterCb, IntPtr userdata)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|KtxErrorCode IterateLoadLevelFaces(KtxTextureHandle thisParam, IterateCallbackDelegate iterCb, IntPtr userdata)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|KtxErrorCode LoadImageData(KtxTextureHandle thisParam, Span<Byte> pBuffer)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|Bool8 NeedsTranscoding(KtxTextureHandle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|KtxErrorCode SetImageFromMemory(KtxTextureHandle thisParam, UInt32 level, UInt32 layer, UInt32 faceSlice, ReadOnlySpan<Byte> src)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|KtxErrorCode WriteToMemory(KtxTextureHandle thisParam, out KtxNativeBuffer bytes)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture|KtxErrorCode WriteToNamedFile(KtxTextureHandle thisParam, ReadOnlySpan<Byte> dstname)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|class|-|KtxTexture1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode Create(in KtxTextureCreateInfo createInfo, KtxTextureCreateStorageEnum storageAllocation, out KtxTexture1Handle newTex)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode CreateFromMemory(ReadOnlySpan<Byte> bytes, KtxTextureCreateFlagBits createFlags, out KtxTexture1Handle newTex)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode CreateFromNamedFile(ReadOnlySpan<Byte> filename, KtxTextureCreateFlagBits createFlags, out KtxTexture1Handle newTex)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|Void Destroy(KtxTexture1Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|Byte* GetData(KtxTexture1Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|UInt64 GetDataSize(KtxTexture1Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|UInt64 GetDataSizeUncompressed(KtxTexture1Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|UInt32 GetElementSize(KtxTexture1Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode GetImageOffset(KtxTexture1Handle thisParam, UInt32 level, UInt32 layer, UInt32 faceSlice, out UInt64 pOffset)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|UInt64 GetImageSize(KtxTexture1Handle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|UInt64 GetLevelSize(KtxTexture1Handle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|UInt32 GetRowPitch(KtxTexture1Handle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|VkFormat GetVkFormat(KtxTexture1Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode IterateLevelFaces(KtxTexture1Handle thisParam, IterateCallbackDelegate iterCb, IntPtr userdata)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode IterateLevels(KtxTexture1Handle thisParam, IterateCallbackDelegate iterCb, IntPtr userdata)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode IterateLoadLevelFaces(KtxTexture1Handle thisParam, IterateCallbackDelegate iterCb, IntPtr userdata)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode LoadImageData(KtxTexture1Handle thisParam, Span<Byte> pBuffer)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|Bool8 NeedsTranscoding(KtxTexture1Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode SetImageFromMemory(KtxTexture1Handle thisParam, UInt32 level, UInt32 layer, UInt32 faceSlice, ReadOnlySpan<Byte> src)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode WriteKtx2ToMemory(KtxTexture1Handle thisParam, out KtxNativeBuffer bytes)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode WriteKtx2ToNamedFile(KtxTexture1Handle thisParam, ReadOnlySpan<Byte> dstname)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode WriteToMemory(KtxTexture1Handle thisParam, out KtxNativeBuffer bytes)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1|KtxErrorCode WriteToNamedFile(KtxTexture1Handle thisParam, ReadOnlySpan<Byte> dstname)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxTexture1Handle|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|constructor|KtxTexture1Handle|KtxTexture1Handle(IntPtr impl)|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1Handle|Void Dispose()|public sealed|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture1Handle|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 BaseDepth|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 BaseHeight|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 BaseWidth|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|ClassId ClassId|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt64 DataSize|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|Bool8 GenerateMipmaps|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 GlBaseInternalformat|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 GlFormat|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 GlInternalformat|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 GlType|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|Bool8 IsArray|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|Bool8 IsCompressed|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|Bool8 IsCubemap|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 NumDimensions|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 NumFaces|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 NumLayers|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|UInt32 NumLevels|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|Orientation Orientation|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|Byte* PData|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|KtxTextureProtected* Protected|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture1Handle|KtxTexture1Native& Ptr|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxTexture1Native|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 BaseDepth|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 BaseHeight|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 BaseWidth|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|ClassId ClassId|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt64 DataSize|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|Bool8 GenerateMipmaps|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 GlBaseInternalformat|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 GlFormat|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 GlInternalformat|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 GlType|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|Bool8 IsArray|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|Bool8 IsCompressed|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|Bool8 IsCubemap|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 NumDimensions|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 NumFaces|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 NumLayers|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|UInt32 NumLevels|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|Orientation Orientation|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|Byte* PData|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture1Native|KtxTextureProtected* Protected|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|class|-|KtxTexture2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode CompressAstc(KtxTexture2Handle thisParam, KtxPackAstcQualityLevels quality)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode CompressAstcEx(KtxTexture2Handle thisParam, in KtxAstcParams basisParams)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode CompressBasis(KtxTexture2Handle thisParam, UInt32 quality)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode CompressBasisEx(KtxTexture2Handle thisParam, in KtxBasisParams basisParams)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode Create(in KtxTextureCreateInfo createInfo, KtxTextureCreateStorageEnum storageAllocation, out KtxTexture2Handle newTex)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode CreateCopy(KtxTexture2Handle orig, out KtxTexture2Handle newTex)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode CreateFromMemory(ReadOnlySpan<Byte> bytes, KtxTextureCreateFlagBits createFlags, out KtxTexture2Handle newTex)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode CreateFromNamedFile(ReadOnlySpan<Byte> filename, KtxTextureCreateFlagBits createFlags, out KtxTexture2Handle newTex)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode DecodeAstc(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode DeflateZlib(KtxTexture2Handle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode DeflateZstd(KtxTexture2Handle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|Void Destroy(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KhrDfModel GetColorModelE(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|Void GetComponentInfo(KtxTexture2Handle thisParam, out UInt32 numComponents, out UInt32 componentByteLength)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|Byte* GetData(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|UInt64 GetDataSize(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|UInt64 GetDataSizeUncompressed(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|UInt32 GetElementSize(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode GetImageOffset(KtxTexture2Handle thisParam, UInt32 level, UInt32 layer, UInt32 faceSlice, out UInt64 pOffset)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|UInt64 GetImageSize(KtxTexture2Handle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|UInt64 GetLevelSize(KtxTexture2Handle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|UInt32 GetNumComponents(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|UInt32 GetOetf(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KhrDfTransfer GetOetfE(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|Bool8 GetPremultipliedAlpha(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KhrDfPrimaries GetPrimariesE(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|UInt32 GetRowPitch(KtxTexture2Handle thisParam, UInt32 level)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KhrDfTransfer GetTransferFunctionE(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|VkFormat GetVkFormat(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode IterateLevelFaces(KtxTexture2Handle thisParam, IterateCallbackDelegate iterCb, IntPtr userdata)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode IterateLevels(KtxTexture2Handle thisParam, IterateCallbackDelegate iterCb, IntPtr userdata)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode IterateLoadLevelFaces(KtxTexture2Handle thisParam, IterateCallbackDelegate iterCb, IntPtr userdata)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode LoadDeflatedImageData(KtxTexture2Handle thisParam, Span<Byte> pBuffer)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode LoadImageData(KtxTexture2Handle thisParam, Span<Byte> pBuffer)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|Bool8 NeedsTranscoding(KtxTexture2Handle thisParam)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode SetImageFromMemory(KtxTexture2Handle thisParam, UInt32 level, UInt32 layer, UInt32 faceSlice, ReadOnlySpan<Byte> src)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode SetOetf(KtxTexture2Handle thisParam, KhrDfTransfer oetf)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode SetPrimaries(KtxTexture2Handle thisParam, KhrDfPrimaries primaries)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode SetTransferFunction(KtxTexture2Handle thisParam, KhrDfTransfer tf)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode TranscodeBasis(KtxTexture2Handle thisParam, KtxTranscodeFmt fmt, KtxTranscodeFlagBits transcodeFlags)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode WriteToMemory(KtxTexture2Handle thisParam, out KtxNativeBuffer bytes)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2|KtxErrorCode WriteToNamedFile(KtxTexture2Handle thisParam, ReadOnlySpan<Byte> dstname)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxTexture2Handle|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|constructor|KtxTexture2Handle|KtxTexture2Handle(IntPtr impl)|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2Handle|Void Dispose()|public sealed|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTexture2Handle|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 BaseDepth|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 BaseHeight|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 BaseWidth|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|ClassId ClassId|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt64 DataSize|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 Duration|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|Bool8 GenerateMipmaps|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|Bool8 IsArray|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|Bool8 IsCompressed|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|Bool8 IsCubemap|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|Bool8 IsVideo|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 Loopcount|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 NumDimensions|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 NumFaces|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 NumLayers|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 NumLevels|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|Orientation Orientation|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|Byte* PData|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32* PDfd|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|KtxTextureProtected* Protected|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|KtxTexture2Native& Ptr|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|KtxSupercmpScheme SupercompressionScheme|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 Timescale|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTexture2Handle|UInt32 VkFormat|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxTexture2Native|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 BaseDepth|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 BaseHeight|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 BaseWidth|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|ClassId ClassId|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt64 DataSize|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 Duration|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|Bool8 GenerateMipmaps|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|Bool8 IsArray|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|Bool8 IsCompressed|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|Bool8 IsCubemap|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|Bool8 IsVideo|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 Loopcount|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 NumDimensions|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 NumFaces|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 NumLayers|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 NumLevels|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|Orientation Orientation|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|Byte* PData|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32* PDfd|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|KtxTextureProtected* Protected|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|KtxSupercmpScheme SupercompressionScheme|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 Timescale|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTexture2Native|UInt32 VkFormat|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KtxTextureCreateFlagBits|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTextureCreateFlagBits|KtxTextureCreateFlagBits CheckGltfBasisuBit = 8|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTextureCreateFlagBits|KtxTextureCreateFlagBits LoadImageDataBit = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTextureCreateFlagBits|KtxTextureCreateFlagBits NoFlags = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTextureCreateFlagBits|KtxTextureCreateFlagBits RawKvdataBit = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTextureCreateFlagBits|KtxTextureCreateFlagBits SkipKvdataBit = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxTextureCreateInfo|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|UInt32 BaseDepth|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|UInt32 BaseHeight|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|UInt32 BaseWidth|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|Bool8 GenerateMipmaps|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|UInt32 GlInternalformat|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|Bool8 IsArray|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|UInt32 NumDimensions|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|UInt32 NumFaces|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|UInt32 NumLayers|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|UInt32 NumLevels|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|UInt32* PDfd|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureCreateInfo|UInt32 VkFormat|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KtxTextureCreateStorageEnum|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTextureCreateStorageEnum|KtxTextureCreateStorageEnum TextureCreateAllocStorage = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTextureCreateStorageEnum|KtxTextureCreateStorageEnum TextureCreateNoStorage = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxTextureHandle|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|constructor|KtxTextureHandle|KtxTextureHandle(IntPtr impl)|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTextureHandle|Void Dispose()|public sealed|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|KtxTextureHandle|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|UInt32 BaseDepth|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|UInt32 BaseHeight|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|UInt32 BaseWidth|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|ClassId ClassId|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|UInt64 DataSize|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|Bool8 GenerateMipmaps|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|Bool8 IsArray|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|Bool8 IsCompressed|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|Bool8 IsCubemap|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|UInt32 NumDimensions|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|UInt32 NumFaces|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|UInt32 NumLayers|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|UInt32 NumLevels|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|Orientation Orientation|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|Byte* PData|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|KtxTextureProtected* Protected|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|property|KtxTextureHandle|KtxTextureNative& Ptr|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxTextureNative|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|UInt32 BaseDepth|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|UInt32 BaseHeight|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|UInt32 BaseWidth|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|ClassId ClassId|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|UInt64 DataSize|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|Bool8 GenerateMipmaps|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|Bool8 IsArray|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|Bool8 IsCompressed|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|Bool8 IsCubemap|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|UInt32 NumDimensions|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|UInt32 NumFaces|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|UInt32 NumLayers|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|UInt32 NumLevels|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|Orientation Orientation|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|Byte* PData|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureNative|KtxTextureProtected* Protected|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|KtxTextureProtected|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|KtxTextureProtected|KtxFormatSize FormatSize|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KtxTranscodeFlagBits|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFlagBits|KtxTranscodeFlagBits HighQuality = 32|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFlagBits|KtxTranscodeFlagBits PvrtcDecodeToNextPow2 = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFlagBits|KtxTranscodeFlagBits TranscodeAlphaDataToOpaqueFormats = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|KtxTranscodeFmt|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Astc4X4Rgba = 10|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc1 = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc1Or3 = 23|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc1Rgb = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc3 = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc3Rgba = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc4 = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc4R = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc5 = 5|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc5Rg = 5|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc7M5Rgba = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc7M6OpaqueOnly = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc7M6Rgb = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bc7Rgba = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Bgr565 = 15|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Etc = 22|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Etc1 = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Etc1Rgb = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Etc2 = 22|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Etc2EacR11 = 20|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Etc2EacRg11 = 21|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Etc2Rgba = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Noselection = 2147483647|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Pvrtc14OpaqueOnly = 8|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Pvrtc14Rgb = 8|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Pvrtc14Rgba = 9|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Pvrtc24Rgb = 18|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Pvrtc24Rgba = 19|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Rgb565 = 14|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Rgba32 = 13|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|KtxTranscodeFmt|KtxTranscodeFmt Rgba4444 = 16|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|struct|-|Orientation|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|Orientation|OrientationX X|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|Orientation|OrientationY Y|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|field|Orientation|OrientationZ Z|public readonly|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|OrientationX|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|OrientationX|OrientationX OrientXLeft = 108|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|OrientationX|OrientationX OrientXRight = 114|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|OrientationY|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|OrientationY|OrientationY OrientYDown = 100|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|OrientationY|OrientationY OrientYUp = 117|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|OrientationZ|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|OrientationZ|OrientationZ OrientZIn = 105|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|OrientationZ|OrientationZ OrientZOut = 111|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|class|-|Strings|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|Strings|Byte* KtxErrorString(KtxErrorCode error)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|Strings|Byte* KtxSupercompressionSchemeString(KtxSupercmpScheme scheme)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|method|Strings|Byte* KtxTranscodeFormatString(KtxTranscodeFmt format)|public static|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum|-|VkFormat|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A1B5G5R5UnormPack16Khr = 1000470000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A1R5G5B5UnormPack16 = 8|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2B10G10R10SintPack32 = 69|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2B10G10R10SnormPack32 = 65|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2B10G10R10SscaledPack32 = 67|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2B10G10R10UintPack32 = 68|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2B10G10R10UnormPack32 = 64|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2B10G10R10UscaledPack32 = 66|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2R10G10B10SintPack32 = 63|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2R10G10B10SnormPack32 = 59|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2R10G10B10SscaledPack32 = 61|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2R10G10B10UintPack32 = 62|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2R10G10B10UnormPack32 = 58|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A2R10G10B10UscaledPack32 = 60|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A4B4G4R4UnormPack16 = 1000340001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A4B4G4R4UnormPack16Ext = 1000340001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A4R4G4B4UnormPack16 = 1000340000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A4R4G4B4UnormPack16Ext = 1000340000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A8B8G8R8SintPack32 = 56|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A8B8G8R8SnormPack32 = 52|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A8B8G8R8SrgbPack32 = 57|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A8B8G8R8SscaledPack32 = 54|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A8B8G8R8UintPack32 = 55|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A8B8G8R8UnormPack32 = 51|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A8B8G8R8UscaledPack32 = 53|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat A8UnormKhr = 1000470001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X10SfloatBlock = 1000066011|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X10SfloatBlockExt = 1000066011|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X10SrgbBlock = 180|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X10UnormBlock = 179|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X5SfloatBlock = 1000066008|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X5SfloatBlockExt = 1000066008|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X5SrgbBlock = 174|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X5UnormBlock = 173|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X6SfloatBlock = 1000066009|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X6SfloatBlockExt = 1000066009|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X6SrgbBlock = 176|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X6UnormBlock = 175|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X8SfloatBlock = 1000066010|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X8SfloatBlockExt = 1000066010|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X8SrgbBlock = 178|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc10X8UnormBlock = 177|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc12X10SfloatBlock = 1000066012|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc12X10SfloatBlockExt = 1000066012|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc12X10SrgbBlock = 182|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc12X10UnormBlock = 181|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc12X12SfloatBlock = 1000066013|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc12X12SfloatBlockExt = 1000066013|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc12X12SrgbBlock = 184|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc12X12UnormBlock = 183|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc3X3X3SfloatBlockExt = 1000288002|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc3X3X3SrgbBlockExt = 1000288001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc3X3X3UnormBlockExt = 1000288000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X3X3SfloatBlockExt = 1000288005|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X3X3SrgbBlockExt = 1000288004|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X3X3UnormBlockExt = 1000288003|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X4SfloatBlock = 1000066000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X4SfloatBlockExt = 1000066000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X4SrgbBlock = 158|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X4UnormBlock = 157|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X4X3SfloatBlockExt = 1000288008|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X4X3SrgbBlockExt = 1000288007|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X4X3UnormBlockExt = 1000288006|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X4X4SfloatBlockExt = 1000288011|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X4X4SrgbBlockExt = 1000288010|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc4X4X4UnormBlockExt = 1000288009|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X4SfloatBlock = 1000066001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X4SfloatBlockExt = 1000066001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X4SrgbBlock = 160|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X4UnormBlock = 159|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X4X4SfloatBlockExt = 1000288014|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X4X4SrgbBlockExt = 1000288013|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X4X4UnormBlockExt = 1000288012|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X5SfloatBlock = 1000066002|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X5SfloatBlockExt = 1000066002|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X5SrgbBlock = 162|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X5UnormBlock = 161|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X5X4SfloatBlockExt = 1000288017|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X5X4SrgbBlockExt = 1000288016|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X5X4UnormBlockExt = 1000288015|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X5X5SfloatBlockExt = 1000288020|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X5X5SrgbBlockExt = 1000288019|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc5X5X5UnormBlockExt = 1000288018|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X5SfloatBlock = 1000066003|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X5SfloatBlockExt = 1000066003|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X5SrgbBlock = 164|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X5UnormBlock = 163|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X5X5SfloatBlockExt = 1000288023|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X5X5SrgbBlockExt = 1000288022|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X5X5UnormBlockExt = 1000288021|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X6SfloatBlock = 1000066004|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X6SfloatBlockExt = 1000066004|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X6SrgbBlock = 166|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X6UnormBlock = 165|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X6X5SfloatBlockExt = 1000288026|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X6X5SrgbBlockExt = 1000288025|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X6X5UnormBlockExt = 1000288024|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X6X6SfloatBlockExt = 1000288029|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X6X6SrgbBlockExt = 1000288028|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc6X6X6UnormBlockExt = 1000288027|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X5SfloatBlock = 1000066005|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X5SfloatBlockExt = 1000066005|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X5SrgbBlock = 168|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X5UnormBlock = 167|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X6SfloatBlock = 1000066006|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X6SfloatBlockExt = 1000066006|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X6SrgbBlock = 170|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X6UnormBlock = 169|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X8SfloatBlock = 1000066007|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X8SfloatBlockExt = 1000066007|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X8SrgbBlock = 172|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Astc8X8UnormBlock = 171|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B10G11R11UfloatPack32 = 122|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B10X6G10X6R10X6G10X6422Unorm4Pack16 = 1000156011|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B10X6G10X6R10X6G10X6422Unorm4Pack16Khr = 1000156011|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B12X4G12X4R12X4G12X4422Unorm4Pack16 = 1000156021|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B12X4G12X4R12X4G12X4422Unorm4Pack16Khr = 1000156021|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B16G16R16G16422Unorm = 1000156028|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B16G16R16G16422UnormKhr = 1000156028|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B4G4R4A4UnormPack16 = 3|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B5G5R5A1UnormPack16 = 7|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B5G6R5UnormPack16 = 5|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8A8Sint = 49|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8A8Snorm = 45|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8A8Srgb = 50|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8A8Sscaled = 47|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8A8Uint = 48|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8A8Unorm = 44|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8A8Uscaled = 46|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8G8422Unorm = 1000156001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8G8422UnormKhr = 1000156001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8Sint = 35|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8Snorm = 31|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8Srgb = 36|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8Sscaled = 33|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8Uint = 34|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8Unorm = 30|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat B8G8R8Uscaled = 32|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc1RgbSrgbBlock = 132|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc1RgbUnormBlock = 131|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc1RgbaSrgbBlock = 134|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc1RgbaUnormBlock = 133|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc2SrgbBlock = 136|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc2UnormBlock = 135|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc3SrgbBlock = 138|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc3UnormBlock = 137|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc4SnormBlock = 140|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc4UnormBlock = 139|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc5SnormBlock = 142|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc5UnormBlock = 141|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc6HSfloatBlock = 144|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc6HUfloatBlock = 143|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc7SrgbBlock = 146|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Bc7UnormBlock = 145|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat D16Unorm = 124|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat D16UnormS8Uint = 128|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat D24UnormS8Uint = 129|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat D32Sfloat = 126|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat D32SfloatS8Uint = 130|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat E5B9G9R9UfloatPack32 = 123|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat EacR11G11SnormBlock = 156|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat EacR11G11UnormBlock = 155|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat EacR11SnormBlock = 154|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat EacR11UnormBlock = 153|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Etc2R8G8B8A1SrgbBlock = 150|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Etc2R8G8B8A1UnormBlock = 149|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Etc2R8G8B8A8SrgbBlock = 152|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Etc2R8G8B8A8UnormBlock = 151|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Etc2R8G8B8SrgbBlock = 148|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Etc2R8G8B8UnormBlock = 147|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6G10X6R10X6422Unorm4Pack16 = 1000156010|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6G10X6R10X6422Unorm4Pack16Khr = 1000156010|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X62Plane420Unorm3Pack16 = 1000156013|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X62Plane420Unorm3Pack16Khr = 1000156013|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X62Plane422Unorm3Pack16 = 1000156015|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X62Plane422Unorm3Pack16Khr = 1000156015|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X62Plane444Unorm3Pack16 = 1000330001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X62Plane444Unorm3Pack16Ext = 1000330001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X63Plane420Unorm3Pack16 = 1000156012|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X63Plane420Unorm3Pack16Khr = 1000156012|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X63Plane422Unorm3Pack16 = 1000156014|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X63Plane422Unorm3Pack16Khr = 1000156014|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X63Plane444Unorm3Pack16 = 1000156016|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G10X6B10X6R10X63Plane444Unorm3Pack16Khr = 1000156016|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4G12X4R12X4422Unorm4Pack16 = 1000156020|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4G12X4R12X4422Unorm4Pack16Khr = 1000156020|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X42Plane420Unorm3Pack16 = 1000156023|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X42Plane420Unorm3Pack16Khr = 1000156023|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X42Plane422Unorm3Pack16 = 1000156025|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X42Plane422Unorm3Pack16Khr = 1000156025|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X42Plane444Unorm3Pack16 = 1000330002|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X42Plane444Unorm3Pack16Ext = 1000330002|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X43Plane420Unorm3Pack16 = 1000156022|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X43Plane420Unorm3Pack16Khr = 1000156022|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X43Plane422Unorm3Pack16 = 1000156024|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X43Plane422Unorm3Pack16Khr = 1000156024|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X43Plane444Unorm3Pack16 = 1000156026|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G12X4B12X4R12X43Plane444Unorm3Pack16Khr = 1000156026|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16G16R16422Unorm = 1000156027|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16G16R16422UnormKhr = 1000156027|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R162Plane420Unorm = 1000156030|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R162Plane420UnormKhr = 1000156030|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R162Plane422Unorm = 1000156032|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R162Plane422UnormKhr = 1000156032|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R162Plane444Unorm = 1000330003|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R162Plane444UnormExt = 1000330003|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R163Plane420Unorm = 1000156029|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R163Plane420UnormKhr = 1000156029|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R163Plane422Unorm = 1000156031|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R163Plane422UnormKhr = 1000156031|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R163Plane444Unorm = 1000156033|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G16B16R163Plane444UnormKhr = 1000156033|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8G8R8422Unorm = 1000156000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8G8R8422UnormKhr = 1000156000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R82Plane420Unorm = 1000156003|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R82Plane420UnormKhr = 1000156003|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R82Plane422Unorm = 1000156005|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R82Plane422UnormKhr = 1000156005|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R82Plane444Unorm = 1000330000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R82Plane444UnormExt = 1000330000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R83Plane420Unorm = 1000156002|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R83Plane420UnormKhr = 1000156002|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R83Plane422Unorm = 1000156004|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R83Plane422UnormKhr = 1000156004|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R83Plane444Unorm = 1000156006|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat G8B8R83Plane444UnormKhr = 1000156006|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat MaxEnum = 2147483647|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Pvrtc12BppSrgbBlockImg = 1000054004|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Pvrtc12BppUnormBlockImg = 1000054000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Pvrtc14BppSrgbBlockImg = 1000054005|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Pvrtc14BppUnormBlockImg = 1000054001|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Pvrtc22BppSrgbBlockImg = 1000054006|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Pvrtc22BppUnormBlockImg = 1000054002|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Pvrtc24BppSrgbBlockImg = 1000054007|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Pvrtc24BppUnormBlockImg = 1000054003|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R10X6G10X6B10X6A10X6Unorm4Pack16 = 1000156009|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R10X6G10X6B10X6A10X6Unorm4Pack16Khr = 1000156009|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R10X6G10X6Unorm2Pack16 = 1000156008|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R10X6G10X6Unorm2Pack16Khr = 1000156008|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R10X6UnormPack16 = 1000156007|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R10X6UnormPack16Khr = 1000156007|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R12X4G12X4B12X4A12X4Unorm4Pack16 = 1000156019|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R12X4G12X4B12X4A12X4Unorm4Pack16Khr = 1000156019|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R12X4G12X4Unorm2Pack16 = 1000156018|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R12X4G12X4Unorm2Pack16Khr = 1000156018|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R12X4UnormPack16 = 1000156017|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R12X4UnormPack16Khr = 1000156017|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16A16Sfloat = 97|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16A16Sint = 96|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16A16Snorm = 92|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16A16Sscaled = 94|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16A16Uint = 95|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16A16Unorm = 91|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16A16Uscaled = 93|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16Sfloat = 90|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16Sint = 89|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16Snorm = 85|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16Sscaled = 87|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16Uint = 88|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16Unorm = 84|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16B16Uscaled = 86|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16S105Nv = 1000464000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16Sfixed5Nv = 1000464000|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16Sfloat = 83|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16Sint = 82|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16Snorm = 78|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16Sscaled = 80|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16Uint = 81|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16Unorm = 77|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16G16Uscaled = 79|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16Sfloat = 76|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16Sint = 75|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16Snorm = 71|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16Sscaled = 73|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16Uint = 74|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16Unorm = 70|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R16Uscaled = 72|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32G32B32A32Sfloat = 109|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32G32B32A32Sint = 108|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32G32B32A32Uint = 107|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32G32B32Sfloat = 106|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32G32B32Sint = 105|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32G32B32Uint = 104|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32G32Sfloat = 103|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32G32Sint = 102|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32G32Uint = 101|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32Sfloat = 100|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32Sint = 99|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R32Uint = 98|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R4G4B4A4UnormPack16 = 2|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R4G4UnormPack8 = 1|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R5G5B5A1UnormPack16 = 6|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R5G6B5UnormPack16 = 4|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64G64B64A64Sfloat = 121|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64G64B64A64Sint = 120|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64G64B64A64Uint = 119|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64G64B64Sfloat = 118|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64G64B64Sint = 117|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64G64B64Uint = 116|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64G64Sfloat = 115|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64G64Sint = 114|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64G64Uint = 113|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64Sfloat = 112|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64Sint = 111|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R64Uint = 110|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8A8Sint = 42|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8A8Snorm = 38|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8A8Srgb = 43|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8A8Sscaled = 40|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8A8Uint = 41|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8A8Unorm = 37|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8A8Uscaled = 39|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8Sint = 28|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8Snorm = 24|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8Srgb = 29|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8Sscaled = 26|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8Uint = 27|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8Unorm = 23|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8B8Uscaled = 25|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8Sint = 21|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8Snorm = 17|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8Srgb = 22|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8Sscaled = 19|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8Uint = 20|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8Unorm = 16|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8G8Uscaled = 18|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8Sint = 14|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8Snorm = 10|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8Srgb = 15|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8Sscaled = 12|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8Uint = 13|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8Unorm = 9|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat R8Uscaled = 11|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat S8Uint = 127|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat Undefined = 0|public|Ahwoo.BRUTAL.Ktx@2026.10.2
+Brutal.KtxApi|enum-member|VkFormat|VkFormat X8D24UnormPack32 = 125|public|Ahwoo.BRUTAL.Ktx@2026.10.2

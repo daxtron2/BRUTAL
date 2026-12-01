@@ -1,0 +1,147 @@
+Brutal.Collections.Experimental|struct|-|ScratchSpan<1>|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections.Experimental|constructor|ScratchSpan<1>|ScratchSpan<1>(Int32 requiredLength, Span<T> stackBuffer)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections.Experimental|constructor|ScratchSpan<1>|ScratchSpan<1>(Int32 requiredLength, Span<T> stackBuffer, out Span<T> span)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections.Experimental|method|ScratchSpan<1>|Void Dispose()|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections.Experimental|property|ScratchSpan<1>|Span<T> Span|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|class|-|FreeListIndexPool|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|FreeListIndexPool|FreeListIndexPool()|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|FreeListIndexPool|FreeListIndexPool(Int32 capacity, Boolean allowResize)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|FreeListIndexPool|Int32 Add()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|FreeListIndexPool|Void Clear()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|FreeListIndexPool|Boolean IsEmpty(Int32 index)|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|FreeListIndexPool|Void Remove(Int32 index)|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|FreeListIndexPool|Boolean TryAdd(out Int32 index)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|FreeListIndexPool|Int32 Capacity|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|FreeListIndexPool|Int32 Item[Int32 index]|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|field|FreeListIndexPool|Boolean AllowResize|public readonly|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|interface|-|IFreeListIndexPool|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|IFreeListIndexPool|Int32 Add()|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|IFreeListIndexPool|Void Clear()|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|IFreeListIndexPool|Boolean IsEmpty(Int32 index)|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|IFreeListIndexPool|Void Remove(Int32 index)|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|IFreeListIndexPool|Int32 Capacity|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|interface|-|INativeList|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|INativeList|Void Clear()|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|INativeList|Void EnsureCapacity(ElementCount capacity)|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|INativeList|Void Free()|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|INativeList|Void TrimExcess()|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|INativeList|ElementCount Capacity|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|INativeList|ElementCount Count|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|interface|-|INativeList<1>|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|INativeList<1>|Void Add(T item)|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|INativeList<1>|Void AddRange(ReadOnlySpan<T> items)|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|INativeList<1>|Void Insert(ElementCount index, T item)|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|INativeList<1>|Void RemoveAt(ElementCount index)|public abstract|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|INativeList<1>|T& Item[Index index]|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|struct|-|Name<1>|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|Name<1>|Name<1>(String id)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|Name<1>|Name<1>(String id, Namespace<T> pool)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|Name<1>|Boolean Equals(Name<T> other)|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|Name<1>|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|Name<1>|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|Name<1>|String ToString()|public virtual|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|field|Name<1>|String Value|public readonly|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|class|-|Namespace<1>|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|Namespace<1>|Namespace<1>()|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|Namespace<1>|Boolean Contains(ReadOnlySpan<Char> id)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|Namespace<1>|Boolean TryGet(ReadOnlySpan<Char> id, out Nullable<Name<T>> existing)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|Namespace<1>|Namespace<T> Shared|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|class|-|NativeList|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|NativeList|NativeList(ByteSize initialCapacity)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|NativeList|NativeList(ReadOnlySpan<Byte> initialData)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void Add(Byte item)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void Add<T>(T data)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void AddRange<T>(ReadOnlySpan<T> items)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void AddRange<T>(T items)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Span<T> AsSpan<T>()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void Clear()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void Dispose()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void EnsureCapacity(ByteSize capacity)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void Free()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void Insert(ByteSize index, Byte item)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void Insert<T>(ByteSize index, T item)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void RemoveAt(ByteSize index)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void RemoveAt(ByteSize index, ByteSize numBytes)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList|Void TrimExcess()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList|ByteSize Capacity|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList|Boolean IsEmpty|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList|Byte Item[Int32 index]|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList|Ptr Ptr|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList|ByteSize Size|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|struct|-|NativeListEnumerator<1>|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|NativeListEnumerator<1>|NativeListEnumerator<1>(NativeList<T> list)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeListEnumerator<1>|Void Dispose()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeListEnumerator<1>|Boolean MoveNext()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeListEnumerator<1>|Void Reset()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeListEnumerator<1>|T Current|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|class|-|NativeList<1>|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|NativeList<1>|NativeList<1>(ElementCount capacity)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|NativeList<1>|NativeList<1>(ReadOnlySpan<TValueType> nativeList)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void Add(TValueType item)|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void AddRange(ReadOnlySpan<TValueType> items)|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void AddRange(Span<TValueType> items)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void AddRange<T>(T items)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|NativeStrideSpan AsNativeSpan()|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Span<TValueType> AsSpan()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void Clear()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void Dispose()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void EnsureCapacity(ElementCount capacity)|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void Free()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|IEnumerator<TValueType> GetEnumerator()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|TValueType& GetPinnableReference()|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void Insert(ElementCount index, TValueType item)|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void RemoveAt(ElementCount index)|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Span<TValueType> Slice(ElementCount start)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Span<TValueType> Slice(ElementCount start, ElementCount length)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeList<1>|Void TrimExcess()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList<1>|ElementCount Capacity|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList<1>|ElementCount Count|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList<1>|Boolean IsEmpty|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList<1>|Span<TValueType> Item[Range range]|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList<1>|TValueType& Item[Index index]|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList<1>|Ptr<TValueType> Ptr|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeList<1>|ByteSize Stride|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|class|-|NativeStrideList|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|NativeStrideList|NativeStrideList(ByteSize stride, ElementCount capacity)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void Add<T>(T item)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void AddRange(ReadOnlySpan<Byte> items)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void AddRange(Span<Byte> items)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void AddRange<T>(ReadOnlySpan<T> items)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void AddRange<T>(Span<T> items)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void AddRange<T>(T items)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|NativeStrideSpan AsNativeSpan()|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Span<T> AsSpan<T>()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void Clear()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void Dispose()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void EnsureCapacity(ElementCount capacity)|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void Free()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|NativeStrideList FromSpan<TSpanLike>(ByteSize stride, TSpanLike span)|public static|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|NativeStrideList FromSpan<TSpanLike>(TSpanLike span)|public static|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|NativeStrideList FromSpan<TValueType>(ByteSize stride, ReadOnlySpan<TValueType> span)|public static|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|NativeStrideList FromSpan<TValueType>(ReadOnlySpan<TValueType> span)|public static|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void Insert<T>(ElementCount index, T item)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void RemoveAt<T>(ElementCount index)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideList|Void TrimExcess()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideList|ElementCount Capacity|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideList|ElementCount Count|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideList|Boolean IsEmpty|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideList|Ptr Ptr|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideList|ByteSize Stride|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|struct|-|NativeStrideSpan|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|constructor|NativeStrideSpan|NativeStrideSpan(Ptr inData, ElementCount inLength, ByteSize inStride)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideSpan|Span<T> AsSpan<T>()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideSpan|NativeStrideSpan FromSpan<T>(ReadOnlySpan<T> span)|public static|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideSpan|NativeStrideSpan FromSpan<T>(Span<T> span)|public static|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideSpan|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideSpan|NativeStrideSpan Slice(Int32 start, Int32 length)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|method|NativeStrideSpan|NativeStrideSpan WithStride(ByteSize stride)|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideSpan|ByteSize ByteSize|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideSpan|Boolean IsEmpty|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideSpan|NativeStrideSpan Item[Int32 start, Int32 end]|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideSpan|NativeStrideSpan Item[Range start]|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideSpan|ElementCount Length|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideSpan|Ptr Ptr|public|Ahwoo.BRUTAL.Collections@2026.10.2
+Brutal.Collections|property|NativeStrideSpan|ByteSize Stride|public|Ahwoo.BRUTAL.Collections@2026.10.2

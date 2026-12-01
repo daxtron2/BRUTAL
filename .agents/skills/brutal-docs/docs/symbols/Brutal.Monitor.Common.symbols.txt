@@ -1,0 +1,22 @@
+Brutal.Monitor.Common|struct|-|CollectorOptions|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|constructor|CollectorOptions|CollectorOptions()|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|field|CollectorOptions|String DumpPath|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|field|CollectorOptions|Int32 DumpTimeoutMs|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|field|CollectorOptions|DumpType FirstChance|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|field|CollectorOptions|Int32 KeepCount|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|field|CollectorOptions|DumpType LastChance|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|class|-|CrashTailSnapshot|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|method|CrashTailSnapshot|Int32 TryWrite(String ringPath, String outputPath)|public static|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|field|CrashTailSnapshot|Int32 NoTail|public const|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|field|CrashTailSnapshot|Int32 SnapshotFailed|public const|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|enum|-|DumpType|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|enum-member|DumpType|DumpType Full = 3|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|enum-member|DumpType|DumpType Heap = 4|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|enum-member|DumpType|DumpType Mini = 2|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|enum-member|DumpType|DumpType None = 0|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|enum-member|DumpType|DumpType Triage = 1|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|struct|-|LoggerOptions|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|constructor|LoggerOptions|LoggerOptions()|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|field|LoggerOptions|Int32 FlushIntervalMs|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|field|LoggerOptions|String LogDirectory|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3
+Brutal.Monitor.Common|field|LoggerOptions|Int32 MaxArchives|public|Ahwoo.BRUTAL.Monitor.Common@2026.10.3

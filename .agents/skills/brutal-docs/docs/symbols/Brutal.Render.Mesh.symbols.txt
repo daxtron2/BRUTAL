@@ -1,0 +1,89 @@
+Brutal.Render.Mesh|interface|-|IIndexBufferStorage|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|IIndexBufferStorage|Void RemoveIndexBuffer()|public abstract|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|IIndexBufferStorage|Void SetIndexBuffer(NativeStrideList indexList)|public abstract|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|IIndexBufferStorage|NativeStrideList IndexBuffer|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|IIndexBufferStorage|Int32 IndexCount|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|interface|-|IMeshStorage<1>|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|interface|-|IVertexBufferMap<1>|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|IVertexBufferMap<1>|Boolean ContainsKey(TKey key)|public abstract|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|IVertexBufferMap<1>|IEnumerable<TKey> GetVertexKeys()|public abstract|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|IVertexBufferMap<1>|NativeStrideList GetVertexList(TKey key)|public abstract|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|IVertexBufferMap<1>|Boolean RemoveVertexList(TKey key)|public abstract|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|IVertexBufferMap<1>|Void SetVertexList(TKey key, NativeStrideList vertexList)|public abstract|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|IVertexBufferMap<1>|Boolean TryGetVertexList(TKey key, out NativeStrideList value)|public abstract|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|IVertexBufferMap<1>|Int32 VertexCount|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|class|-|MeshExtensions|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|Void AddIndicesFromData(IIndexBufferStorage mesh, NativeStrideSpan data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|Void AddIndicesFromData<T>(IIndexBufferStorage mesh, Span<T> data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|Void AddVerticesFromData<TKey, T>(IVertexBufferMap<TKey> mesh, TKey key, Span<T> data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|Void AddVerticesFromData<TKey>(IVertexBufferMap<TKey> mesh, TKey key, NativeStrideSpan data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|NativeStrideList EnsureIndexBuffer(IIndexBufferStorage mesh, ElementCount size, ByteSize stride)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|NativeStrideList EnsureVertexBuffer<TKey>(IVertexBufferMap<TKey> mesh, TKey key, ElementCount size, ByteSize stride)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|Void SetIndicesFromData(IIndexBufferStorage mesh, NativeStrideSpan data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|Void SetIndicesFromData<T>(IIndexBufferStorage mesh, Span<T> data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|Void SetVerticesFromData<TKey, T>(IVertexBufferMap<TKey> mesh, TKey key, Span<T> data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|Void SetVerticesFromData<TKey>(IVertexBufferMap<TKey> mesh, TKey key, NativeStrideSpan data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|Boolean TryGetIndexSpan<T>(IIndexBufferStorage mesh, out Span<T> data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|MeshExtensions|Boolean TryGetVertexSpan<TKey, T>(IVertexBufferMap<TKey> mesh, TKey key, out Span<T> data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|class|-|Mesh<1>|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|constructor|Mesh<1>|Mesh<1>()|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|Void Clear()|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|Boolean ContainsKey(TKey key)|public sealed|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|Void Dispose()|public sealed|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|IEnumerable<TKey> GetVertexKeys()|public sealed|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|NativeStrideList GetVertexList(TKey key)|public sealed|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|Span<T> GetVertexSpan<T>(TKey key)|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|Void Release()|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|Void RemoveIndexBuffer()|public sealed|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|Boolean RemoveVertexList(TKey key)|public sealed|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|Void SetIndexBuffer(NativeStrideList indexList)|public sealed|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|Void SetVertexList(TKey key, NativeStrideList vertexList)|public sealed|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|Mesh<1>|Boolean TryGetVertexList(TKey key, out NativeStrideList value)|public sealed|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|Mesh<1>|NativeStrideList IndexBuffer|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|Mesh<1>|Int32 IndexCount|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|Mesh<1>|Dictionary<TKey, NativeStrideList> VertexBufferMap|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|Mesh<1>|Int32 VertexCount|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|class|-|NativeStrideListExtensions|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|NativeStrideListExtensions|Void AddData(NativeStrideList list, NativeStrideSpan data)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|NativeStrideListExtensions|Span<T> ToSpan<T>(NativeStrideList list)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|NativeStrideListExtensions|Void ValidateSameStrides(ByteSize first, ByteSize second)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|struct|-|ProcGenMesh|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|constructor|ProcGenMesh|ProcGenMesh(NativeStrideList outPositions, NativeStrideList outIndices, NativeStrideList outNormals, NativeStrideList outUVs)|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|ProcGenMesh|Int32 IndexCount|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|ProcGenMesh|Boolean Indices16Bit|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|ProcGenMesh|Boolean Indices32Bit|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|property|ProcGenMesh|Int32 VertexCount|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|field|ProcGenMesh|NativeStrideList OutIndices|public readonly|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|field|ProcGenMesh|NativeStrideList OutNormals|public readonly|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|field|ProcGenMesh|NativeStrideList OutPositions|public readonly|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|field|ProcGenMesh|NativeStrideList OutUVs|public readonly|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|class|-|ProcGenMeshLibrary|public|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void AddGridIndices(NativeStrideList indices, Int32 start, Int32 resolutionX, Int32 resolutionY, Boolean flip)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void AddOrderedIndices(NativeStrideList indices, Int32 start, Int32 count)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void AddQuad(in ProcGenMesh output, float3 p0, float3 p1, float3 p2, float3 p3)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void AddQuad<T>(NativeStrideList positions, NativeStrideList indices, T p0, T p1, T p2, T p3)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void AddQuad<T>(NativeStrideList positions, T p0, T p1, T p2, T p3)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void AddTriangle(in ProcGenMesh output, float3 p0, float3 p1, float3 p2)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void AddTriangle<T>(NativeStrideList positions, T p0, T p1, T p2)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|T* AllocateAtEnd<T>(INativeList<T> list, Int32 count)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|T* AllocateAtEnd<T>(NativeStrideList list, Int32 count)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void CalculateTangents(NativeStrideList outTangents, Span<float3> normals)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void CalculateTangents(NativeStrideList outTangents, Span<float3> positions, Span<Int32> indices, Span<float3> normals, Span<float2> uvs)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void CalculateTangents(in ProcGenMesh mesh, NativeStrideList outTangents)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void GenerateCone(in ProcGenMesh output, float3 origin, float3 axis, Single radius, Single height, Int32 resolution, Boolean addCap)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void GenerateCube(in ProcGenMesh output, float3 origin, Single size, Int32 resolution)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void GenerateCylinder(in ProcGenMesh output, float3 origin, float3 axis, Single radius, Single height, Int32 resolution, Boolean addCaps)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void GenerateDisk(in ProcGenMesh output, float3 origin, float3 axis, Single radius, Int32 resolution, Boolean flip)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void GenerateGridTopology(in ProcGenMesh output, Int32 resolutionX, Int32 resolutionY)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void GeneratePlane(in ProcGenMesh output, float3 origin, float3 right, float3 up, Single size, Int32 resolution)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void GeneratePlane(in ProcGenMesh output, float3 origin, float3 normal, Single size, Int32 resolution)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void GenerateSphere(in ProcGenMesh output, float3 origin, Single radius, Int32 resolution)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void GenerateSphere(in ProcGenMesh output, float3 origin, Single radius, Int32 resolutionA, Int32 resolutionB)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void GenerateTorus(in ProcGenMesh output, float3 origin, Single radiusA, Single radiusB, Int32 resolutionA, Int32 resolutionB)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void OffsetWorldCoords(in ProcGenMesh mesh, float3 translation)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void ScaleWorldCoords(in ProcGenMesh mesh, float3 scale)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void SwizzleVertices<T>(Span<T> inList, Span<T> outList, Span<Int32> offsets)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void SwizzleWorldCoords(in ProcGenMesh mesh, Span<Int32> offsets)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|method|ProcGenMeshLibrary|Void TransformWorldCoords(in ProcGenMesh mesh, float4x4 matrix)|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|field|ProcGenMeshLibrary|float3 GlobalRight|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2
+Brutal.Render.Mesh|field|ProcGenMeshLibrary|float3 GlobalUp|public static|Ahwoo.BRUTAL.Render.Mesh@2026.10.2

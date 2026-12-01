@@ -1,0 +1,442 @@
+Brutal.SdlApi.Ttf|class|-|SdlTtf|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean AddFallbackFont(TtfFont font, TtfFont fallback)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean AppendTextString(TtfText* text, String string, UIntPtr length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void ClearFallbackFonts(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void CloseFont(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfFont CopyFont(TtfFont existing_font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfTextEngine* CreateGpuTextEngine(SdlGpuDevice device)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfTextEngine* CreateGpuTextEngineWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfTextEngine* CreateRendererTextEngine(SdlRenderer renderer)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfTextEngine* CreateRendererTextEngineWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfTextEngine* CreateSurfaceTextEngine()|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfText* CreateText(TtfTextEngine* engine, TtfFont font, String text, UIntPtr length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean DeleteTextString(TtfText* text, Int32 offset, Int32 length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void DestroyGpuTextEngine(TtfTextEngine* engine)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void DestroyRendererTextEngine(TtfTextEngine* engine)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void DestroySurfaceTextEngine(TtfTextEngine* engine)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void DestroyText(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean DrawRendererText(TtfText* text, Single x, Single y)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean DrawSurfaceText(TtfText* text, Int32 x, Int32 y, SdlSurface* surface)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean FontHasGlyph(TtfFont font, UInt32 ch)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean FontIsFixedWidth(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean FontIsScalable(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Int32 GetFontAscent(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetFontDPI(TtfFont font, out Int32 hdpi, out Int32 vdpi)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Int32 GetFontDescent(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfDirection GetFontDirection(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|String GetFontFamilyName(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|UInt32 GetFontGeneration(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Int32 GetFontHeight(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfHintingFlags GetFontHinting(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetFontKerning(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Int32 GetFontLineSkip(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Int32 GetFontOutline(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|UInt32 GetFontProperties(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetFontSDF(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|UInt32 GetFontScript(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Single GetFontSize(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfFontStyleFlags GetFontStyle(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|String GetFontStyleName(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Int32 GetFontWeight(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfHorizontalAlignment GetFontWrapAlignment(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void GetFreeTypeVersion(out Int32 major, out Int32 minor, out Int32 patch)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* GetGlyphImage(TtfFont font, UInt32 ch, out TtfImageType image_type)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* GetGlyphImageForIndex(TtfFont font, UInt32 glyph_index, out TtfImageType image_type)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetGlyphKerning(TtfFont font, UInt32 previous_ch, UInt32 ch, out Int32 kerning)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetGlyphMetrics(TtfFont font, UInt32 ch, out Int32 minx, out Int32 maxx, out Int32 miny, out Int32 maxy, out Int32 advance)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|UInt32 GetGlyphScript(UInt32 ch)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfGpuTextEngineWinding GetGpuTextEngineWinding(TtfTextEngine* engine)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void GetHarfBuzzVersion(out Int32 major, out Int32 minor, out Int32 patch)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetNextTextSubString(TtfText* text, TtfSubString* substring, TtfSubString* next)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Int32 GetNumFontFaces(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetPreviousTextSubString(TtfText* text, TtfSubString* substring, TtfSubString* previous)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetStringSize(TtfFont font, String text, UIntPtr length, Int32* w, Int32* h)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetStringSizeWrapped(TtfFont font, String text, UIntPtr length, Int32 wrap_width, Int32* w, Int32* h)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetTextColor(TtfText* text, out Byte r, out Byte g, out Byte b, out Byte a)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetTextColorFloat(TtfText* text, out Single r, out Single g, out Single b, out Single a)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfDirection GetTextDirection(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfFont GetTextFont(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetTextPosition(TtfText* text, out Int32 x, out Int32 y)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|UInt32 GetTextProperties(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|UInt32 GetTextScript(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetTextSize(TtfText* text, out Int32 w, out Int32 h)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetTextSubString(TtfText* text, Int32 offset, TtfSubString* substring)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetTextSubStringForLine(TtfText* text, Int32 line, TtfSubString* substring)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetTextSubStringForPoint(TtfText* text, Int32 x, Int32 y, TtfSubString* substring)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfSubString[] GetTextSubStringsForRange(TtfText* text, Int32 offset, Int32 length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean GetTextWrapWidth(TtfText* text, out Int32 wrap_width)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void Init()|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean InsertTextString(TtfText* text, Int32 offset, String string, UIntPtr length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean MeasureString(TtfFont font, String text, UIntPtr length, Int32 max_width, Int32* measured_width, UIntPtr* measured_length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfFont OpenFont(String file, Single ptsize)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfFont OpenFontIO(IntPtr src, Boolean closeio, Single ptsize)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|TtfFont OpenFontWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void Quit()|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void RemoveFallbackFont(TtfFont font, TtfFont fallback)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderGlyphBlended(TtfFont font, UInt32 ch, SdlColor fg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderGlyphLCD(TtfFont font, UInt32 ch, SdlColor fg, SdlColor bg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderGlyphShaded(TtfFont font, UInt32 ch, SdlColor fg, SdlColor bg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderGlyphSolid(TtfFont font, UInt32 ch, SdlColor fg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderTextBlended(TtfFont font, String text, UIntPtr length, SdlColor fg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderTextBlendedWrapped(TtfFont font, String text, UIntPtr length, SdlColor fg, Int32 wrap_width)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderTextLCD(TtfFont font, String text, UIntPtr length, SdlColor fg, SdlColor bg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderTextLCDWrapped(TtfFont font, String text, UIntPtr length, SdlColor fg, SdlColor bg, Int32 wrap_width)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderTextShaded(TtfFont font, String text, UIntPtr length, SdlColor fg, SdlColor bg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderTextShadedWrapped(TtfFont font, String text, UIntPtr length, SdlColor fg, SdlColor bg, Int32 wrap_width)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderTextSolid(TtfFont font, String text, UIntPtr length, SdlColor fg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|SdlSurface* RenderTextSolidWrapped(TtfFont font, String text, UIntPtr length, SdlColor fg, Int32 wrapLength)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetFontDirection(TtfFont font, TtfDirection direction)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void SetFontHinting(TtfFont font, TtfHintingFlags hinting)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void SetFontKerning(TtfFont font, Boolean enabled)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetFontLanguage(TtfFont font, String language_bcp47)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void SetFontLineSkip(TtfFont font, Int32 lineskip)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetFontOutline(TtfFont font, Int32 outline)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetFontSDF(TtfFont font, Boolean enabled)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetFontScript(TtfFont font, UInt32 script)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetFontSize(TtfFont font, Single ptsize)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetFontSizeDPI(TtfFont font, Single ptsize, Int32 hdpi, Int32 vdpi)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void SetFontStyle(TtfFont font, TtfFontStyleFlags style)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void SetFontWrapAlignment(TtfFont font, TtfHorizontalAlignment align)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void SetGpuTextEngineWinding(TtfTextEngine* engine, TtfGpuTextEngineWinding winding)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetTextColor(TtfText* text, Byte r, Byte g, Byte b, Byte a)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetTextColorFloat(TtfText* text, Single r, Single g, Single b, Single a)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetTextDirection(TtfText* text, TtfDirection direction)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetTextEngine(TtfText* text, TtfTextEngine* engine)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetTextFont(TtfText* text, TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetTextPosition(TtfText* text, Int32 x, Int32 y)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetTextScript(TtfText* text, UInt32 script)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetTextString(TtfText* text, String string, UIntPtr length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetTextWrapWhitespaceVisible(TtfText* text, Boolean visible)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean SetTextWrapWidth(TtfText* text, Int32 wrap_width)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|UInt32 StringToTag(String string)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Void TagToString(UInt32 tag, Byte* string, UIntPtr size)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean TextWrapWhitespaceVisible(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Boolean UpdateText(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Int32 Version()|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf|Int32 WasInit()|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|class|-|SdlTtf.Constants|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 FontWeightBlack|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 FontWeightBold|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 FontWeightExtraBlack|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 FontWeightExtraBold|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 FontWeightExtraLight|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 FontWeightLight|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 FontWeightMedium|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 FontWeightNormal|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 FontWeightSemiBold|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 FontWeightThin|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontCreateExistingFont|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontCreateFaceNumber|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontCreateFilenameString|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontCreateHorizontalDpiNumber|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontCreateIostreamAutocloseBoolean|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontCreateIostreamOffsetNumber|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontCreateIostreamPointer|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontCreateSizeFloat|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontCreateVerticalDpiNumber|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontOutlineLineCapNumber|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontOutlineLineJoinNumber|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropFontOutlineMiterLimitNumber|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropGpuTextEngineAtlasTextureSize|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropGpuTextEngineDevice|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropRendererTextEngineAtlasTextureSize|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|String PropRendererTextEngineRenderer|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 StyleBold|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 StyleItalic|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 StyleNormal|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 StyleStrikethrough|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 StyleUnderline|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 SubstringDirectionMask|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 SubstringLineEnd|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 SubstringLineStart|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 SubstringTextEnd|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|SdlTtf.Constants|Int32 SubstringTextStart|public const|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|class|-|SdlTtf.PInvoke|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte AddFallbackFont(TtfFont font, TtfFont fallback)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte AppendTextString(TtfText* text, String string, UIntPtr length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void ClearFallbackFonts(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void CloseFont(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfFont CopyFont(TtfFont existing_font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfTextEngine* CreateGpuTextEngine(SdlGpuDevice device)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfTextEngine* CreateGpuTextEngineWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfTextEngine* CreateRendererTextEngine(SdlRenderer renderer)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfTextEngine* CreateRendererTextEngineWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfTextEngine* CreateSurfaceTextEngine()|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfText* CreateText(TtfTextEngine* engine, TtfFont font, String text, UIntPtr length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte DeleteTextString(TtfText* text, Int32 offset, Int32 length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void DestroyGpuTextEngine(TtfTextEngine* engine)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void DestroyRendererTextEngine(TtfTextEngine* engine)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void DestroySurfaceTextEngine(TtfTextEngine* engine)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void DestroyText(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte DrawRendererText(TtfText* text, Single x, Single y)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte DrawSurfaceText(TtfText* text, Int32 x, Int32 y, SdlSurface* surface)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte FontHasGlyph(TtfFont font, UInt32 ch)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte FontIsFixedWidth(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte FontIsScalable(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Int32 GetFontAscent(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetFontDPI(TtfFont font, Int32* hdpi, Int32* vdpi)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Int32 GetFontDescent(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfDirection GetFontDirection(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|String GetFontFamilyName(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|UInt32 GetFontGeneration(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Int32 GetFontHeight(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfHintingFlags GetFontHinting(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetFontKerning(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Int32 GetFontLineSkip(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Int32 GetFontOutline(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|UInt32 GetFontProperties(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetFontSDF(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|UInt32 GetFontScript(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Single GetFontSize(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfFontStyleFlags GetFontStyle(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|String GetFontStyleName(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Int32 GetFontWeight(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfHorizontalAlignment GetFontWrapAlignment(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void GetFreeTypeVersion(Int32* major, Int32* minor, Int32* patch)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* GetGlyphImage(TtfFont font, UInt32 ch, TtfImageType* image_type)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* GetGlyphImageForIndex(TtfFont font, UInt32 glyph_index, TtfImageType* image_type)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetGlyphKerning(TtfFont font, UInt32 previous_ch, UInt32 ch, Int32* kerning)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetGlyphMetrics(TtfFont font, UInt32 ch, Int32* minx, Int32* maxx, Int32* miny, Int32* maxy, Int32* advance)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|UInt32 GetGlyphScript(UInt32 ch)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfGpuAtlasDrawSequence* GetGpuTextDrawData(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfGpuTextEngineWinding GetGpuTextEngineWinding(TtfTextEngine* engine)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void GetHarfBuzzVersion(Int32* major, Int32* minor, Int32* patch)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetNextTextSubString(TtfText* text, TtfSubString* substring, TtfSubString* next)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Int32 GetNumFontFaces(TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetPreviousTextSubString(TtfText* text, TtfSubString* substring, TtfSubString* previous)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetStringSize(TtfFont font, String text, UIntPtr length, Int32* w, Int32* h)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetStringSizeWrapped(TtfFont font, String text, UIntPtr length, Int32 wrap_width, Int32* w, Int32* h)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetTextColor(TtfText* text, Byte* r, Byte* g, Byte* b, Byte* a)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetTextColorFloat(TtfText* text, Single* r, Single* g, Single* b, Single* a)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfDirection GetTextDirection(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfTextEngine* GetTextEngine(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfFont GetTextFont(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetTextPosition(TtfText* text, Int32* x, Int32* y)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|UInt32 GetTextProperties(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|UInt32 GetTextScript(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetTextSize(TtfText* text, Int32* w, Int32* h)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetTextSubString(TtfText* text, Int32 offset, TtfSubString* substring)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetTextSubStringForLine(TtfText* text, Int32 line, TtfSubString* substring)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetTextSubStringForPoint(TtfText* text, Int32 x, Int32 y, TtfSubString* substring)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfSubString** GetTextSubStringsForRange(TtfText* text, Int32 offset, Int32 length, Int32* count)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte GetTextWrapWidth(TtfText* text, Int32* wrap_width)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte Init()|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte InsertTextString(TtfText* text, Int32 offset, String string, UIntPtr length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte MeasureString(TtfFont font, String text, UIntPtr length, Int32 max_width, Int32* measured_width, UIntPtr* measured_length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfFont OpenFont(String file, Single ptsize)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfFont OpenFontIO(IntPtr src, Byte closeio, Single ptsize)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|TtfFont OpenFontWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void Quit()|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void RemoveFallbackFont(TtfFont font, TtfFont fallback)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderGlyphBlended(TtfFont font, UInt32 ch, SdlColor fg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderGlyphLCD(TtfFont font, UInt32 ch, SdlColor fg, SdlColor bg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderGlyphShaded(TtfFont font, UInt32 ch, SdlColor fg, SdlColor bg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderGlyphSolid(TtfFont font, UInt32 ch, SdlColor fg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderTextBlended(TtfFont font, String text, UIntPtr length, SdlColor fg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderTextBlendedWrapped(TtfFont font, String text, UIntPtr length, SdlColor fg, Int32 wrap_width)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderTextLCD(TtfFont font, String text, UIntPtr length, SdlColor fg, SdlColor bg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderTextLCDWrapped(TtfFont font, String text, UIntPtr length, SdlColor fg, SdlColor bg, Int32 wrap_width)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderTextShaded(TtfFont font, String text, UIntPtr length, SdlColor fg, SdlColor bg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderTextShadedWrapped(TtfFont font, String text, UIntPtr length, SdlColor fg, SdlColor bg, Int32 wrap_width)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderTextSolid(TtfFont font, String text, UIntPtr length, SdlColor fg)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|SdlSurface* RenderTextSolidWrapped(TtfFont font, String text, UIntPtr length, SdlColor fg, Int32 wrapLength)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetFontDirection(TtfFont font, TtfDirection direction)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void SetFontHinting(TtfFont font, TtfHintingFlags hinting)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void SetFontKerning(TtfFont font, Byte enabled)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetFontLanguage(TtfFont font, String language_bcp47)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void SetFontLineSkip(TtfFont font, Int32 lineskip)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetFontOutline(TtfFont font, Int32 outline)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetFontSDF(TtfFont font, Byte enabled)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetFontScript(TtfFont font, UInt32 script)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetFontSize(TtfFont font, Single ptsize)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetFontSizeDPI(TtfFont font, Single ptsize, Int32 hdpi, Int32 vdpi)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void SetFontStyle(TtfFont font, TtfFontStyleFlags style)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void SetFontWrapAlignment(TtfFont font, TtfHorizontalAlignment align)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void SetGpuTextEngineWinding(TtfTextEngine* engine, TtfGpuTextEngineWinding winding)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetTextColor(TtfText* text, Byte r, Byte g, Byte b, Byte a)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetTextColorFloat(TtfText* text, Single r, Single g, Single b, Single a)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetTextDirection(TtfText* text, TtfDirection direction)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetTextEngine(TtfText* text, TtfTextEngine* engine)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetTextFont(TtfText* text, TtfFont font)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetTextPosition(TtfText* text, Int32 x, Int32 y)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetTextScript(TtfText* text, UInt32 script)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetTextString(TtfText* text, String string, UIntPtr length)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetTextWrapWhitespaceVisible(TtfText* text, Byte visible)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte SetTextWrapWidth(TtfText* text, Int32 wrap_width)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|UInt32 StringToTag(String string)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Void TagToString(UInt32 tag, Byte* string, UIntPtr size)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte TextWrapWhitespaceVisible(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Byte UpdateText(TtfText* text)|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Int32 Version()|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|SdlTtf.PInvoke|Int32 WasInit()|public static|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|struct|-|TtfCopyOperation|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfCopyOperation|TtfDrawCommand cmd|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfCopyOperation|SdlRect dst|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfCopyOperation|TtfFont glyph_font|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfCopyOperation|UInt32 glyph_index|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfCopyOperation|Void* reserved|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfCopyOperation|SdlRect src|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfCopyOperation|Int32 text_offset|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum|-|TtfDirection|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfDirection|TtfDirection Btt = 7|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfDirection|TtfDirection Invalid = 0|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfDirection|TtfDirection Ltr = 4|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfDirection|TtfDirection Rtl = 5|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfDirection|TtfDirection Ttb = 6|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum|-|TtfDrawCommand|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfDrawCommand|TtfDrawCommand Copy = 2|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfDrawCommand|TtfDrawCommand Fill = 1|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfDrawCommand|TtfDrawCommand Noop = 0|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|struct|-|TtfDrawOperation|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfDrawOperation|TtfDrawCommand cmd|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfDrawOperation|TtfCopyOperation copy|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfDrawOperation|TtfFillOperation fill|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|struct|-|TtfFillOperation|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfFillOperation|TtfDrawCommand cmd|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfFillOperation|SdlRect rect|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|struct|-|TtfFont|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean AddFallback(TtfFont fallback)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Void ClearFallbackFonts()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Void Close()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|TtfFont Copy()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Void Dispose()|public sealed|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Int32 GetAscent()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean GetDPI(out Int32 hdpi, out Int32 vdpi)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Int32 GetDescent()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|TtfDirection GetDirection()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|String GetFamilyName()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|UInt32 GetGeneration()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* GetGlyphImage(UInt32 ch, out TtfImageType image_type)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* GetGlyphImageForIndex(UInt32 glyph_index, out TtfImageType image_type)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean GetGlyphKerning(UInt32 previous_ch, UInt32 ch, out Int32 kerning)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean GetGlyphMetrics(UInt32 ch, out Int32 minx, out Int32 maxx, out Int32 miny, out Int32 maxy, out Int32 advance)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Int32 GetHeight()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|TtfHintingFlags GetHinting()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean GetKerning()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Int32 GetLineSkip()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Int32 GetNumFaces()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Int32 GetOutline()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|UInt32 GetProperties()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean GetSDF()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|UInt32 GetScript()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Single GetSize()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean GetStringSize(String text, UIntPtr length, Int32* w, Int32* h)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean GetStringSizeWrapped(String text, UIntPtr length, Int32 wrap_width, Int32* w, Int32* h)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|TtfFontStyleFlags GetStyle()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|String GetStyleName()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Int32 GetWeight()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|TtfHorizontalAlignment GetWrapAlignment()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean HasGlyph(UInt32 ch)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean IsFixedWidth()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean IsScalable()|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean MeasureString(String text, UIntPtr length, Int32 max_width, Int32* measured_width, UIntPtr* measured_length)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Void RemoveFallback(TtfFont fallback)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderGlyphBlended(UInt32 ch, SdlColor fg)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderGlyphLCD(UInt32 ch, SdlColor fg, SdlColor bg)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderGlyphShaded(UInt32 ch, SdlColor fg, SdlColor bg)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderGlyphSolid(UInt32 ch, SdlColor fg)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderTextBlended(String text, UIntPtr length, SdlColor fg)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderTextBlendedWrapped(String text, UIntPtr length, SdlColor fg, Int32 wrap_width)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderTextLCD(String text, UIntPtr length, SdlColor fg, SdlColor bg)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderTextLCDWrapped(String text, UIntPtr length, SdlColor fg, SdlColor bg, Int32 wrap_width)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderTextShaded(String text, UIntPtr length, SdlColor fg, SdlColor bg)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderTextShadedWrapped(String text, UIntPtr length, SdlColor fg, SdlColor bg, Int32 wrap_width)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderTextSolid(String text, UIntPtr length, SdlColor fg)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|SdlSurface* RenderTextSolidWrapped(String text, UIntPtr length, SdlColor fg, Int32 wrapLength)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean SetDirection(TtfDirection direction)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Void SetHinting(TtfHintingFlags hinting)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Void SetKerning(Boolean enabled)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean SetLanguage(String language_bcp47)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Void SetLineSkip(Int32 lineskip)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean SetOutline(Int32 outline)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean SetSDF(Boolean enabled)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean SetScript(UInt32 script)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean SetSize(Single ptsize)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Boolean SetSizeDPI(Single ptsize, Int32 hdpi, Int32 vdpi)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Void SetStyle(TtfFontStyleFlags style)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont|Void SetWrapAlignment(TtfHorizontalAlignment align)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|property|TtfFont|TtfFont.Handle Pointer|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|struct|-|TtfFont.Handle|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|constructor|TtfFont.Handle|TtfFont.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont.Handle|Boolean Equals(TtfFont.Handle other)|public sealed|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|method|TtfFont.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|property|TtfFont.Handle|IntPtr Value|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum|-|TtfFontStyleFlags|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfFontStyleFlags|TtfFontStyleFlags Bold = 1|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfFontStyleFlags|TtfFontStyleFlags Italic = 2|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfFontStyleFlags|TtfFontStyleFlags Normal = 0|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfFontStyleFlags|TtfFontStyleFlags Strikethrough = 8|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfFontStyleFlags|TtfFontStyleFlags Underline = 4|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|struct|-|TtfGpuAtlasDrawSequence|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfGpuAtlasDrawSequence|IntPtr atlas_texture|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfGpuAtlasDrawSequence|TtfImageType image_type|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfGpuAtlasDrawSequence|Int32* indices|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfGpuAtlasDrawSequence|TtfGpuAtlasDrawSequence* next|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfGpuAtlasDrawSequence|Int32 num_indices|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfGpuAtlasDrawSequence|Int32 num_vertices|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfGpuAtlasDrawSequence|SdlFPoint* uv|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfGpuAtlasDrawSequence|SdlFPoint* xy|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum|-|TtfGpuTextEngineWinding|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfGpuTextEngineWinding|TtfGpuTextEngineWinding Clockwise = 0|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfGpuTextEngineWinding|TtfGpuTextEngineWinding CounterClockwise = 1|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfGpuTextEngineWinding|TtfGpuTextEngineWinding Invalid = -1|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum|-|TtfHintingFlags|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfHintingFlags|TtfHintingFlags Invalid = -1|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfHintingFlags|TtfHintingFlags Light = 1|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfHintingFlags|TtfHintingFlags LightSubpixel = 4|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfHintingFlags|TtfHintingFlags Mono = 2|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfHintingFlags|TtfHintingFlags None = 3|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfHintingFlags|TtfHintingFlags Normal = 0|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum|-|TtfHorizontalAlignment|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfHorizontalAlignment|TtfHorizontalAlignment Center = 1|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfHorizontalAlignment|TtfHorizontalAlignment Invalid = -1|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfHorizontalAlignment|TtfHorizontalAlignment Left = 0|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfHorizontalAlignment|TtfHorizontalAlignment Right = 2|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum|-|TtfImageType|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfImageType|TtfImageType Alpha = 1|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfImageType|TtfImageType Color = 2|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfImageType|TtfImageType Invalid = 0|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfImageType|TtfImageType Sdf = 3|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|struct|-|TtfSubString|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfSubString|Int32 cluster_index|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfSubString|TtfSubStringFlags flags|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfSubString|Int32 length|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfSubString|Int32 line_index|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfSubString|Int32 offset|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfSubString|SdlRect rect|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum|-|TtfSubStringFlags|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfSubStringFlags|TtfSubStringFlags LineEnd = 1024|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfSubStringFlags|TtfSubStringFlags LineStart = 512|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfSubStringFlags|TtfSubStringFlags TextEnd = 2048|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|enum-member|TtfSubStringFlags|TtfSubStringFlags TextStart = 256|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|struct|-|TtfText|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfText|TtfTextData* internal|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfText|Int32 num_lines|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfText|Int32 refcount|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfText|Byte* text|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|struct|-|TtfTextData|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|TtfSubString* clusters|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|SdlFColor color|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|TtfTextEngine* engine|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|Void* engine_text|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|TtfFont font|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|Int32 h|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|IntPtr layout|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|Byte needs_engine_update|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|Byte needs_layout_update|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|Int32 num_clusters|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|Int32 num_ops|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|TtfDrawOperation* ops|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|UInt32 props|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|Int32 w|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|Int32 x|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextData|Int32 y|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|struct|-|TtfTextEngine|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextEngine| CreateText|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextEngine| DestroyText|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextEngine|Void* userdata|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3
+Brutal.SdlApi.Ttf|field|TtfTextEngine|UInt32 version|public|Ahwoo.BRUTAL.Sdl.Ttf@2026.10.3

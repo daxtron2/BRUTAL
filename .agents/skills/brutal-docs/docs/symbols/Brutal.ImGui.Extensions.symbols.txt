@@ -1,0 +1,28 @@
+Brutal.ImGuiApi.Extensions|class|-|ImGuiCompatibilityEx|public|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|Boolean BeginChild(ImString strId, ImGuiChildFlags childFlags_obsolete)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|Boolean BeginChild(ImString strId, Nullable<float2> size, ImGuiWindowFlags windowFlags_obsolete)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|ImGuiWindowPtr GetCurrentWindow()|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|Void Image(ImTextureID user_texture_id, float2 image_size, float2 uv0, float2 uv1)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|Void Image(ImTextureID user_texture_id, float2 image_size, Nullable<float4> tint_col)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|Boolean InputText(ImString label, ref String input, UInt32 maxLength, ImGuiInputTextFlags flags, ImGuiInputTextCallback callback, IntPtr userData)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|Boolean MenuItem(ImString label, Boolean selected_obsolete)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|Boolean MenuItem(ImString label, Boolean selected_obsolete, Boolean enabled_obsolete)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|Void PushFont(ImFontPtr font)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|Void SetWindowFontScale(Single scale)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiCompatibilityEx|Void TextUnformatted(ImString text)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|class|-|ImGuiEx|public|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean CheckboxFlags<T>(ImString label, ref T flags, T flagsValue)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|float4 ColorConvertHSVtoRGB(float4 hsv)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean ColorEdit3(ImString label, ref float4 col, ImGuiColorEditFlags flags)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean ColorPicker3(ImString label, ref float4 col, ImGuiColorEditFlags flags)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean Combo<T>(ImString label, ref T currentItem, ImGui.ComboGetter getter, IntPtr userData, Int32 itemsCount, Int32 popupMaxHeightInItems)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean Combo<T>(ImString label, ref T currentItem, ImString itemsSeparatedByZeros, Int32 popupMaxHeightInItems)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean Combo<T>(ImString label, ref T currentItem, RefString8Array items, Int32 popupMaxHeightInItems)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean Combo<T>(ImString label, ref T currentItem, ReadOnlySpan<Ptr<Byte>> items, Int32 popupMaxHeightInItems)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean DragScalar<T>(ImString label, ImGuiDataType dataType, ref T pData, Single vSpeed, Nullable<T> pMin, Nullable<T> pMax, ImString format, ImGuiSliderFlags flags)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean DragScalarN<T>(ImString label, ImGuiDataType dataType, Span<T> pData, Single vSpeed, Nullable<T> pMin, Nullable<T> pMax, ImString format, ImGuiSliderFlags flags)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean InputScalar<T>(ImString label, ImGuiDataType dataType, Span<T> pData, Nullable<T> pStep, Nullable<T> pStepFast, ImString format, ImGuiInputTextFlags flags)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean InputScalar<T>(ImString label, ImGuiDataType dataType, ref T pData, Nullable<T> pStep, Nullable<T> pStepFast, ImString format, ImGuiInputTextFlags flags)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean RadioButton<T>(ImString label, ref T v, T vButton)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean SliderScalar<T>(ImString label, ImGuiDataType dataType, Span<T> pData, T pMin, T pMax, ImString format, ImGuiSliderFlags flags)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3
+Brutal.ImGuiApi.Extensions|method|ImGuiEx|Boolean SliderScalar<T>(ImString label, ImGuiDataType dataType, ref T pData, T pMin, T pMax, ImString format, ImGuiSliderFlags flags)|public static|Ahwoo.BRUTAL.ImGui.Extensions@2026.10.3

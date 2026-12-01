@@ -1,0 +1,2208 @@
+{
+  "name": "brutal-docs",
+  "documentation_root": "docs",
+  "samples_root": "samples",
+  "docs": [
+    {
+      "path": "docs/api/box2d.enums.md",
+      "title": "Brutal.Box2D public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Box2D --output docs/api/box2d.index.md --enums-output docs/api/box2d.enums.md`"
+    },
+    {
+      "path": "docs/api/box2d.index.md",
+      "title": "Brutal.Box2D public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Box2D --output docs/api/box2d.index.md --enums-output docs/api/box2d.enums.md`"
+    },
+    {
+      "path": "docs/api/box2d.md",
+      "title": "Brutal.Box2D API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents `Brutal.Box2D/` source. Verified (`Brutal.Box2D/` tree, no `.csproj` in the repository root). `samples/Docs/DocsBox2D.cs` pins `Ahwoo.Brutal.Box2D@2026.10.2` and `Ahwoo.Brutal.Numerics@2026.10.2`. Results quoted from running it are verified against those packages, not against this checkout."
+    },
+    {
+      "path": "docs/api/collections.md",
+      "title": "Brutal.Collections API",
+      "kind": "api",
+      "summary": "All public types in this library are hand-written. The library has ten source files and no `Generated/` folder or `*.gen.cs` file. Verified (`Brutal.Collections/` listing: `FreeList.cs`, `Name/Name.cs`, `Name/Namespace.cs`, `NativeList/INativeList.cs`, `NativeList/NativeList.cs`, `NativeList/NativeListEnumerator.cs`, `NativeList/NativeListOfT.cs`, `NativeList/NativeStrideList.cs`, `Span/NativeStrideSpan.cs`, `Span/ScratchSpan.cs`)."
+    },
+    {
+      "path": "docs/api/concurrency.md",
+      "title": "Brutal.Concurrency API",
+      "kind": "api",
+      "summary": "Results quoted from running `samples/Docs/DocsConcurrency.cs` are verified against `Ahwoo.Brutal.Concurrency@2026.10.2`, not against this checkout."
+    },
+    {
+      "path": "docs/api/core.md",
+      "title": "Brutal.Core API",
+      "kind": "api",
+      "summary": "`Brutal.Core/` holds 25 `.cs` files. 23 are hand-written, `GlobalUsings.cs` holds two global usings, and `Brutal.Core/Enums/EnumArithmetic.gen.cs` is generated. Verified (`Brutal.Core/` directory listing: `Attributes.cs`, `Enums/BitMask.cs`, `Enums/EnumArithmetic.gen.cs`, `Enums/Enum.Info.cs`, `Enums/EnumExtensions.cs`, `Enums/EnumFormatting.cs`, `Enums/EnumMask.cs`, `Extensions/BitOperationsEx.cs`, `Extensions/SpanExtensions.cs`, `Extensions/Utf8Ex.cs`, `GlobalUsings.cs`, `Interfaces/INullable.cs`, `Interfaces/ISpanLike.cs`, `Numerics/IAssociativeArithmeticOperators.cs`, `Platform.cs`, `Pointers/PointerExtensions.cs`, `Pointers/Ptr.cs`, `Pointers/PtrOfT.cs`, `Pointers/PtrPtr.cs`, `Pointers/PtrPtrOfT.cs`, `Types/Bool32.cs`, `Types/Bool8.cs`, `Types/BoolExtensions.cs`, `Types/ByteSize.cs`, `Types/ElementCount.cs`)."
+    },
+    {
+      "path": "docs/api/fmod.enums.md",
+      "title": "Brutal.Fmod public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Fmod --output docs/api/fmod.index.md --enums-output docs/api/fmod.enums.md`"
+    },
+    {
+      "path": "docs/api/fmod.exceptions.md",
+      "title": "Brutal.Fmod naming exceptions",
+      "kind": "api",
+      "summary": "FMOD types and members are PascalCase with no `FMOD_` prefix and no underscores."
+    },
+    {
+      "path": "docs/api/fmod.generated-types.md",
+      "title": "Brutal.Fmod package-only generated types",
+      "kind": "api",
+      "summary": "Fixed-buffer entries are compiler-generated nested types. `compare_types.py` excludes them from the comparison; this page is their explanatory list only."
+    },
+    {
+      "path": "docs/api/fmod.index.md",
+      "title": "Brutal.Fmod public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Fmod --output docs/api/fmod.index.md --enums-output docs/api/fmod.enums.md`"
+    },
+    {
+      "path": "docs/api/fmod.md",
+      "title": "Brutal.Fmod API",
+      "kind": "api",
+      "summary": "```"
+    },
+    {
+      "path": "docs/api/glfw.enums.md",
+      "title": "Brutal.Glfw public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Glfw --output docs/api/glfw.index.md --enums-output docs/api/glfw.enums.md`"
+    },
+    {
+      "path": "docs/api/glfw.index.md",
+      "title": "Brutal.Glfw public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Glfw --output docs/api/glfw.index.md --enums-output docs/api/glfw.enums.md`"
+    },
+    {
+      "path": "docs/api/glfw.md",
+      "title": "Brutal.Glfw API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents `Brutal.Glfw/` source. Verified (`Brutal.Glfw/` tree, no `.csproj` in the repository root). `samples/Docs/DocsGlfw.cs` pins `Ahwoo.Brutal.Glfw@2026.10.5`, `Ahwoo.Brutal.Core@2026.10.4`, and `Ahwoo.Brutal.Numerics@2026.10.2`. Results quoted from running it are verified against those packages, not against this checkout."
+    },
+    {
+      "path": "docs/api/gli.enums.md",
+      "title": "Brutal.Gli public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Gli --output docs/api/gli.index.md --enums-output docs/api/gli.enums.md`"
+    },
+    {
+      "path": "docs/api/gli.index.md",
+      "title": "Brutal.Gli public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Gli --output docs/api/gli.index.md --enums-output docs/api/gli.enums.md`"
+    },
+    {
+      "path": "docs/api/gli.md",
+      "title": "Brutal.Gli API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents `Brutal.Gli/` source. Verified (`find` at the repository root: no `.sln`, `.csproj`, or `Directory.*` files). `samples/Docs/DocsGli.cs` pins `Ahwoo.Brutal.Gli@2026.10.2`. Results quoted from running it are verified against that package, not against this checkout."
+    },
+    {
+      "path": "docs/api/gltf.enums.md",
+      "title": "Brutal.Gltf public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Gltf --output docs/api/gltf.index.md --enums-output docs/api/gltf.enums.md`"
+    },
+    {
+      "path": "docs/api/gltf.index.md",
+      "title": "Brutal.Gltf public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Gltf --output docs/api/gltf.index.md --enums-output docs/api/gltf.enums.md`"
+    },
+    {
+      "path": "docs/api/gltf.md",
+      "title": "Brutal.Gltf API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents `Brutal.Gltf/`. Verified (repository root contains no `.sln`, `.csproj` or `Directory.*` files). `samples/Docs/DocsGltf.cs` pins `Ahwoo.Brutal.Gltf@2026.10.3`. Results quoted from running it are verified against that package, not against this checkout. Verified (`dotnet build samples/Docs/DocsGltf.cs` succeeded, `dotnet run samples/Docs/DocsGltf.cs` printed `154 checks, 0 failed` and exited 0)."
+    },
+    {
+      "path": "docs/api/imgui-abstractions.enums.md",
+      "title": "Brutal.ImGui.Abstractions public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImGui.Abstractions --output docs/api/imgui-abstractions.index.md --enums-output docs/api/imgui-abstractions.enums.md`"
+    },
+    {
+      "path": "docs/api/imgui-abstractions.index.md",
+      "title": "Brutal.ImGui.Abstractions public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImGui.Abstractions --output docs/api/imgui-abstractions.index.md --enums-output docs/api/imgui-abstractions.enums.md`"
+    },
+    {
+      "path": "docs/api/imgui-addons-api.md",
+      "title": "ImGui add-on API",
+      "kind": "api",
+      "summary": "```"
+    },
+    {
+      "path": "docs/api/imgui-backends.enums.md",
+      "title": "Brutal.ImGui.Backends public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImGui.Backends --output docs/api/imgui-backends.index.md --enums-output docs/api/imgui-backends.enums.md`"
+    },
+    {
+      "path": "docs/api/imgui-backends.index.md",
+      "title": "Brutal.ImGui.Backends public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImGui.Backends --output docs/api/imgui-backends.index.md --enums-output docs/api/imgui-backends.enums.md`"
+    },
+    {
+      "path": "docs/api/imgui-extensions.enums.md",
+      "title": "Brutal.ImGui.Extensions public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImGui.Extensions --output docs/api/imgui-extensions.index.md --enums-output docs/api/imgui-extensions.enums.md`"
+    },
+    {
+      "path": "docs/api/imgui-extensions.index.md",
+      "title": "Brutal.ImGui.Extensions public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImGui.Extensions --output docs/api/imgui-extensions.index.md --enums-output docs/api/imgui-extensions.enums.md`"
+    },
+    {
+      "path": "docs/api/imgui-freetype.enums.md",
+      "title": "Brutal.ImGui.FreeType public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImGui.FreeType --output docs/api/imgui-freetype.index.md --enums-output docs/api/imgui-freetype.enums.md`"
+    },
+    {
+      "path": "docs/api/imgui-freetype.index.md",
+      "title": "Brutal.ImGui.FreeType public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImGui.FreeType --output docs/api/imgui-freetype.index.md --enums-output docs/api/imgui-freetype.enums.md`"
+    },
+    {
+      "path": "docs/api/imgui.enums.md",
+      "title": "Brutal.ImGui public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImGui --output docs/api/imgui.index.md --enums-output docs/api/imgui.enums.md`"
+    },
+    {
+      "path": "docs/api/imgui.exceptions.md",
+      "title": "Brutal.ImGui naming exceptions",
+      "kind": "api",
+      "summary": "Dear ImGui and stb types keep their `Im`/`stb`/`stbrp` prefix; methods and properties are PascalCase. Generated struct fields and enum members preserve native names."
+    },
+    {
+      "path": "docs/api/imgui.generated-types.md",
+      "title": "Brutal.ImGui package-only generated types",
+      "kind": "api",
+      "summary": "Fixed-buffer entries are compiler-generated nested types. `compare_types.py` excludes them from the comparison; this page is their explanatory list only."
+    },
+    {
+      "path": "docs/api/imgui.index.md",
+      "title": "Brutal.ImGui public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImGui --output docs/api/imgui.index.md --enums-output docs/api/imgui.enums.md`"
+    },
+    {
+      "path": "docs/api/imgui.md",
+      "title": "Brutal.ImGui API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the six source trees. Verified (no `.sln` or `.csproj` in the repository root). `samples/Docs/DocsImGui.cs` pins `Ahwoo.BRUTAL.ImGui@2026.10.3`, `Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3`, and `Ahwoo.BRUTAL.ImPlot@2026.10.3`. Results quoted from running it are verified against those packages, not against this checkout."
+    },
+    {
+      "path": "docs/api/implot.enums.md",
+      "title": "Brutal.ImPlot public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImPlot --output docs/api/implot.index.md --enums-output docs/api/implot.enums.md`"
+    },
+    {
+      "path": "docs/api/implot.generated-types.md",
+      "title": "Brutal.ImPlot package-only generated types",
+      "kind": "api",
+      "summary": "Fixed-buffer entries are compiler-generated nested types. `compare_types.py` excludes them from the comparison; this page is their explanatory list only."
+    },
+    {
+      "path": "docs/api/implot.index.md",
+      "title": "Brutal.ImPlot public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ImPlot --output docs/api/implot.index.md --enums-output docs/api/implot.enums.md`"
+    },
+    {
+      "path": "docs/api/interop.md",
+      "title": "Brutal.Interop API",
+      "kind": "api",
+      "summary": "This page documents the five public types in `Brutal.Interop/`, and the folder contains no project file. Verified (`Brutal.Interop/` contains `IInteropHandle.cs`, `InteropHandleAttribute.cs`, `InteropHandleMarshaller.cs`, `InteropStringMarshaller.cs`, and `InteropNullableStringMarshaller.cs`, and no `.csproj`, `.sln`, or `Directory.*` file)."
+    },
+    {
+      "path": "docs/api/jolt.enums.md",
+      "title": "Brutal.Jolt public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Jolt --output docs/api/jolt.index.md --enums-output docs/api/jolt.enums.md`"
+    },
+    {
+      "path": "docs/api/jolt.exceptions.md",
+      "title": "Brutal.Jolt naming exceptions",
+      "kind": "api",
+      "summary": "Jolt types and members are PascalCase. Generated PInvoke entry points keep the `Type_Method` form."
+    },
+    {
+      "path": "docs/api/jolt.generated-types.md",
+      "title": "Brutal.Jolt package-only generated types",
+      "kind": "api",
+      "summary": "Fixed-buffer entries are compiler-generated nested types. `compare_types.py` excludes them from the comparison; this page is their explanatory list only."
+    },
+    {
+      "path": "docs/api/jolt.index.md",
+      "title": "Brutal.Jolt public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Jolt --output docs/api/jolt.index.md --enums-output docs/api/jolt.enums.md`"
+    },
+    {
+      "path": "docs/api/jolt.md",
+      "title": "Brutal.Jolt API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the `Brutal.Jolt/` source. Verified (`Brutal.Jolt/` tree; no `.sln` or `.csproj` in the repository root). `samples/Docs/DocsJolt.cs` pins `Ahwoo.BRUTAL.Jolt@2026.10.4`. Results quoted from running it are verified against that package, not against this checkout. Verified against the package (`dotnet run samples/Docs/DocsJolt.cs`, 77 checks, all passed, Windows 10.0.26200, CPU only)."
+    },
+    {
+      "path": "docs/api/ktx.enums.md",
+      "title": "Brutal.Ktx public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Ktx --output docs/api/ktx.index.md --enums-output docs/api/ktx.enums.md`"
+    },
+    {
+      "path": "docs/api/ktx.index.md",
+      "title": "Brutal.Ktx public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Ktx --output docs/api/ktx.index.md --enums-output docs/api/ktx.enums.md`"
+    },
+    {
+      "path": "docs/api/ktx.md",
+      "title": "Brutal.Ktx API",
+      "kind": "api",
+      "summary": "The checkout has no project files. This page documents `Brutal.Ktx/` source. Results quoted from `samples/Docs/DocsKtx.cs` are verified against `Ahwoo.Brutal.Ktx@2026.10.2`, not against this checkout. Verified (repository root listing: no `.sln`, `.csproj`, or `Directory.*` file)."
+    },
+    {
+      "path": "docs/api/localization.md",
+      "title": "Brutal.Localization API",
+      "kind": "api",
+      "summary": "```"
+    },
+    {
+      "path": "docs/api/logging.md",
+      "title": "Brutal.Logging API",
+      "kind": "api",
+      "summary": "All four source files are hand-written. The public surface is 14 types: five in `Brutal.Logging` and nine in `Brutal.Logging.Internal`. The nine internal-namespace types carry `[EditorBrowsable(EditorBrowsableState.Never)]` and exist for the compiler and for the level methods. Verified (`Brutal.Logging/LogString.cs`, the attributes, reflection over `Brutal.Logging.dll` in `Ahwoo.Brutal.Logging` 2026.10.2 listed exactly the 14 types in the index below)."
+    },
+    {
+      "path": "docs/api/memory.md",
+      "title": "Brutal.Memory API",
+      "kind": "api",
+      "summary": "All public types in this library are hand-written. The library has three source files and no `Generated/` folder or `*.gen.cs` file. Verified (`Brutal.Memory/` contains `Mem.cs`, `PtrOwner.cs` and `Partition/IPartitioner.cs`)."
+    },
+    {
+      "path": "docs/api/meshoptimizer.enums.md",
+      "title": "Brutal.MeshOptimizer public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.MeshOptimizer --output docs/api/meshoptimizer.index.md --enums-output docs/api/meshoptimizer.enums.md`"
+    },
+    {
+      "path": "docs/api/meshoptimizer.index.md",
+      "title": "Brutal.MeshOptimizer public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.MeshOptimizer --output docs/api/meshoptimizer.index.md --enums-output docs/api/meshoptimizer.enums.md`"
+    },
+    {
+      "path": "docs/api/meshoptimizer.md",
+      "title": "Brutal.MeshOptimizer API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the source in `Brutal.MeshOptimizer/`. Verified (`find` at the repository root: no `.sln`, `.csproj`, or `Directory.*` files). `samples/Docs/DocsMeshOptimizer.cs` pins `Ahwoo.Brutal.MeshOptimizer@2026.10.2`. Results quoted from running it are verified against that package, not against this checkout."
+    },
+    {
+      "path": "docs/api/monitor-common.md",
+      "title": "Brutal.Monitor.Common API",
+      "kind": "api",
+      "summary": "The library has four public types, all hand-written and all in one namespace. The other four types in the assembly are internal: `CrashTailRing`, `MonitorFileNames`, `ProcessResponseReader` and `ProcessExtension`. They are documented on the [concept page](../concepts/monitor-common.md) because they define the crash-tail file format and the run-file naming rules, but they are not part of the public surface. Verified (`Brutal.Monitor.Common/Shared.cs`, `CrashTail.cs`, `MonitorFileNames.cs`, `ProcessResponseReader.cs`, `ProcessExtension.cs`)."
+    },
+    {
+      "path": "docs/api/monitor-host.enums.md",
+      "title": "Brutal.Monitor.Host public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Monitor.Host --output docs/api/monitor-host.index.md --enums-output docs/api/monitor-host.enums.md`"
+    },
+    {
+      "path": "docs/api/monitor-host.index.md",
+      "title": "Brutal.Monitor.Host public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Monitor.Host --output docs/api/monitor-host.index.md --enums-output docs/api/monitor-host.enums.md`"
+    },
+    {
+      "path": "docs/api/monitor-host.md",
+      "title": "Brutal.Monitor.Host API",
+      "kind": "api",
+      "summary": "The library has three public types, all hand-written, in two namespaces. The assembly also has three internal types, `BackgroundLogWriter`, `LogArchiver` and `MonitorLogger`, which are documented on the [concept page](../concepts/monitor-host.md) because they define the writer, the archiver and the `ILogger` behavior. Verified (`Brutal.Monitor.Host/Monitor.cs`, `Monitor`; `Brutal.Monitor.Host/Logging/MonitorLogger.cs`, `MonitorLoggerProvider`, `MonitorLoggingStats`, `MonitorLogger`; `Brutal.Monitor.Host/Logging/BackgroundLogWriter.cs`, `BackgroundLogWriter`, `LogArchiver`)."
+    },
+    {
+      "path": "docs/api/native-file-dialog.enums.md",
+      "title": "Brutal.NativeFileDialog public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.NativeFileDialog --output docs/api/native-file-dialog.index.md --enums-output docs/api/native-file-dialog.enums.md`"
+    },
+    {
+      "path": "docs/api/native-file-dialog.index.md",
+      "title": "Brutal.NativeFileDialog public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.NativeFileDialog --output docs/api/native-file-dialog.index.md --enums-output docs/api/native-file-dialog.enums.md`"
+    },
+    {
+      "path": "docs/api/native-file-dialog.md",
+      "title": "Brutal.NativeFileDialog API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the two source files in `Brutal.NativeFileDialog/`. Verified (the repository root holds no `.sln`, `.csproj`, `.props` or `.targets` file). The library declares eight public types: one static class, one nested enum and six structs. It declares no interfaces, delegates or generated types. Verified (`Brutal.NativeFileDialog/NativeFileDialog.cs`, `NativeFileDialog`, `Result`; `Brutal.NativeFileDialog/NativeFileDialogTypes.cs`, six structs)."
+    },
+    {
+      "path": "docs/api/notcurses.enums.md",
+      "title": "Brutal.NotCurses public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.NotCurses --output docs/api/notcurses.index.md --enums-output docs/api/notcurses.enums.md`"
+    },
+    {
+      "path": "docs/api/notcurses.index.md",
+      "title": "Brutal.NotCurses public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.NotCurses --output docs/api/notcurses.index.md --enums-output docs/api/notcurses.enums.md`"
+    },
+    {
+      "path": "docs/api/notcurses.md",
+      "title": "Brutal.NotCurses API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents `Brutal.NotCurses/` source. Verified (no `.csproj` or `.sln` in the repository root). `samples/Docs/DocsNotCurses.cs` pins `Ahwoo.Brutal.NotCurses@2026.10.1`, `Ahwoo.Brutal.Core@2026.10.4`, and `Ahwoo.Brutal.Numerics@2026.10.2`. Results quoted from running it are verified against those packages, not against this checkout."
+    },
+    {
+      "path": "docs/api/numerics.enums.md",
+      "title": "Brutal.Numerics public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Numerics --output docs/api/numerics.index.md --enums-output docs/api/numerics.enums.md`"
+    },
+    {
+      "path": "docs/api/numerics.index.md",
+      "title": "Brutal.Numerics public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Numerics --output docs/api/numerics.index.md --enums-output docs/api/numerics.enums.md`"
+    },
+    {
+      "path": "docs/api/numerics.md",
+      "title": "Brutal.Numerics API",
+      "kind": "api",
+      "summary": "`Brutal.Numerics/` holds 381 `.cs` files. 365 of them are `*.gen.cs`, and 16 are hand-written. Verified (`find Brutal.Numerics -name '*.cs'` returns 381, `find Brutal.Numerics -name '*.gen.cs'` returns 365)."
+    },
+    {
+      "path": "docs/api/openal.enums.md",
+      "title": "Brutal.OpenAl public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.OpenAl --output docs/api/openal.index.md --enums-output docs/api/openal.enums.md`"
+    },
+    {
+      "path": "docs/api/openal.index.md",
+      "title": "Brutal.OpenAl public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.OpenAl --output docs/api/openal.index.md --enums-output docs/api/openal.enums.md`"
+    },
+    {
+      "path": "docs/api/openal.md",
+      "title": "Brutal.OpenAl API",
+      "kind": "api",
+      "summary": "```"
+    },
+    {
+      "path": "docs/api/opengl.enums.md",
+      "title": "Brutal.OpenGl public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.OpenGl --output docs/api/opengl.index.md --enums-output docs/api/opengl.enums.md`"
+    },
+    {
+      "path": "docs/api/opengl.index.md",
+      "title": "Brutal.OpenGl public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.OpenGl --output docs/api/opengl.index.md --enums-output docs/api/opengl.enums.md`"
+    },
+    {
+      "path": "docs/api/opengl.md",
+      "title": "Brutal.OpenGl API",
+      "kind": "api",
+      "summary": "```"
+    },
+    {
+      "path": "docs/api/raknet.enums.md",
+      "title": "Brutal.RakNet public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.RakNet --output docs/api/raknet.index.md --enums-output docs/api/raknet.enums.md`"
+    },
+    {
+      "path": "docs/api/raknet.index.md",
+      "title": "Brutal.RakNet public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.RakNet --output docs/api/raknet.index.md --enums-output docs/api/raknet.enums.md`"
+    },
+    {
+      "path": "docs/api/raknet.md",
+      "title": "Brutal.RakNet API",
+      "kind": "api",
+      "summary": "The checkout has no project file. The 30 public types fall into three groups: generated RakNet bindings under `Brutal.RakNet/Generated/`, hand-written partials for the address and socket structs, and two utility types under `Brutal.RakNetApi.Utility`. Verified (`Brutal.RakNet/Generated/`, `Brutal.RakNet/Manual/`, repository root listing with no `.csproj`, `.sln`, or `Directory.*` file)."
+    },
+    {
+      "path": "docs/api/render-mesh.enums.md",
+      "title": "Brutal.Render.Mesh public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Render.Mesh --output docs/api/render-mesh.index.md --enums-output docs/api/render-mesh.enums.md`"
+    },
+    {
+      "path": "docs/api/render-mesh.index.md",
+      "title": "Brutal.Render.Mesh public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Render.Mesh --output docs/api/render-mesh.index.md --enums-output docs/api/render-mesh.enums.md`"
+    },
+    {
+      "path": "docs/api/render-mesh.md",
+      "title": "Brutal.Render.Mesh API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the three source files in `Brutal.Render.Mesh/`. Verified (repository root contains no `.sln`, `.csproj` or `Directory.*` files). `samples/Docs/DocsRenderMesh.cs` pins `Ahwoo.Brutal.Render.Mesh@2026.10.2`. Results quoted from running it are verified against that package, not against this checkout. Verified (`dotnet run samples/Docs/DocsRenderMesh.cs`, exit 0, 137 assertions printed)."
+    },
+    {
+      "path": "docs/api/renderdoc-imgui.enums.md",
+      "title": "Brutal.RenderDoc.ImGui public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.RenderDoc.ImGui --output docs/api/renderdoc-imgui.index.md --enums-output docs/api/renderdoc-imgui.enums.md`"
+    },
+    {
+      "path": "docs/api/renderdoc-imgui.index.md",
+      "title": "Brutal.RenderDoc.ImGui public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.RenderDoc.ImGui --output docs/api/renderdoc-imgui.index.md --enums-output docs/api/renderdoc-imgui.enums.md`"
+    },
+    {
+      "path": "docs/api/renderdoc-imgui.md",
+      "title": "Brutal.RenderDoc.ImGui API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents `Brutal.RenderDoc.ImGui/RenderDocWindow.cs`. The package declares one public type, no public enum, no interface, no delegate and no generated type. Verified (`python docs/tools/gen_type_index.py` output recorded in the full type index below; `samples/Docs/DocsRenderDocImGui.cs` asserts `Assembly.GetExportedTypes()` contains only `RenderDocWindow`)."
+    },
+    {
+      "path": "docs/api/renderdoc.enums.md",
+      "title": "Brutal.RenderDoc public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.RenderDoc --output docs/api/renderdoc.index.md --enums-output docs/api/renderdoc.enums.md`"
+    },
+    {
+      "path": "docs/api/renderdoc.index.md",
+      "title": "Brutal.RenderDoc public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.RenderDoc --output docs/api/renderdoc.index.md --enums-output docs/api/renderdoc.enums.md`"
+    },
+    {
+      "path": "docs/api/renderdoc.md",
+      "title": "Brutal.RenderDoc API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents `Brutal.RenderDoc/`. Verified (repository root contains no `.sln`, `.csproj` or `Directory.*` files). `samples/Docs/DocsRenderDoc.cs` pins `Ahwoo.Brutal.RenderDoc@2026.10.3`. Results quoted from running it are verified against that package, not against this checkout. Verified (`dotnet build samples/Docs/DocsRenderDoc.cs` and `dotnet run samples/Docs/DocsRenderDoc.cs`, exit 0, 47 assertions printed)."
+    },
+    {
+      "path": "docs/api/sdl-image.enums.md",
+      "title": "Brutal.Sdl.Image public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Sdl.Image --output docs/api/sdl-image.index.md --enums-output docs/api/sdl-image.enums.md`"
+    },
+    {
+      "path": "docs/api/sdl-image.index.md",
+      "title": "Brutal.Sdl.Image public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Sdl.Image --output docs/api/sdl-image.index.md --enums-output docs/api/sdl-image.enums.md`"
+    },
+    {
+      "path": "docs/api/sdl-image.md",
+      "title": "Brutal.Sdl.Image API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the `Brutal.Sdl.Image/` source. Verified (no `.sln` or `.csproj` in the repository root). `samples/Docs/DocsSdlImage.cs` pins `Ahwoo.BRUTAL.Sdl.Image@2026.10.3`. Results quoted from running it are verified against that package, not against this checkout."
+    },
+    {
+      "path": "docs/api/sdl-mixer.enums.md",
+      "title": "Brutal.Sdl.Mixer public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Sdl.Mixer --output docs/api/sdl-mixer.index.md --enums-output docs/api/sdl-mixer.enums.md`"
+    },
+    {
+      "path": "docs/api/sdl-mixer.index.md",
+      "title": "Brutal.Sdl.Mixer public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Sdl.Mixer --output docs/api/sdl-mixer.index.md --enums-output docs/api/sdl-mixer.enums.md`"
+    },
+    {
+      "path": "docs/api/sdl-mixer.md",
+      "title": "Brutal.Sdl.Mixer API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the `Brutal.Sdl.Mixer/` source. Verified (no `.sln` or `.csproj` in the repository root). `samples/Docs/DocsSdlMixer.cs` pins `Ahwoo.Brutal.Sdl.Mixer@2026.10.3`. Results quoted from running it are verified against that package, not against this checkout. The run passed every check and exited 0, and a copy with the native DLL removed printed `SKIPPED: ...` and exited 0. Verified against the package (`dotnet run samples/Docs/DocsSdlMixer.cs`)."
+    },
+    {
+      "path": "docs/api/sdl-ttf.enums.md",
+      "title": "Brutal.Sdl.Ttf public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Sdl.Ttf --output docs/api/sdl-ttf.index.md --enums-output docs/api/sdl-ttf.enums.md`"
+    },
+    {
+      "path": "docs/api/sdl-ttf.index.md",
+      "title": "Brutal.Sdl.Ttf public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Sdl.Ttf --output docs/api/sdl-ttf.index.md --enums-output docs/api/sdl-ttf.enums.md`"
+    },
+    {
+      "path": "docs/api/sdl-ttf.md",
+      "title": "Brutal.Sdl.Ttf API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents `Brutal.Sdl.Ttf/` source and the pinned package. `samples/Docs/DocsSdlTtf.cs` pins `Ahwoo.Brutal.Sdl.Ttf@2026.10.3`. Results quoted from running it are verified against that package, not against this checkout."
+    },
+    {
+      "path": "docs/api/sdl.enums.md",
+      "title": "Brutal.Sdl public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Sdl --output docs/api/sdl.index.md --enums-output docs/api/sdl.enums.md`"
+    },
+    {
+      "path": "docs/api/sdl.exceptions.md",
+      "title": "Brutal.Sdl naming exceptions",
+      "kind": "api",
+      "summary": "SDL types keep the `Sdl` prefix; methods and properties are PascalCase. Generated struct fields preserve snake_case and C names."
+    },
+    {
+      "path": "docs/api/sdl.generated-types.md",
+      "title": "Brutal.Sdl package-only generated types",
+      "kind": "api",
+      "summary": "Fixed-buffer entries are compiler-generated nested types. `compare_types.py` excludes them from the comparison; this page is their explanatory list only."
+    },
+    {
+      "path": "docs/api/sdl.index.md",
+      "title": "Brutal.Sdl public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Sdl --output docs/api/sdl.index.md --enums-output docs/api/sdl.enums.md`"
+    },
+    {
+      "path": "docs/api/sdl.md",
+      "title": "Brutal.Sdl API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the `Brutal.Sdl/` source. Verified (`Brutal.Sdl/` tree; no `.sln` or `.csproj` in the repository root). `samples/Docs/DocsSdl.cs` pins `Ahwoo.Brutal.Sdl@2026.10.3`. Results quoted from running it are verified against that package, not against this checkout."
+    },
+    {
+      "path": "docs/api/shaderc.enums.md",
+      "title": "Brutal.ShaderC public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ShaderC --output docs/api/shaderc.index.md --enums-output docs/api/shaderc.enums.md`"
+    },
+    {
+      "path": "docs/api/shaderc.index.md",
+      "title": "Brutal.ShaderC public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.ShaderC --output docs/api/shaderc.index.md --enums-output docs/api/shaderc.enums.md`"
+    },
+    {
+      "path": "docs/api/shaderc.md",
+      "title": "Brutal.ShaderC API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the source in `Brutal.ShaderC/`. Verified (`find` at the repository root: no `.sln`, `.csproj`, or `Directory.*` files). `samples/Docs/DocsShaderC.cs` pins `Ahwoo.Brutal.ShaderC@2026.10.3` with `Ahwoo.Brutal.Core@2026.10.4`, `Ahwoo.Brutal.Interop@2026.10.2`, `Ahwoo.Brutal.Memory@2026.10.2`, and `Ahwoo.Brutal.Strings@2026.10.2`. Behavior confirmed by running the sample is verified against those packages, not against this checkout."
+    },
+    {
+      "path": "docs/api/slang.enums.md",
+      "title": "Brutal.Slang public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Slang --output docs/api/slang.index.md --enums-output docs/api/slang.enums.md`"
+    },
+    {
+      "path": "docs/api/slang.index.md",
+      "title": "Brutal.Slang public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Slang --output docs/api/slang.index.md --enums-output docs/api/slang.enums.md`"
+    },
+    {
+      "path": "docs/api/slang.md",
+      "title": "Brutal.Slang API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the source in `Brutal.Slang/`. Verified (`find` at the repository root: no `.sln`, `.csproj`, or `Directory.*` files). `samples/Docs/DocsSlang.cs` pins `Ahwoo.Brutal.Slang@2026.10.3` with `Ahwoo.Brutal.Core@2026.10.4`, `Ahwoo.Brutal.Interop@2026.10.2`, and `Ahwoo.Brutal.Strings@2026.10.2`. Behavior confirmed by running the sample is verified against those packages, not against this checkout."
+    },
+    {
+      "path": "docs/api/stb.enums.md",
+      "title": "Brutal.Stb public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Stb --output docs/api/stb.index.md --enums-output docs/api/stb.enums.md`"
+    },
+    {
+      "path": "docs/api/stb.index.md",
+      "title": "Brutal.Stb public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Stb --output docs/api/stb.index.md --enums-output docs/api/stb.enums.md`"
+    },
+    {
+      "path": "docs/api/stb.md",
+      "title": "Brutal.Stb API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents `Brutal.Stb/` source and the pinned package. `samples/Docs/DocsStb.cs` pins `Ahwoo.Brutal.Stb@2026.10.3`, `Ahwoo.Brutal.Strings@2026.10.2`, and `Ahwoo.Brutal.Numerics@2026.10.2`. Results quoted from running it are verified against that package, not against this checkout."
+    },
+    {
+      "path": "docs/api/strings.md",
+      "title": "Brutal.Strings API",
+      "kind": "api",
+      "summary": "Signatures below use the library's own aliases: `Char8` is `byte`, `Char16` is `char`, `String8View` is `ReadOnlySpan<byte>`, `String16View` is `ReadOnlySpan<char>`, and `String16` is `string`. Verified (`Brutal.Strings/GlobalUsings.cs`, the alias list)."
+    },
+    {
+      "path": "docs/api/texture-abstractions.enums.md",
+      "title": "Brutal.Texture.Abstractions public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Texture.Abstractions --output docs/api/texture-abstractions.index.md --enums-output docs/api/texture-abstractions.enums.md`"
+    },
+    {
+      "path": "docs/api/texture-abstractions.index.md",
+      "title": "Brutal.Texture.Abstractions public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Texture.Abstractions --output docs/api/texture-abstractions.index.md --enums-output docs/api/texture-abstractions.enums.md`"
+    },
+    {
+      "path": "docs/api/texture-abstractions.md",
+      "title": "Brutal.Texture.Abstractions API",
+      "kind": "api",
+      "summary": "All public types in this library are hand-written. The library has eleven source files under `Extensions/`, `Format/`, `ITextureImplementations/`, `Layout/` and `Upload/`, with no `Generated/` folder and no `*.gen.cs` file. Verified (`Brutal.Texture.Abstractions/` file listing)."
+    },
+    {
+      "path": "docs/api/texture.enums.md",
+      "title": "Brutal.Texture public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Texture --output docs/api/texture.index.md --enums-output docs/api/texture.enums.md`"
+    },
+    {
+      "path": "docs/api/texture.index.md",
+      "title": "Brutal.Texture public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Texture --output docs/api/texture.index.md --enums-output docs/api/texture.enums.md`"
+    },
+    {
+      "path": "docs/api/texture.md",
+      "title": "Brutal.Texture API",
+      "kind": "api",
+      "summary": "The type sets were compared with `python docs/tools/compare_types.py --package-id Ahwoo.Brutal.Texture --version 2026.10.3 --assembly Brutal.Texture --library Brutal.Texture`, which reported `checkout types: 39`, `package types: 39`, `missing from checkout index: 0`, and `missing from package: 0`."
+    },
+    {
+      "path": "docs/api/vulkan-abstractions-api.md",
+      "title": "Vulkan Abstractions API",
+      "kind": "api",
+      "summary": "All 103 types in this namespace are hand-written. There is no `Generated/` folder in `Brutal.Vulkan.Abstractions`. Verified (`Brutal.Vulkan.Abstractions/` tree; `docs/api/vulkan-abstractions.index.md`)."
+    },
+    {
+      "path": "docs/api/vulkan-abstractions-partitioners-api.md",
+      "title": "Vulkan Abstractions Partitioners API",
+      "kind": "api",
+      "summary": "```"
+    },
+    {
+      "path": "docs/api/vulkan-abstractions.enums.md",
+      "title": "Brutal.Vulkan.Abstractions public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Vulkan.Abstractions --output docs/api/vulkan-abstractions.index.md --enums-output docs/api/vulkan-abstractions.enums.md`"
+    },
+    {
+      "path": "docs/api/vulkan-abstractions.index.md",
+      "title": "Brutal.Vulkan.Abstractions public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Vulkan.Abstractions --output docs/api/vulkan-abstractions.index.md --enums-output docs/api/vulkan-abstractions.enums.md`"
+    },
+    {
+      "path": "docs/api/vulkan-vma-api.md",
+      "title": "Vulkan VMA API",
+      "kind": "api",
+      "summary": "```"
+    },
+    {
+      "path": "docs/api/vulkan-vma.enums.md",
+      "title": "Brutal.Vulkan.Vma public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Vulkan.Vma --output docs/api/vulkan-vma.index.md --enums-output docs/api/vulkan-vma.enums.md`"
+    },
+    {
+      "path": "docs/api/vulkan-vma.generated-types.md",
+      "title": "Brutal.Vulkan.Vma package-only generated types",
+      "kind": "api",
+      "summary": "Fixed-buffer entries are compiler-generated nested types. `compare_types.py` excludes them from the comparison; this page is their explanatory list only."
+    },
+    {
+      "path": "docs/api/vulkan-vma.index.md",
+      "title": "Brutal.Vulkan.Vma public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Vulkan.Vma --output docs/api/vulkan-vma.index.md --enums-output docs/api/vulkan-vma.enums.md`"
+    },
+    {
+      "path": "docs/api/vulkan.enums.md",
+      "title": "Brutal.Vulkan public enum members",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Vulkan --output docs/api/vulkan.index.md --enums-output docs/api/vulkan.enums.md`"
+    },
+    {
+      "path": "docs/api/vulkan.exceptions.md",
+      "title": "Brutal.Vulkan naming exceptions",
+      "kind": "api",
+      "summary": "Vulkan spec types keep `Vk`/`StdVideo`; methods, properties, and enum members are PascalCase. Generated struct fields preserve C names. Constants are SCREAMING_SNAKE_CASE."
+    },
+    {
+      "path": "docs/api/vulkan.generated-types.md",
+      "title": "Brutal.Vulkan package-only generated types",
+      "kind": "api",
+      "summary": "Fixed-buffer entries are compiler-generated nested types. `compare_types.py` excludes them from the comparison; this page is their explanatory list only."
+    },
+    {
+      "path": "docs/api/vulkan.index.md",
+      "title": "Brutal.Vulkan public type index",
+      "kind": "api",
+      "summary": "Command: `python docs/tools/gen_type_index.py Brutal.Vulkan --output docs/api/vulkan.index.md --enums-output docs/api/vulkan.enums.md`"
+    },
+    {
+      "path": "docs/api/vulkan.md",
+      "title": "Brutal.Vulkan API",
+      "kind": "api",
+      "summary": "The checkout has no project files, so this page documents the three source folders. Verified (no `.sln` or `.csproj` in the repository root). `samples/Docs/DocsVulkan.cs` pins `Ahwoo.BRUTAL.Vulkan@2026.10.3`, `Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3`, and `Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3`. Results quoted from running it are verified against those packages, not against this checkout."
+    },
+    {
+      "path": "docs/COMPARISON.md",
+      "title": "Scanner and comparison report",
+      "kind": "reference",
+      "summary": "Generated on 2026-10-28. Tools: `symbol_index.cs`, `gen_type_index.py`, `compare_types.py`, `compare_all.py`, `check_names.py`."
+    },
+    {
+      "path": "docs/concepts/box2d.md",
+      "title": "Box2D rigid bodies",
+      "kind": "concept",
+      "summary": "The checkout has no project files, so this page documents `Brutal.Box2D/` source. Verified (`Brutal.Box2D/` tree, no `.csproj` in the repository root). The sample pins `Ahwoo.Brutal.Box2D@2026.10.2` and `Ahwoo.Brutal.Numerics@2026.10.2`. Behavior confirmed by running it is verified against those packages on Windows x64, not against this checkout."
+    },
+    {
+      "path": "docs/concepts/collections.md",
+      "title": "Collections",
+      "kind": "concept",
+      "summary": "`Brutal.Collections` stores growable lists in unmanaged memory. A list holds a `Ptr` and a byte count. The caller frees the block with `Free` or `Dispose`. Verified (`Brutal.Collections/NativeList/NativeList.cs`, `NativeList.Ptr`, `NativeList.Free`)."
+    },
+    {
+      "path": "docs/concepts/concurrency.md",
+      "title": "Concurrency",
+      "kind": "concept",
+      "summary": "`Brutal.Concurrency` runs units of work on threads taken from the .NET thread pool. A unit of work is any class that implements `IJob` and does its work in `Run()`. Verified (`Brutal.Concurrency/Jobs/IJob.cs`, `IJob.Run`)."
+    },
+    {
+      "path": "docs/concepts/core.md",
+      "title": "Core",
+      "kind": "concept",
+      "summary": "`Brutal.Core` defines the value types the other libraries pass across their own boundaries: byte sizes, element counts, unmanaged pointers, bit masks, ABI booleans and a platform check. Verified (`Brutal.Core/Types/ByteSize.cs`, `ByteSize`, `Brutal.Core/Types/ElementCount.cs`, `ElementCount`, `Brutal.Core/Pointers/PtrOfT.cs`, `Ptr<TValueType>`, `Brutal.Core/Enums/BitMask.cs`, `BitMask<T>`, `Brutal.Core/Types/Bool8.cs`, `Bool8`, `Brutal.Core/Platform.cs`, `Platform`)."
+    },
+    {
+      "path": "docs/concepts/fmod.md",
+      "title": "FMOD audio",
+      "kind": "concept",
+      "summary": "`Brutal.Fmod` binds the FMOD Engine 2.03.08 Core and Studio APIs as typed C# handles and static wrappers. The Core namespace covers systems, sounds, channels, channel groups, DSP, geometry, and 3D reverb. The Studio namespace covers banks, events, event instances, buses, VCAs, and command replay. Verified (`Brutal.Fmod/FmodCoreApi/Generated/Libraries/`, the ten Core files; `Brutal.Fmod/FmodStudioApi/Generated/Libraries/`, the eight Studio files)."
+    },
+    {
+      "path": "docs/concepts/generated-types.md",
+      "title": "Generated types",
+      "kind": "concept",
+      "summary": "Some public types in the pinned packages do not exist in the checkout source. They come from a source generator and from the C# compiler."
+    },
+    {
+      "path": "docs/concepts/glfw.md",
+      "title": "GLFW windows and input",
+      "kind": "concept",
+      "summary": "`Brutal.Glfw` binds native GLFW 3.5.1 and wraps it in a managed object model. The library creates windows and OpenGL or OpenGL ES contexts, reports window and monitor state, routes keyboard, mouse, cursor, joystick, and file-drop events to C# events, and supplies the Vulkan instance extensions and surface helper that a window needs. Verified (`Brutal.Glfw/Manual/Libraries/Glfw.Window.cs`, `GlfwWindow`; `Brutal.Glfw/Generated/Libraries/Glfw.Vulkan.gen.cs`, `VulkanSupported`, `GetRequiredInstanceExtensions`; `Brutal.Glfw/Manual/Libraries/Glfw.Vulkan.cs`, `CreateWindowSurface`)."
+    },
+    {
+      "path": "docs/concepts/gli.md",
+      "title": "GLI textures",
+      "kind": "concept",
+      "summary": "`Brutal.Gli` binds the native GLI texture library. The managed surface is one handle class, `Gli.Texture`, plus the value types its overloads accept: `Gli.Target`, `Gli.Format`, `Gli.Swizzle`, and `Gli.Swizzles`. Verified (`Brutal.Gli/Gli.cs`, `Gli.Texture`, `Brutal.Gli/Types/Target.cs`, `Gli.Target`, `Brutal.Gli/Types/Format.cs`, `Gli.Format`, `Brutal.Gli/Types/Swizzle.cs`, `Gli.Swizzle`, `Gli.Swizzles`)."
+    },
+    {
+      "path": "docs/concepts/gltf.md",
+      "title": "glTF",
+      "kind": "concept",
+      "summary": "`Brutal.Gltf` reads and writes glTF 2.0 assets. It parses JSON `.gltf` text and binary `.glb` files, exposes the document as typed classes generated from the Khronos schemas, loads buffers and images on demand, rewrites loaded geometry between coordinate systems, and writes the result back as `.gltf` or `.glb`. Verified (`Brutal.Gltf/GltfApi/GltfUtility.cs`, `GltfUtility.LoadModel`, `GltfLoader`, `SaveAsGlb`, `Pack`, `Unpack`)."
+    },
+    {
+      "path": "docs/concepts/imgui.md",
+      "title": "Dear ImGui bindings",
+      "kind": "concept",
+      "summary": "`Brutal.ImGui` binds the Dear ImGui C++ immediate-mode GUI library at version 1.92.2 of the `RocketWerkz/imgui` fork, branch `v1.92.2-docking-brutal`. Verified (`Brutal.ImGui/Generated/Macros.gen.cs`, `Constants.IMGUI_VERSION` is `\"1.92.2\"` and `IMGUI_VERSION_NUM` is `19220`; generated doc comments link `github.com/RocketWerkz/imgui/blob/v1.92.2-docking-brutal/imgui.h`)."
+    },
+    {
+      "path": "docs/concepts/interop.md",
+      "title": "Interop handles and UTF-8 strings",
+      "kind": "concept",
+      "summary": "`Brutal.Interop` holds the types that generated bindings in this repository reference at run time: the `[InteropHandle]` attribute on generated handle structs and the `InteropStringMarshaller` type named in `[LibraryImport]` declarations. Verified (`Brutal.Sdl/Generated/Sdl.Handles.gen.cs`, `[InteropHandle]` on `SdlAudioStream`, `Brutal.NotCurses/Generated/NotCurses.gen.cs:20`, `StringMarshallingCustomType = typeof(InteropStringMarshaller)`, `Brutal.RakNet/Generated/Libraries/RakPeerInterface.gen.cs:531`, `Brutal.ShaderC/Generated/ShaderC.gen.cs:254`, `Brutal.Slang/Generated/Slang.gen.cs:12`, same custom marshaller)."
+    },
+    {
+      "path": "docs/concepts/jolt.md",
+      "title": "Jolt rigid body physics",
+      "kind": "concept",
+      "summary": "The checkout has no project files, so this page documents the `Brutal.Jolt/` source. Verified (`Brutal.Jolt/` tree; no `.sln` or `.csproj` in the repository root). Behavior confirmed by the sample is verified against the pinned package, not against this checkout. Verified against the package (`dotnet build` and `dotnet run samples/Docs/DocsJolt.cs`, 77 checks, exit 0, `ALL CHECKS PASSED`, Windows 10.0.26200, CPU only)."
+    },
+    {
+      "path": "docs/concepts/ktx.md",
+      "title": "KTX textures",
+      "kind": "concept",
+      "summary": "`Brutal.Ktx` binds the native KTX library through `[LibraryImport(\"Ktx\")]`. Every checked-in binding names a native entry point such as `ktxTexture2_Create1`, so the managed surface follows the native `ktx*` entry points. Verified (`Brutal.Ktx/Generated/KtxTexture2.gen.cs`, `KtxTexture2.Create`, `Brutal.Ktx/Generated/KtxTexture.gen.cs`, `KtxTexture.CreateFromNamedFile`)."
+    },
+    {
+      "path": "docs/concepts/localization.md",
+      "title": "Localization",
+      "kind": "concept",
+      "summary": "`Brutal.Localization` stores a localizable message as an id, a template string, and named placeholders. A translation can reorder the placeholders, and formatting substitutes the caller's values into the active text. Verified (`Brutal.Localization/LString.cs`, `LString` and `BuildReplacements`, `samples/Docs/DocsLocalization.cs`, printed `PASS arguments follow template positions when the localization reorders placeholders`)."
+    },
+    {
+      "path": "docs/concepts/logging.md",
+      "title": "Logging",
+      "kind": "concept",
+      "summary": "`Brutal.Logging` wraps `Microsoft.Extensions.Logging` in a static registry of named categories. A caller writes `LogCategory.Make(\"Network\").Warning($\"retry {attempt}\")`, and the interpolation is skipped entirely when the category, the level, or global logging is off. Verified (`Brutal.Logging/LogCategory.cs`, `LogCategory.Make` and `LogCategory.Warning`, `Brutal.Logging/LogString.cs`, `LogString<TLevel>` constructor, `samples/Docs/DocsLogging.cs`, observed `levelEvaluations == 0`, `categoryEvaluations == 0`, and `globalEvaluations == 0`)."
+    },
+    {
+      "path": "docs/concepts/memory.md",
+      "title": "Memory",
+      "kind": "concept",
+      "summary": "`Brutal.Memory` allocates, copies, resizes and frees unmanaged memory. Verified (`Brutal.Memory/Mem.cs`, `Mem.Alloc`, `Mem.Copy`, `Mem.Realloc`, `Mem.Free`)."
+    },
+    {
+      "path": "docs/concepts/meshoptimizer.md",
+      "title": "Mesh optimization",
+      "kind": "concept",
+      "summary": "`Brutal.MeshOptimizer` exposes the native meshoptimizer library to managed code. It reorders, simplifies, quantizes, compresses, and measures mesh data on the CPU. Every entry point is a static method on `MeshOptimizer` that takes caller-owned buffers as pointers plus explicit element and byte sizes. The managed surface holds no state between calls. Verified (`Brutal.MeshOptimizer/Generated/MeshOptimizer.cs`, `MeshOptimizer`, all 82 member signatures, no fields or instance members)."
+    },
+    {
+      "path": "docs/concepts/monitor-common.md",
+      "title": "Monitor shared types",
+      "kind": "concept",
+      "summary": "The checkout has no project files, so this page documents the five source files in `Brutal.Monitor.Common/`. Verified (the repository root contains no `.sln`, `.csproj` or `Directory.*` file). `samples/Docs/DocsMonitorCommon.cs` pins `Ahwoo.Brutal.Monitor.Common@2026.10.3`, so results quoted from running it verify the package, not this checkout. Verified (`dotnet run samples/Docs/DocsMonitorCommon.cs`, exit 0, 80 `PASS` lines, `all monitor-common checks passed`)."
+    },
+    {
+      "path": "docs/concepts/monitor-host.md",
+      "title": "Monitor host",
+      "kind": "concept",
+      "summary": "The checkout has three C# files under `Brutal.Monitor.Host/`. The assembly exports three public types, `Monitor`, `MonitorLoggerProvider` and `MonitorLoggingStats`, and keeps `BackgroundLogWriter`, `LogArchiver` and `MonitorLogger` internal. Verified (`python docs/tools/gen_type_index.py` listed the three public types; `Brutal.Monitor.Host/Logging/BackgroundLogWriter.cs`, `LogArchiver`; `Brutal.Monitor.Host/Logging/MonitorLogger.cs`, `MonitorLogger`). The namespace is `Brutal.Monitor`, not `Brutal.Monitor.Host`. The folder name and the assembly name are the only places the `.Host` suffix appears. Verified (`Brutal.Monitor.Host/Monitor.cs`, `namespace Brutal.Monitor`; `Brutal.Monitor.Host/Logging/MonitorLogger.cs`, `namespace Brutal.Monitor.Logging`)."
+    },
+    {
+      "path": "docs/concepts/native-file-dialog.md",
+      "title": "Native file dialogs",
+      "kind": "concept",
+      "summary": "`Brutal.NativeFileDialog` opens the operating system dialogs for opening files, saving a file and picking folders. The library is a wrapper over the `nfd` native library: one static class, one result enum and five argument structs. Verified (`Brutal.NativeFileDialog/NativeFileDialog.cs`, `NativeFileDialog`, `NativeFileDialog.Result`; `Brutal.NativeFileDialog/NativeFileDialogTypes.cs`, `FilterItem`, `FileDialogInfo`, `MultipleFileDialogInfo`, `SaveFileDialogInfo`, `FolderDialogInfo`, `MultipleFolderDialogInfo`)."
+    },
+    {
+      "path": "docs/concepts/notcurses.md",
+      "title": "NotCurses terminal output",
+      "kind": "concept",
+      "summary": "The checkout has no project files, so this page documents `Brutal.NotCurses/` source. Verified (no `.csproj` or `.sln` in the repository root). The sample pins `Ahwoo.Brutal.NotCurses@2026.10.1`, `Ahwoo.Brutal.Core@2026.10.4`, and `Ahwoo.Brutal.Numerics@2026.10.2`, and its results are verified against those packages."
+    },
+    {
+      "path": "docs/concepts/numerics.md",
+      "title": "Numerics",
+      "kind": "concept",
+      "summary": "`Brutal.Numerics` supplies the value types other libraries use for positions, extents, colours, rotations and matrices. A vector is a struct of two, three or four components with the arithmetic operators, the reduction methods and the BCL numeric interfaces already implemented. Verified (`Brutal.Numerics/Vector/float3/float3.gen.cs`, `float3` implements `IVector3<float3, float>`, `Brutal.Numerics/Vector/float3/float3.numerics.gen.cs`, `public partial struct float3 : INumberBase<float3>`, `samples/Docs/DocsNumerics.cs` printed `a=<1, 2, 3>` and `Dot(a,b)=32`)."
+    },
+    {
+      "path": "docs/concepts/openal.md",
+      "title": "OpenAL audio",
+      "kind": "concept",
+      "summary": "`Brutal.OpenAl` binds OpenAL Soft and wraps its object model in typed C# values. The generated layer supplies the `al*` and `alc*` entry points, every `AL_*`/`ALC_*` constant, the enum types, and keyed parameter properties. The hand-written layer supplies device and context lifetimes, buffer and source handles with commands, EFX effect and slot wrappers, the two error latches, debug output, capture, loopback rendering, and managed callback bridges. Verified (`Brutal.OpenAl/Generated/`, `Brutal.OpenAl/Manual/`)."
+    },
+    {
+      "path": "docs/concepts/opengl.md",
+      "title": "OpenGL bindings",
+      "kind": "concept",
+      "summary": "`Brutal.OpenGl` binds the desktop OpenGL API, with `GL_VERSION_*` constants through 4.6. It stores every native entry point in a `delegate* unmanaged[Cdecl]` field on the generated `OpenGl.Native` class, fills those fields from a caller-supplied proc-address loader, and exposes one managed wrapper per OpenGL function on the static `OpenGl` class. Verified (`Brutal.OpenGl/Loader.gen.cs`, `OpenGl.Native`, `OpenGl.LoadPointers`, `Brutal.OpenGl/OpenGl.gen.cs`, `OpenGl`)."
+    },
+    {
+      "path": "docs/concepts/raknet.md",
+      "title": "RakNet networking",
+      "kind": "concept",
+      "summary": "`Brutal.RakNet` exposes the RakNet networking engine to C#. On loopback the engine delivered 32 `PacketReliability.ReliableOrdered` packets in send order on one ordering channel, answered a connected `Ping` so that `GetAveragePing`, `GetLastPing`, and `GetLowestPing` turned non-negative, answered an unconnected `Ping` with `ID_UNCONNECTED_PONG` (id 28), and refused a new connection from a banned address with `ID_CONNECTION_BANNED` (id 23) until `RemoveFromBanList` cleared the entry. Verified (`samples/Docs/DocsRakNet.cs` printed `ReliableOrdered: sent=32 received=32 first=0 last=31 inOrder=True`, `ping after connected Ping: average=15 last=15 lowest=15`, `ping: client received id=28 (UnconnectedPong)`, and `banned client received id=23`)."
+    },
+    {
+      "path": "docs/concepts/render-mesh.md",
+      "title": "Render meshes",
+      "kind": "concept",
+      "summary": "`Brutal.Render.Mesh` produces triangle mesh data and holds it in unmanaged buffers. The library has two halves. `ProcGenMeshLibrary` writes primitive shapes and mesh edits into `NativeStrideList` buffers. `Mesh<TKey>` maps attribute channels to those buffers and holds one optional index buffer. Verified (`Brutal.Render.Mesh/ProcGenMesh.Primitives.cs`, `ProcGenMeshLibrary`, `Brutal.Render.Mesh/Mesh.cs`, `Mesh<TKey>`)."
+    },
+    {
+      "path": "docs/concepts/renderdoc-imgui.md",
+      "title": "RenderDoc ImGui window",
+      "kind": "concept",
+      "summary": "`Brutal.RenderDoc.ImGui` adds one Dear ImGui window that controls `Brutal.RenderDoc` from inside the running application. The package contains a single public type, `RenderDocWindow`, in namespace `Brutal.RenderDocApi`. Verified (`Brutal.RenderDoc.ImGui/RenderDocWindow.cs`, `RenderDocWindow`; the pinned package exports exactly one type, asserted by `samples/Docs/DocsRenderDocImGui.cs`)."
+    },
+    {
+      "path": "docs/concepts/renderdoc.md",
+      "title": "RenderDoc capture control",
+      "kind": "concept",
+      "summary": "`Brutal.RenderDoc` binds RenderDoc's in-application API. The API is not a managed library. It is a native library that the process loads at runtime, and the entry point `RENDERDOC_GetAPI` returns a struct of 27 C function pointers. Verified (`Brutal.RenderDoc/Manual/RenderDoc.manual.cs`, `RenderDoc.TryLoadApi`, `Brutal.RenderDoc/Generated/Structs/RenderDocApi.gen.cs`, `RenderDocApi`)."
+    },
+    {
+      "path": "docs/concepts/sdl-image.md",
+      "title": "SDL_image",
+      "kind": "concept",
+      "summary": "`Brutal.Sdl.Image` binds SDL_image 3 for image loading, saving, format detection, XPM decoding, and animation encode/decode. Loaded still images are returned as core `SdlSurface` pointers or `SdlTexture` handles, and the package reuses the core types instead of defining its own image objects. Verified (`Brutal.Sdl.Image/Generated/SdlImage.PInvoke.gen.cs`, `Load`, `LoadTexture`; `Brutal.Sdl.Image/Generated/SdlImage.Handles.gen.cs`)."
+    },
+    {
+      "path": "docs/concepts/sdl-mixer.md",
+      "title": "SDL_mixer audio mixing",
+      "kind": "concept",
+      "summary": "`Brutal.Sdl.Mixer` binds SDL_mixer 3, the audio playback and mixing layer built on SDL3. The package adds what `Brutal.Sdl` does not provide: decoded audio buffers, one mixer per output, tracks that feed the mixer, groups that post-process track sets, and an on-demand decoder. Verified (`Brutal.Sdl.Mixer/Generated/Libraries/SdlMixer.Ergonomic.gen.cs`, `CreateMixer`, `CreateTrack`, `CreateGroup`, `CreateAudioDecoder`; `Brutal.Sdl/Manual/` contains no mixer file)."
+    },
+    {
+      "path": "docs/concepts/sdl-ttf.md",
+      "title": "SDL_ttf font rendering",
+      "kind": "concept",
+      "summary": "`Brutal.Sdl.Ttf` binds SDL_ttf, the TrueType font renderer that ships with SDL 3. The binding opens font files, configures size, style, hinting, outlines, and script shaping, measures UTF-8 text, renders text or single glyphs to SDL surfaces, and builds `TTF_Text` objects drawn through surface, renderer, or GPU text engines. Verified (`Brutal.Sdl.Ttf/Generated/Libraries/SdlTtf.Ergonomic.gen.cs`, `OpenFont`, `GetStringSize`, `RenderTextSolid`, `CreateSurfaceTextEngine`, `CreateText`)."
+    },
+    {
+      "path": "docs/concepts/sdl.md",
+      "title": "SDL windows, input, and rendering",
+      "kind": "concept",
+      "summary": "`Brutal.Sdl` binds SDL 3 for windowing, input, the event queue, a 2D renderer, joystick and gamepad access, and the SDL Vulkan surface helpers. `Brutal.Sdl` exposes one namespace, `Brutal.SdlApi`. Verified (every `.cs` file under `Brutal.Sdl/` declares `namespace Brutal.SdlApi`; `Brutal.Sdl/GlobalUsings.cs` holds only `using` directives)."
+    },
+    {
+      "path": "docs/concepts/shaderc.md",
+      "title": "Shader compilation",
+      "kind": "concept",
+      "summary": "`Brutal.ShaderC` binds the native shaderc library and turns shader source into SPIR-V. The native entry points are declared with `[LibraryImport(\"shaderc\")]`. Verified (`Brutal.ShaderC/Generated/ShaderC.gen.cs`, `ShaderC.PInvoke`)."
+    },
+    {
+      "path": "docs/concepts/slang.md",
+      "title": "Slang shader compilation",
+      "kind": "concept",
+      "summary": "The checkout has no project files, so this page documents the source in `Brutal.Slang/`. Verified (`find` at the repository root: no `.sln`, `.csproj`, or `Directory.*` files). `samples/Docs/DocsSlang.cs` pins `Ahwoo.Brutal.Slang@2026.10.3` with `Ahwoo.Brutal.Core@2026.10.4`, `Ahwoo.Brutal.Interop@2026.10.2`, and `Ahwoo.Brutal.Strings@2026.10.2`. Behavior confirmed by running the sample is verified against those packages, not against this checkout."
+    },
+    {
+      "path": "docs/concepts/stb.md",
+      "title": "stb image decode and encode",
+      "kind": "concept",
+      "summary": "`Brutal.Stb` binds a native library named `stb` for image decode and encode. Decode reads a file or a byte buffer into an owned pixel buffer with 8-bit, 16-bit, or 32-bit float channels. Encode writes PNG, BMP, TGA, HDR, or JPEG from a caller-supplied pixel span. Verified (`Brutal.Stb/Stb.cs`, `Stb.Load`, `Stb.Load16`, `Stb.LoadF`, `Stb.WritePng`, `Stb.WriteBmp`, `Stb.WriteTga`, `Stb.WriteHdr`, `Stb.WriteJpg`)."
+    },
+    {
+      "path": "docs/concepts/strings.md",
+      "title": "Strings",
+      "kind": "concept",
+      "summary": "> Preview dependency: `Brutal.Strings` requires `Microsoft.Extensions.ObjectPool >= 11.0.0-preview.5.26302.115`. Restore resolves to that preview. The dependency is used: `Brutal.Strings/StringBuilder/StringBuilderPool.cs`, `StringBuilderPool<TChar>` derives from `DefaultObjectPool<StringBuilder<TChar>>` and its policy implements `IPooledObjectPolicy<StringBuilder<TChar>>`. The dependents list covers only the 30 checked package entries and is updated each wave. Direct documented dependents: `Brutal.Logging`, `Brutal.NativeFileDialog`, `Brutal.NotCurses`, `Brutal.OpenAl`, `Brutal.RakNet`, `Brutal.RenderDoc`, `Brutal.ShaderC`, `Brutal.Slang`, `Brutal.Stb`. Transitive documented dependents: `Brutal.Glfw`, `Brutal.Gltf`, `Brutal.Localization`, `Brutal.Monitor.Host`, `Brutal.Texture`, `Brutal.Texture.Abstractions`. Verified (`docs/PACKAGES.md`, nuspec graph, 2026-10-27)."
+    },
+    {
+      "path": "docs/concepts/texture-abstractions.md",
+      "title": "Texture abstractions",
+      "kind": "concept",
+      "summary": "Behavior confirmed by running the sample is verified against the pinned package, not against this checkout."
+    },
+    {
+      "path": "docs/concepts/texture.md",
+      "title": "Textures",
+      "kind": "concept",
+      "summary": "`Brutal.Texture` gives texture data one interface and one file-level entry point. `ITexture` exposes the payload, the extent, the format, and the layer, level, face and dimension counts. Verified (`Brutal.Texture/ITexture.cs`, `ITexture`)."
+    },
+    {
+      "path": "docs/concepts/vulkan.md",
+      "title": "Vulkan instance, device, and memory management",
+      "kind": "concept",
+      "summary": "`Brutal.Vulkan` binds the Vulkan 1.4 registry. The generated tree holds the spec surface: 371 enum files, 1,486 struct files, 56 handle structs, 1,050 `VK` constants, and function-pointer tables per handle. The generated `HEADER_VERSION_COMPLETE` constant encodes 1.4.357. The hand-written layer holds the loader, the instance, physical-device, device, queue, and command-buffer wrappers, the allocator callback container, and the error type. Verified (`Brutal.Vulkan/Generated/` and `Brutal.Vulkan/Manual/` file sets; counts from those directories; `Brutal.Vulkan/Generated/Constants/VK.gen.cs`, `HEADER_VERSION_COMPLETE`)."
+    },
+    {
+      "path": "docs/FINAL_REPORT.md",
+      "title": "BRUTAL documentation final report",
+      "kind": "reference",
+      "summary": "Generated: 2026-10-28. All 48 package entries are covered. Every managed-source library has a concept page, API page, generated type index, and sample, except `Brutal.Maths`, which is documented inside the `numerics` family. Native-only `Brutal.FreeType`, `Brutal.ZLib`, and `*.Native` packages have no managed pages. Coverage is tracked in `PACKAGES.md` and `STATUS.md`. Samples run against pinned packages because the checkout has no project files."
+    },
+    {
+      "path": "docs/GLOSSARY.md",
+      "title": "BRUTAL glossary",
+      "kind": "reference",
+      "summary": "Canonical names used across these pages. Each entry cites the source that defines it."
+    },
+    {
+      "path": "docs/INDEX.md",
+      "title": "BRUTAL documentation index",
+      "kind": "reference",
+      "summary": "Read this page first. It lists every documentation page, what it covers, and when to read it."
+    },
+    {
+      "path": "docs/INFERENCES.md",
+      "title": "Inferences awaiting review",
+      "kind": "reference",
+      "summary": "Claims that cannot be confirmed or refuted by a deterministic sample but affect how a game builder should use the library. Every other inference was converted into a sample assertion or dropped during triage."
+    },
+    {
+      "path": "docs/LARGE_LIBS_PLAN.md",
+      "title": "Large-library documentation plan",
+      "kind": "reference",
+      "summary": "This plan covers the five largest libraries by type count: Vulkan, Jolt, ImGui, Fmod, and Sdl. It defines the page contract and records the Fmod and Sdl pilot results."
+    },
+    {
+      "path": "docs/LICENSE.md",
+      "title": "BRUTAL license and attribution",
+      "kind": "reference",
+      "summary": "This page quotes the distribution terms in [LICENSE.txt](../LICENSE.txt) and [NOTICE.txt](../NOTICE.txt). It is a reading aid, not legal advice."
+    },
+    {
+      "path": "docs/NAMING_TESTS.md",
+      "title": "Naming-rule precision checks",
+      "kind": "reference",
+      "summary": "Generated on 2026-10-28. Mutation = prefix `9`, which every rule rejects."
+    },
+    {
+      "path": "docs/OUTLINE.md",
+      "title": "BRUTAL documentation outline (Phase 0)",
+      "kind": "reference",
+      "summary": "Status: Phase 2b core tier complete, awaiting review. Phase 3 has not started."
+    },
+    {
+      "path": "docs/PACKAGES.md",
+      "title": "Packages",
+      "kind": "reference",
+      "summary": "Latest published NuGet versions and nuspec dependency ranges for every documented package."
+    },
+    {
+      "path": "docs/PINVOKE_NAMES.md",
+      "title": "P/Invoke native-name validation",
+      "kind": "reference",
+      "summary": "Generated on 2026-10-28 by `python docs/tools/validate_pinvoke_names.py`."
+    },
+    {
+      "path": "docs/PROMPT.md",
+      "title": "Task: Write agent-facing documentation for the BRUTAL framework",
+      "kind": "reference",
+      "summary": "BRUTAL is a C# game development framework (repo root: this directory). It has demos but no real documentation. Write documentation that a coding agent can read before building a game with BRUTAL, so the agent does not need to read the framework source."
+    },
+    {
+      "path": "docs/SIZES.md",
+      "title": "BRUTAL library size table",
+      "kind": "reference",
+      "summary": "Generated by `docs/tools/lib_sizes.py`. Counts come from `docs/tools/gen_type_index.py` and a public-declaration scan. `Methods` counts public method and constructor declarations, including generated ones, and is an approximate declaration count."
+    },
+    {
+      "path": "docs/STATUS.md",
+      "title": "BRUTAL documentation status",
+      "kind": "reference",
+      "summary": "Updated: 2026-12-01. Generated on: 2026-12-01. Phase 2c complete. Phase 3a complete. Phase 3b complete. All 48 package entries documented."
+    },
+    {
+      "path": "docs/TEMPLATES.md",
+      "title": "BRUTAL documentation templates",
+      "kind": "reference",
+      "summary": "Subagents read this file before writing. Do not restate these rules in briefs."
+    }
+  ],
+  "symbols": [
+    {
+      "path": "docs/symbols/Brutal.Box2D.symbols.txt",
+      "library": "Brutal.Box2D",
+      "concept": "docs/concepts/box2d.md",
+      "lines": 1308,
+      "bytes": 133745
+    },
+    {
+      "path": "docs/symbols/Brutal.Collections.symbols.txt",
+      "library": "Brutal.Collections",
+      "concept": "docs/concepts/collections.md",
+      "lines": 147,
+      "bytes": 16732
+    },
+    {
+      "path": "docs/symbols/Brutal.Concurrency.symbols.txt",
+      "library": "Brutal.Concurrency",
+      "concept": "docs/concepts/concurrency.md",
+      "lines": 66,
+      "bytes": 7785
+    },
+    {
+      "path": "docs/symbols/Brutal.Core.symbols.txt",
+      "library": "Brutal.Core",
+      "concept": "docs/concepts/core.md",
+      "lines": 338,
+      "bytes": 34270
+    },
+    {
+      "path": "docs/symbols/Brutal.Fmod.symbols.txt",
+      "library": "Brutal.Fmod",
+      "concept": "docs/concepts/fmod.md",
+      "lines": 4124,
+      "bytes": 527271
+    },
+    {
+      "path": "docs/symbols/Brutal.FreeType.symbols.txt",
+      "library": "Brutal.FreeType",
+      "concept": "docs/INDEX.md",
+      "lines": 0,
+      "bytes": 0
+    },
+    {
+      "path": "docs/symbols/Brutal.Glfw.symbols.txt",
+      "library": "Brutal.Glfw",
+      "concept": "docs/concepts/glfw.md",
+      "lines": 1356,
+      "bytes": 154871
+    },
+    {
+      "path": "docs/symbols/Brutal.Gli.symbols.txt",
+      "library": "Brutal.Gli",
+      "concept": "docs/concepts/gli.md",
+      "lines": 275,
+      "bytes": 29030
+    },
+    {
+      "path": "docs/symbols/Brutal.Gltf.symbols.txt",
+      "library": "Brutal.Gltf",
+      "concept": "docs/concepts/gltf.md",
+      "lines": 746,
+      "bytes": 80810
+    },
+    {
+      "path": "docs/symbols/Brutal.ImGui.Abstractions.symbols.txt",
+      "library": "Brutal.ImGui.Abstractions",
+      "concept": "docs/concepts/imgui.md",
+      "lines": 178,
+      "bytes": 24216
+    },
+    {
+      "path": "docs/symbols/Brutal.ImGui.Backends.symbols.txt",
+      "library": "Brutal.ImGui.Backends",
+      "concept": "docs/concepts/imgui.md",
+      "lines": 66,
+      "bytes": 8607
+    },
+    {
+      "path": "docs/symbols/Brutal.ImGui.Extensions.symbols.txt",
+      "library": "Brutal.ImGui.Extensions",
+      "concept": "docs/concepts/imgui.md",
+      "lines": 28,
+      "bytes": 5330
+    },
+    {
+      "path": "docs/symbols/Brutal.ImGui.FreeType.symbols.txt",
+      "library": "Brutal.ImGui.FreeType",
+      "concept": "docs/concepts/imgui.md",
+      "lines": 23,
+      "bytes": 3317
+    },
+    {
+      "path": "docs/symbols/Brutal.ImGui.symbols.txt",
+      "library": "Brutal.ImGui",
+      "concept": "docs/concepts/imgui.md",
+      "lines": 7935,
+      "bytes": 954852
+    },
+    {
+      "path": "docs/symbols/Brutal.ImPlot.symbols.txt",
+      "library": "Brutal.ImPlot",
+      "concept": "docs/concepts/imgui.md",
+      "lines": 2389,
+      "bytes": 369254
+    },
+    {
+      "path": "docs/symbols/Brutal.Interop.symbols.txt",
+      "library": "Brutal.Interop",
+      "concept": "docs/concepts/interop.md",
+      "lines": 18,
+      "bytes": 2074
+    },
+    {
+      "path": "docs/symbols/Brutal.Jolt.symbols.txt",
+      "library": "Brutal.Jolt",
+      "concept": "docs/concepts/jolt.md",
+      "lines": 12942,
+      "bytes": 1679229
+    },
+    {
+      "path": "docs/symbols/Brutal.Ktx.symbols.txt",
+      "library": "Brutal.Ktx",
+      "concept": "docs/concepts/ktx.md",
+      "lines": 897,
+      "bytes": 97814
+    },
+    {
+      "path": "docs/symbols/Brutal.Localization.symbols.txt",
+      "library": "Brutal.Localization",
+      "concept": "docs/concepts/localization.md",
+      "lines": 142,
+      "bytes": 20455
+    },
+    {
+      "path": "docs/symbols/Brutal.Logging.symbols.txt",
+      "library": "Brutal.Logging",
+      "concept": "docs/concepts/logging.md",
+      "lines": 51,
+      "bytes": 6042
+    },
+    {
+      "path": "docs/symbols/Brutal.Maths.symbols.txt",
+      "library": "Brutal.Maths",
+      "concept": "docs/concepts/numerics.md",
+      "lines": 21,
+      "bytes": 2876
+    },
+    {
+      "path": "docs/symbols/Brutal.Memory.symbols.txt",
+      "library": "Brutal.Memory",
+      "concept": "docs/concepts/memory.md",
+      "lines": 42,
+      "bytes": 4287
+    },
+    {
+      "path": "docs/symbols/Brutal.MeshOptimizer.symbols.txt",
+      "library": "Brutal.MeshOptimizer",
+      "concept": "docs/concepts/meshoptimizer.md",
+      "lines": 120,
+      "bytes": 23584
+    },
+    {
+      "path": "docs/symbols/Brutal.Monitor.Common.symbols.txt",
+      "library": "Brutal.Monitor.Common",
+      "concept": "docs/concepts/monitor-common.md",
+      "lines": 22,
+      "bytes": 2357
+    },
+    {
+      "path": "docs/symbols/Brutal.Monitor.Host.symbols.txt",
+      "library": "Brutal.Monitor.Host",
+      "concept": "docs/concepts/monitor-host.md",
+      "lines": 35,
+      "bytes": 4074
+    },
+    {
+      "path": "docs/symbols/Brutal.NativeFileDialog.symbols.txt",
+      "library": "Brutal.NativeFileDialog",
+      "concept": "docs/concepts/native-file-dialog.md",
+      "lines": 45,
+      "bytes": 5854
+    },
+    {
+      "path": "docs/symbols/Brutal.NotCurses.symbols.txt",
+      "library": "Brutal.NotCurses",
+      "concept": "docs/concepts/notcurses.md",
+      "lines": 1935,
+      "bytes": 241939
+    },
+    {
+      "path": "docs/symbols/Brutal.Numerics.symbols.txt",
+      "library": "Brutal.Numerics",
+      "concept": "docs/concepts/numerics.md",
+      "lines": 5958,
+      "bytes": 650852
+    },
+    {
+      "path": "docs/symbols/Brutal.OpenAl.symbols.txt",
+      "library": "Brutal.OpenAl",
+      "concept": "docs/concepts/openal.md",
+      "lines": 2345,
+      "bytes": 262948
+    },
+    {
+      "path": "docs/symbols/Brutal.OpenGl.symbols.txt",
+      "library": "Brutal.OpenGl",
+      "concept": "docs/concepts/opengl.md",
+      "lines": 3250,
+      "bytes": 374300
+    },
+    {
+      "path": "docs/symbols/Brutal.RakNet.symbols.txt",
+      "library": "Brutal.RakNet",
+      "concept": "docs/concepts/raknet.md",
+      "lines": 399,
+      "bytes": 50972
+    },
+    {
+      "path": "docs/symbols/Brutal.Render.Mesh.symbols.txt",
+      "library": "Brutal.Render.Mesh",
+      "concept": "docs/concepts/render-mesh.md",
+      "lines": 89,
+      "bytes": 12847
+    },
+    {
+      "path": "docs/symbols/Brutal.RenderDoc.ImGui.symbols.txt",
+      "library": "Brutal.RenderDoc.ImGui",
+      "concept": "docs/concepts/renderdoc-imgui.md",
+      "lines": 5,
+      "bytes": 532
+    },
+    {
+      "path": "docs/symbols/Brutal.RenderDoc.symbols.txt",
+      "library": "Brutal.RenderDoc",
+      "concept": "docs/concepts/renderdoc.md",
+      "lines": 213,
+      "bytes": 23918
+    },
+    {
+      "path": "docs/symbols/Brutal.Sdl.Image.symbols.txt",
+      "library": "Brutal.Sdl.Image",
+      "concept": "docs/concepts/sdl-image.md",
+      "lines": 276,
+      "bytes": 37165
+    },
+    {
+      "path": "docs/symbols/Brutal.Sdl.Mixer.symbols.txt",
+      "library": "Brutal.Sdl.Mixer",
+      "concept": "docs/concepts/sdl-mixer.md",
+      "lines": 409,
+      "bytes": 51974
+    },
+    {
+      "path": "docs/symbols/Brutal.Sdl.symbols.txt",
+      "library": "Brutal.Sdl",
+      "concept": "docs/concepts/sdl.md",
+      "lines": 5512,
+      "bytes": 609252
+    },
+    {
+      "path": "docs/symbols/Brutal.Sdl.Ttf.symbols.txt",
+      "library": "Brutal.Sdl.Ttf",
+      "concept": "docs/concepts/sdl-ttf.md",
+      "lines": 442,
+      "bytes": 54992
+    },
+    {
+      "path": "docs/symbols/Brutal.ShaderC.symbols.txt",
+      "library": "Brutal.ShaderC",
+      "concept": "docs/concepts/shaderc.md",
+      "lines": 372,
+      "bytes": 45791
+    },
+    {
+      "path": "docs/symbols/Brutal.Slang.symbols.txt",
+      "library": "Brutal.Slang",
+      "concept": "docs/concepts/slang.md",
+      "lines": 1897,
+      "bytes": 248620
+    },
+    {
+      "path": "docs/symbols/Brutal.Stb.symbols.txt",
+      "library": "Brutal.Stb",
+      "concept": "docs/concepts/stb.md",
+      "lines": 56,
+      "bytes": 5964
+    },
+    {
+      "path": "docs/symbols/Brutal.Strings.symbols.txt",
+      "library": "Brutal.Strings",
+      "concept": "docs/concepts/strings.md",
+      "lines": 294,
+      "bytes": 38405
+    },
+    {
+      "path": "docs/symbols/Brutal.Texture.Abstractions.symbols.txt",
+      "library": "Brutal.Texture.Abstractions",
+      "concept": "docs/concepts/texture-abstractions.md",
+      "lines": 123,
+      "bytes": 16993
+    },
+    {
+      "path": "docs/symbols/Brutal.Texture.symbols.txt",
+      "library": "Brutal.Texture",
+      "concept": "docs/concepts/texture.md",
+      "lines": 461,
+      "bytes": 54863
+    },
+    {
+      "path": "docs/symbols/Brutal.Vulkan.Abstractions.symbols.txt",
+      "library": "Brutal.Vulkan.Abstractions",
+      "concept": "docs/concepts/vulkan.md",
+      "lines": 714,
+      "bytes": 109063
+    },
+    {
+      "path": "docs/symbols/Brutal.Vulkan.symbols.txt",
+      "library": "Brutal.Vulkan",
+      "concept": "docs/concepts/vulkan.md",
+      "lines": 21587,
+      "bytes": 2783818
+    },
+    {
+      "path": "docs/symbols/Brutal.Vulkan.Vma.symbols.txt",
+      "library": "Brutal.Vulkan.Vma",
+      "concept": "docs/concepts/vulkan.md",
+      "lines": 490,
+      "bytes": 81240
+    },
+    {
+      "path": "docs/symbols/Brutal.ZLib.symbols.txt",
+      "library": "Brutal.ZLib",
+      "concept": "docs/INDEX.md",
+      "lines": 0,
+      "bytes": 0
+    }
+  ],
+  "samples": [
+    {
+      "path": "samples/Demo/DemoBox2D.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Box2D@2026.10.2",
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.OpenGl@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Demo/DemoGltfViewer.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Gltf@2026.10.3",
+        "Ahwoo.Brutal.MeshOptimizer@2026.10.2",
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.OpenGl@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Demo/DemoImGui.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.ImGui@2026.10.3",
+        "Ahwoo.Brutal.ImGui.Backends@2026.10.3",
+        "Ahwoo.Brutal.ImGui.FreeType@2026.10.3",
+        "Ahwoo.Brutal.ImPlot@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.Numerics@2026.10.2",
+        "Ahwoo.Brutal.OpenGl@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Demo/DemoJolt.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Jolt@2026.10.4",
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.OpenGl@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Demo/DemoRenderDoc.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.OpenGl@2026.10.2",
+        "Ahwoo.Brutal.RenderDoc@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Demo/DemoSdl.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Sdl@2026.10.3",
+        "Ahwoo.Brutal.Sdl.Image@2026.10.3",
+        "Ahwoo.Brutal.Sdl.Mixer@2026.10.3",
+        "Ahwoo.Brutal.Sdl.Ttf@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Demo/DemoTexturedQuad.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.Ktx@2026.10.2",
+        "Ahwoo.Brutal.OpenGl@2026.10.2",
+        "Ahwoo.Brutal.Texture@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Demo/DemoVulkan.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Vulkan@2026.10.3",
+        "Ahwoo.Brutal.Vulkan.Abstractions@2026.10.3",
+        "Ahwoo.Brutal.Vulkan.Vma@2026.10.3",
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.ShaderC@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Memory@2026.10.2",
+        "Ahwoo.Brutal.Numerics@2026.10.2",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsBox2D.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Box2D@2026.10.2",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsCollections.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Collections@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsConcurrency.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Concurrency@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsCore.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsFmod.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Fmod@2026.10.4",
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsGlfw.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsGli.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Gli@2026.10.2",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsGltf.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Gltf@2026.10.3",
+        "Ahwoo.Brutal.Texture@2026.10.3",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsImGui.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.BRUTAL.ImGui@2026.10.3",
+        "Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3",
+        "Ahwoo.BRUTAL.ImPlot@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsInterop.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.BRUTAL.Interop@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsJolt.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.BRUTAL.Jolt@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsKtx.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Ktx@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsLocalization.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Localization@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Logging@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsLogging.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Logging@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsMemory.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Memory@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsMeshOptimizer.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.MeshOptimizer@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsMonitorCommon.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Monitor.Common@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsMonitorHost.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Monitor.Host@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsNativeFileDialog.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.NativeFileDialog@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsNotCurses.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.NotCurses@2026.10.1",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsNumerics.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Numerics@2026.10.2",
+        "Ahwoo.Brutal.Maths@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsOpenAl.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.OpenAl@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsOpenGl.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.OpenGl@2026.10.2",
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsRakNet.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.RakNet@2026.10.3",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsRenderDoc.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.RenderDoc@2026.10.3",
+        "Ahwoo.Brutal.Logging@2026.10.3",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsRenderDocImGui.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.BRUTAL.RenderDoc.ImGui@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsRenderMesh.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Render.Mesh@2026.10.2",
+        "Ahwoo.Brutal.Collections@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Memory@2026.10.2",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsSdl.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Sdl@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsSdlImage.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.BRUTAL.Sdl.Image@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsSdlMixer.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Sdl.Mixer@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsSdlTtf.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Sdl.Ttf@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsShaderC.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.ShaderC@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Interop@2026.10.2",
+        "Ahwoo.Brutal.Memory@2026.10.2",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsSlang.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Slang@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Interop@2026.10.2",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsStb.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Stb@2026.10.3",
+        "Ahwoo.Brutal.Strings@2026.10.2",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsStrings.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Strings@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsTexture.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Texture@2026.10.3",
+        "Ahwoo.Brutal.Texture.Abstractions@2026.10.3",
+        "Ahwoo.BRUTAL.Vulkan@2026.10.3",
+        "Ahwoo.Brutal.Stb@2026.10.3",
+        "Ahwoo.Brutal.Ktx@2026.10.2",
+        "Ahwoo.Brutal.Gli@2026.10.2",
+        "Ahwoo.Brutal.Interop@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsTextureAbstractions.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.Brutal.Texture.Abstractions@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Memory@2026.10.2",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Docs/DocsVulkan.cs",
+      "documentation": true,
+      "packages": [
+        "Ahwoo.BRUTAL.Vulkan@2026.10.3",
+        "Ahwoo.BRUTAL.Vulkan.Abstractions@2026.10.3",
+        "Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloBox2D.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Box2D@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloCollections.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Collections@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloConcurrency.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Concurrency@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloCore.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloFmod.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Fmod@2026.10.4",
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloGlfw.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloGli.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Gli@2026.10.2",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloGltf.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Gltf@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloImGui.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.ImGui@2026.10.3",
+        "Ahwoo.Brutal.ImGui.Backends@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.Numerics@2026.10.2",
+        "Ahwoo.Brutal.OpenGl@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloImGuiAbstractions.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.ImGui.Abstractions@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.ImGui@2026.10.3",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloImGuiExtensions.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.ImGui.Extensions@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.ImGui@2026.10.3",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloImGuiFreeType.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.ImGui@2026.10.3",
+        "Ahwoo.Brutal.ImGui.FreeType@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloImPlot.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.ImGui@2026.10.3",
+        "Ahwoo.Brutal.ImPlot@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloJolt.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Jolt@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloKtx.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Ktx@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloLocalization.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Localization@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloLogging.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Logging@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloMaths.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Maths@2026.10.3",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloMemory.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Memory@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloMeshOptimizer.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.MeshOptimizer@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloMonitorHost.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Monitor.Host@2026.10.3",
+        "Ahwoo.Brutal.Monitor.Common@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloNativeFileDialog.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.NativeFileDialog@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloNotCurses.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.NotCurses@2026.10.1",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloNumerics.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloOpenAl.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.OpenAl@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloOpenGl.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Glfw@2026.10.5",
+        "Ahwoo.Brutal.OpenGl@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloRakNet.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.RakNet@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloRenderDoc.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.RenderDoc@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloRenderDocImGui.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.ImGui@2026.10.3",
+        "Ahwoo.Brutal.RenderDoc@2026.10.3",
+        "Ahwoo.Brutal.RenderDoc.ImGui@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloRenderMesh.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Render.Mesh@2026.10.2",
+        "Ahwoo.Brutal.Collections@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloSdl.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Sdl@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloSdlImage.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Sdl@2026.10.3",
+        "Ahwoo.Brutal.Sdl.Image@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloSdlMixer.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Sdl@2026.10.3",
+        "Ahwoo.Brutal.Sdl.Mixer@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloSdlTtf.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Sdl@2026.10.3",
+        "Ahwoo.Brutal.Sdl.Ttf@2026.10.3"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloShaderC.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.ShaderC@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloSlang.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Slang@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloStb.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Stb@2026.10.3",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloStrings.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloTexture.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Texture@2026.10.3",
+        "Ahwoo.Brutal.Texture.Abstractions@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloVulkan.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Vulkan@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Strings@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloVulkanAbstractions.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Vulkan@2026.10.3",
+        "Ahwoo.Brutal.Vulkan.Abstractions@2026.10.3",
+        "Ahwoo.Brutal.Collections@2026.10.2",
+        "Ahwoo.Brutal.Core@2026.10.4",
+        "Ahwoo.Brutal.Numerics@2026.10.2"
+      ]
+    },
+    {
+      "path": "samples/Hello/HelloVulkanVma.cs",
+      "documentation": false,
+      "packages": [
+        "Ahwoo.Brutal.Vulkan@2026.10.3",
+        "Ahwoo.Brutal.Vulkan.Vma@2026.10.3",
+        "Ahwoo.Brutal.Core@2026.10.4"
+      ]
+    }
+  ],
+  "counts": {
+    "docs": 180,
+    "symbols": 48,
+    "symbol_lines": 80141,
+    "symbol_bytes": 9955184,
+    "samples": 88,
+    "doc_samples": 38
+  }
+}

@@ -1,0 +1,399 @@
+Brutal.RakNetApi|struct|-|AddressOrGUID|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|constructor|AddressOrGUID|AddressOrGUID(RakNetGUID guid)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|constructor|AddressOrGUID|AddressOrGUID(SystemAddress systemAddress)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|AddressOrGUID|AddressOrGUID From(RakNetGUID guid)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|AddressOrGUID|AddressOrGUID From(SystemAddress address)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|AddressOrGUID|String ToString(Boolean appendPort, Char delimiter)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|property|AddressOrGUID|AddressOrGUID UnassignedGuid|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|AddressOrGUID|RakNetGUID RakNetGuid|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|AddressOrGUID|SystemAddress SystemAddress|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|AddressSystemAddress|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|AddressSystemAddress|SockaddrIn Addr4|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum|-|ConnectionAttemptResult|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionAttemptResult|ConnectionAttemptResult AlreadyConnectedToEndpoint = 3|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionAttemptResult|ConnectionAttemptResult CannotResolveDomainName = 2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionAttemptResult|ConnectionAttemptResult ConnectionAttemptAlreadyInProgress = 4|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionAttemptResult|ConnectionAttemptResult ConnectionAttemptStarted = 0|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionAttemptResult|ConnectionAttemptResult InvalidParameter = 1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionAttemptResult|ConnectionAttemptResult SecurityInitializationFailed = 5|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum|-|ConnectionState|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionState|ConnectionState IsConnected = 2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionState|ConnectionState IsConnecting = 1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionState|ConnectionState IsDisconnected = 5|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionState|ConnectionState IsDisconnecting = 3|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionState|ConnectionState IsNotConnected = 6|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionState|ConnectionState IsPending = 0|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|ConnectionState|ConnectionState IsSilentlyDisconnecting = 4|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum|-|DefaultMessageIDTypes|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AdvertiseSystem = 29|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AlreadyConnected = 18|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AutopatcherCannotDownloadOriginalUnmodifiedFiles = 54|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AutopatcherCreationList = 49|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AutopatcherDeletionList = 50|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AutopatcherFinished = 56|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AutopatcherFinishedInternal = 55|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AutopatcherGetChangelistSinceDate = 48|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AutopatcherGetPatch = 51|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AutopatcherPatchList = 52|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AutopatcherRepositoryFatalError = 53|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes AutopatcherRestartApplication = 57|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes CloudGetRequest = 117|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes CloudGetResponse = 118|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes CloudPostRequest = 115|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes CloudReleaseRequest = 116|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes CloudServerToServerCommand = 120|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes CloudSubscriptionNotification = 121|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes CloudUnsubscribeRequest = 119|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ConnectedPing = 0|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ConnectedPong = 3|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ConnectionAttemptFailed = 17|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ConnectionBanned = 23|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ConnectionLost = 22|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ConnectionRequest = 9|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ConnectionRequestAccepted = 16|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes DdtDownloadRequest = 37|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes DetectLostConnections = 4|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes DisconnectionNotification = 21|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes DownloadProgress = 30|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2InformFcmguid = 85|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2NewHost = 82|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2RequestFcmguid = 83|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2RespondConnectionCount = 84|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2UpdateMinTotalConnectionCount = 86|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2UpdateUserContext = 126|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2VerifiedJoinAccepted = 90|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2VerifiedJoinCapable = 88|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2VerifiedJoinFailed = 89|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2VerifiedJoinRejected = 91|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Fcm2VerifiedJoinStart = 87|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes FileListReferencePush = 75|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes FileListReferencePushAck = 36|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes FileListTransferFile = 35|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes FileListTransferHeader = 34|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes IncompatibleProtocolVersion = 25|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes InvalidPassword = 24|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes IpRecentlyConnected = 26|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes LibVoice = 122|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes LightspeedIntegration = 107|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Lobby2SendMessage = 80|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Lobby2ServerError = 81|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes LobbyGeneral = 72|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatAlreadyInProgress = 65|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatClientReady = 61|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatConnectAtTime = 59|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatConnectionToTargetLost = 64|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatGetMostRecentPort = 60|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatPunchthroughFailed = 66|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatPunchthroughRequest = 58|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatPunchthroughSucceeded = 67|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatRequestBoundAddresses = 124|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatRespondBoundAddresses = 125|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatTargetNotConnected = 62|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatTargetUnresponsive = 63|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatTypeDetectionRequest = 96|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NatTypeDetectionResult = 97|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NewIncomingConnection = 19|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes NoFreeIncomingConnections = 20|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes OpenConnectionReply1 = 6|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes OpenConnectionReply2 = 8|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes OpenConnectionRequest1 = 5|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes OpenConnectionRequest2 = 7|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes OurSystemRequiresSecurity = 11|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes OutOfBandInternal = 13|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes PublicKeyMismatch = 12|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RakvoiceCloseChannel = 46|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RakvoiceData = 47|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RakvoiceOpenChannelReply = 45|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RakvoiceOpenChannelRequest = 44|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ReadyEventAllSet = 70|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ReadyEventForceAllSet = 76|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ReadyEventQuery = 71|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ReadyEventSet = 68|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ReadyEventUnset = 69|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RelayPlugin = 123|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RemoteConnectionLost = 32|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RemoteDisconnectionNotification = 31|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RemoteNewIncomingConnection = 33|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RemoteSystemRequiresPublicKey = 10|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ReplicaManagerConstruction = 39|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ReplicaManagerDownloadComplete = 43|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ReplicaManagerDownloadStarted = 42|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ReplicaManagerScopeChange = 40|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes ReplicaManagerSerialize = 41|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Reserved3 = 127|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Reserved4 = 128|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Reserved5 = 129|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Reserved6 = 130|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Reserved7 = 131|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Reserved8 = 132|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Reserved9 = 133|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RoomsExecuteFunc = 77|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RoomsHandleChange = 79|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RoomsLogonStatus = 78|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Router2ForwardingEstablished = 100|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Router2ForwardingNoPath = 99|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Router2Internal = 98|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Router2Rerouted = 101|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RpcPlugin = 74|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes RpcRemoteError = 73|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes SndReceiptAcked = 14|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes SndReceiptLoss = 15|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Sqlite3Exec = 93|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Sqlite3UnknownDb = 94|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes SqlliteLogger = 95|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TeamBalancerInternal = 102|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TeamBalancerRequestedTeamFull = 103|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TeamBalancerRequestedTeamLocked = 104|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TeamBalancerTeamAssigned = 106|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TeamBalancerTeamRequestedCancelled = 105|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes Timestamp = 27|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TransportString = 38|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TwoWayAuthenticationIncomingChallengeFailure = 111|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TwoWayAuthenticationIncomingChallengeSuccess = 109|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TwoWayAuthenticationNegotiation = 114|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TwoWayAuthenticationOutgoingChallengeFailure = 112|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TwoWayAuthenticationOutgoingChallengeSuccess = 110|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes TwoWayAuthenticationOutgoingChallengeTimeout = 113|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes UdpProxyGeneral = 92|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes UnconnectedPing = 1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes UnconnectedPingOpenConnections = 2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes UnconnectedPong = 28|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes UserPacketEnum = 134|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|DefaultMessageIDTypes|DefaultMessageIDTypes XboxLobby = 108|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|InAddr|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|InAddr|SUnInAddr SUn|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|Packet|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|Packet|UInt32 BitSize|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|Packet|Byte* Data|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|Packet|Bool8 DeleteData|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|Packet|RakNetGUID Guid|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|Packet|UInt32 Length|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|Packet|SystemAddress SystemAddress|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|Packet|Bool8 WasGeneratedLocally|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum|-|PacketPriority|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketPriority|PacketPriority HighPriority = 1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketPriority|PacketPriority ImmediatePriority = 0|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketPriority|PacketPriority LowPriority = 3|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketPriority|PacketPriority MediumPriority = 2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketPriority|PacketPriority NumberOfPriorities = 4|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum|-|PacketReliability|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketReliability|PacketReliability NumberOfReliabilities = 8|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketReliability|PacketReliability Reliable = 2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketReliability|PacketReliability ReliableOrdered = 3|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketReliability|PacketReliability ReliableOrderedWithAckReceipt = 7|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketReliability|PacketReliability ReliableSequenced = 4|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketReliability|PacketReliability ReliableWithAckReceipt = 6|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketReliability|PacketReliability Unreliable = 0|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketReliability|PacketReliability UnreliableSequenced = 1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PacketReliability|PacketReliability UnreliableWithAckReceipt = 5|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|PublicKey|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|PublicKey|Byte* MyPrivateKey|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|PublicKey|Byte* MyPublicKey|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|PublicKey|PublicKeyMode PublicKeyMode|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|PublicKey|Byte* RemoteServerPublicKey|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum|-|PublicKeyMode|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PublicKeyMode|PublicKeyMode AcceptAnyPublicKey = 1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PublicKeyMode|PublicKeyMode InsecureConnection = 0|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PublicKeyMode|PublicKeyMode UseKnownPublicKey = 2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|PublicKeyMode|PublicKeyMode UseTwoWayAuthentication = 3|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|RNS2EventHandler|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum|-|RNS2Type|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|RNS2Type|RNS2Type Chrome = 3|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|RNS2Type|RNS2Type Linux = 8|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|RNS2Type|RNS2Type Ps3 = 1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|RNS2Type|RNS2Type Ps4 = 2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|RNS2Type|RNS2Type Vita = 4|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|RNS2Type|RNS2Type Windows = 7|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|RNS2Type|RNS2Type WindowsStore8 = 0|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|RNS2Type|RNS2Type Xbox360 = 5|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|RNS2Type|RNS2Type Xbox720 = 6|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|RakNetGUID|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakNetGUID|Boolean Equals(RakNetGUID other)|public sealed|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakNetGUID|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakNetGUID|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakNetGUID|String ToString()|public virtual|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetGUID|UInt64 G|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetGUID|UInt16 SystemIndex|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetGUID|RakNetGUID UNASSIGNED_RAKNET_GUID|public readonly|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|class|-|RakNetLibrary|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|constructor|RakNetLibrary|RakNetLibrary()|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakNetLibrary|RakPeerInstance CreateInstance()|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|RakNetSocket2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetSocket2|SystemAddress BoundAddress|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetSocket2|RNS2EventHandler* EventHandler|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetSocket2|RNS2Type SocketType|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetSocket2|UInt32 UserConnectionSocketIndex|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|RakNetStatistics|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|UInt64 BPSLimitByCongestionControl|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|UInt64 BPSLimitByOutgoingBandwidthLimit|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|UInt64 BytesInResendBuffer|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|RakNetStatistics.<BytesInSendBuffer>e__FixedBuffer BytesInSendBuffer|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|UInt64 ConnectionStartTime|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|Bool8 IsLimitedByCongestionControl|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|Bool8 IsLimitedByOutgoingBandwidthLimit|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|RakNetStatistics.<MessageInSendBuffer>e__FixedBuffer MessageInSendBuffer|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|UInt32 MessagesInResendBuffer|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|Single PacketlossLastSecond|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|Single PacketlossTotal|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|RakNetStatistics.<RunningTotal>e__FixedBuffer RunningTotal|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics|RakNetStatistics.<ValueOverLastSecond>e__FixedBuffer ValueOverLastSecond|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|RakNetStatistics.<BytesInSendBuffer>e__FixedBuffer|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics.<BytesInSendBuffer>e__FixedBuffer|Double FixedElementField|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|RakNetStatistics.<MessageInSendBuffer>e__FixedBuffer|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics.<MessageInSendBuffer>e__FixedBuffer|UInt32 FixedElementField|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|RakNetStatistics.<RunningTotal>e__FixedBuffer|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics.<RunningTotal>e__FixedBuffer|UInt64 FixedElementField|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|RakNetStatistics.<ValueOverLastSecond>e__FixedBuffer|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|RakNetStatistics.<ValueOverLastSecond>e__FixedBuffer|UInt64 FixedElementField|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|RakPeerInstance|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|constructor|RakPeerInstance|RakPeerInstance(IntPtr impl)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInstance|Void Dispose()|public sealed|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInstance|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|class|-|RakPeerInterface|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void AddToBanList(RakPeerInstance instance, ReadOnlySpan<Byte> IP, UInt32 milliseconds)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Bool8 AdvertiseSystem(RakPeerInstance instance, ReadOnlySpan<Byte> host, UInt16 remotePort, ReadOnlySpan<Byte> data, UInt32 connectionSocketIndex)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void AllowConnectionResponseIPMigration(RakPeerInstance instance, Bool8 allow)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void ApplyNetworkSimulator(RakPeerInstance instance, Single packetloss, UInt16 minExtraPing, UInt16 extraPingVariance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void CancelConnectionAttempt(RakPeerInstance instance, SystemAddress target)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void ChangeSystemAddress(RakPeerInstance instance, RakNetGUID guid, SystemAddress systemAddress)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void ClearBanList(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void CloseConnection(RakPeerInstance instance, AddressOrGUID target, Bool8 sendDisconnectionNotification, Byte orderingChannel, PacketPriority disconnectionNotificationPriority)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|ConnectionAttemptResult Connect(RakPeerInstance instance, ReadOnlySpan<Byte> host, UInt16 remotePort, ReadOnlySpan<Byte> passwordData, PublicKey* publicKey, UInt32 connectionSocketIndex, UInt32 sendConnectionAttemptCount, UInt32 timeBetweenSendConnectionAttemptsMS, UInt32 timeoutTime)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|ConnectionAttemptResult ConnectWithSocket(RakPeerInstance instance, ReadOnlySpan<Byte> host, UInt16 remotePort, ReadOnlySpan<Byte> passwordData, ref RakNetSocket2 socket, PublicKey* publicKey, UInt32 sendConnectionAttemptCount, UInt32 timeBetweenSendConnectionAttemptsMS, UInt32 timeoutTime)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void DeallocatePacket(RakPeerInstance instance, Packet* packet)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void DestroyInstance(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt64 Get64BitUniqueRandomNumber()|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Int32 GetAveragePing(RakPeerInstance instance, AddressOrGUID systemIdentifier)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt64 GetClockDifferential(RakPeerInstance instance, AddressOrGUID systemIdentifier)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Bool8 GetConnectionList(RakPeerInstance instance, SystemAddress* remoteSystems, ref UInt16 numberOfSystems)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|ConnectionState GetConnectionState(RakPeerInstance instance, AddressOrGUID systemIdentifier)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|SystemAddress GetExternalID(RakPeerInstance instance, SystemAddress target)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|RakNetGUID GetGUIDFromIndex(RakPeerInstance instance, UInt32 index)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|RakNetGUID GetGuidFromSystemAddress(RakPeerInstance instance, SystemAddress input)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void GetIncomingPassword(RakPeerInstance instance, Byte* passwordData, ref Int32 passwordDataLength)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Int32 GetIndexFromSystemAddress(RakPeerInstance instance, SystemAddress systemAddress)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|SystemAddress GetInternalID(RakPeerInstance instance, SystemAddress systemAddress, Int32 index)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Int32 GetLastPing(RakPeerInstance instance, AddressOrGUID systemIdentifier)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|String GetLocalIP(RakPeerInstance instance, UInt32 index)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Int32 GetLowestPing(RakPeerInstance instance, AddressOrGUID systemIdentifier)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Int32 GetMTUSize(RakPeerInstance instance, SystemAddress target)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt32 GetMaximumIncomingConnections(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt32 GetMaximumNumberOfPeers(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|SystemAddress GetMyBoundAddress(RakPeerInstance instance, Int32 socketIndex)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|RakNetGUID GetMyGUID(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt32 GetNextSendReceipt(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt32 GetNumberOfAddresses(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void GetOfflinePingResponse(RakPeerInstance instance, Byte** data, ref UInt32 length)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt32 GetReceiveBufferSize(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|RakNetSocket2* GetSocket(RakPeerInstance instance, SystemAddress target)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Int32 GetSplitMessageProgressInterval(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Bool8 GetStatistics(RakPeerInstance instance, UInt32 index, ref RakNetStatistics rns)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|RakNetStatistics* GetStatistics(RakPeerInstance instance, SystemAddress systemAddress, RakNetStatistics* rns)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|SystemAddress GetSystemAddressFromGuid(RakPeerInstance instance, RakNetGUID input)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|SystemAddress GetSystemAddressFromIndex(RakPeerInstance instance, UInt32 index)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt32 GetTimeoutTime(RakPeerInstance instance, SystemAddress target)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt32 IncrementNextSendReceipt(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Bool8 IsActive(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Bool8 IsBanned(RakPeerInstance instance, ReadOnlySpan<Byte> IP)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Bool8 IsLocalIP(RakPeerInstance instance, ReadOnlySpan<Byte> ip)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Bool8 IsNetworkSimulatorActive(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt16 NumberOfConnections(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Bool8 Ping(RakPeerInstance instance, ReadOnlySpan<Byte> host, UInt16 remotePort, Bool8 onlyReplyOnAcceptingConnections, UInt32 connectionSocketIndex)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void Ping(RakPeerInstance instance, SystemAddress target)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void PushBackPacket(RakPeerInstance instance, ref Packet packet, Bool8 pushAtHead)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Packet* Receive(RakPeerInstance instance)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void RemoveFromBanList(RakPeerInstance instance, ReadOnlySpan<Byte> IP)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|UInt32 Send(RakPeerInstance instance, ReadOnlySpan<Byte> data, PacketPriority priority, PacketReliability reliability, Byte orderingChannel, AddressOrGUID systemIdentifier, Bool8 broadcast, UInt32 forceReceiptNumber)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SendLoopback(RakPeerInstance instance, ReadOnlySpan<Byte> data)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SendTTL(RakPeerInstance instance, ReadOnlySpan<Byte> host, UInt16 remotePort, Int32 ttl, UInt32 connectionSocketIndex)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SetIncomingPassword(RakPeerInstance instance, ReadOnlySpan<Byte> passwordData)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SetInternalID(RakPeerInstance instance, SystemAddress systemAddress, Int32 index)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SetLimitIPConnectionFrequency(RakPeerInstance instance, Bool8 b)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SetMaximumIncomingConnections(RakPeerInstance instance, UInt16 numberAllowed)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SetOccasionalPing(RakPeerInstance instance, Bool8 doPing)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SetOfflinePingResponse(RakPeerInstance instance, ReadOnlySpan<Byte> data)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SetPerConnectionOutgoingBandwidthLimit(RakPeerInstance instance, UInt32 maxBitsPerSecond)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SetSplitMessageProgressInterval(RakPeerInstance instance, Int32 interval)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SetTimeoutTime(RakPeerInstance instance, UInt32 timeMS, SystemAddress target)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void SetUnreliableTimeout(RakPeerInstance instance, UInt32 timeoutMS)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|Void Shutdown(RakPeerInstance instance, UInt32 blockDuration, Byte orderingChannel, PacketPriority disconnectionNotificationPriority)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|RakPeerInterface|StartupResult Startup(RakPeerInstance instance, UInt32 maxConnections, Span<SocketDescriptor> socketDescriptors, Int32 threadPriority)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|SUnBSUnInAddr|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SUnBSUnInAddr|Byte SB1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SUnBSUnInAddr|Byte SB2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SUnBSUnInAddr|Byte SB3|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SUnBSUnInAddr|Byte SB4|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|SUnInAddr|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SUnInAddr|UInt32 SAddr|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SUnInAddr|SUnBSUnInAddr SUnB|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SUnInAddr|SUnWSUnInAddr SUnW|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|SUnWSUnInAddr|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SUnWSUnInAddr|UInt16 SW1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SUnWSUnInAddr|UInt16 SW2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|class|-|SockAddrUtility|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|SockAddrUtility|Boolean IsNonBsdSockAddrLayout()|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|property|SockAddrUtility|SockAddrUtility.SockAddrLayout Layout|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum|-|SockAddrUtility.SockAddrLayout|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|SockAddrUtility.SockAddrLayout|SockAddrUtility.SockAddrLayout Bsd = 0|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|SockAddrUtility.SockAddrLayout|SockAddrUtility.SockAddrLayout NonBsd = 1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|SockaddrIn|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|property|SockaddrIn|UInt16 SinFamily|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SockaddrIn|InAddr SinAddr|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SockaddrIn|UInt16 SinPort|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SockaddrIn|SockaddrIn.<SinZero>e__FixedBuffer SinZero|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|SockaddrIn.<SinZero>e__FixedBuffer|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SockaddrIn.<SinZero>e__FixedBuffer|Byte FixedElementField|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|SocketDescriptor|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|constructor|SocketDescriptor|SocketDescriptor()|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|constructor|SocketDescriptor|SocketDescriptor(Int32 port, AddressFamily family)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|constructor|SocketDescriptor|SocketDescriptor(AddressFamily addressFamily)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|constructor|SocketDescriptor|SocketDescriptor(String host, Int32 port, AddressFamily family)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|SocketDescriptor|Void SetHostAddress(ReadOnlySpan<Byte> host)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|SocketDescriptor|Void SetHostAddress(String host)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|SocketDescriptor|String ToString()|public virtual|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SocketDescriptor|Bool8 BlockingSocket|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SocketDescriptor|Int32 ChromeInstance|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SocketDescriptor|UInt32 ExtraSocketOptions|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SocketDescriptor|SocketDescriptor.<HostAddress>e__FixedBuffer HostAddress|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SocketDescriptor|Int32 HostAddressLength|public const|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SocketDescriptor|UInt16 Port|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SocketDescriptor|UInt16 RemotePortRakNetWasStartedOnPS3PSP2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SocketDescriptor|Int16 SocketFamily|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|SocketDescriptor.<HostAddress>e__FixedBuffer|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SocketDescriptor.<HostAddress>e__FixedBuffer|Byte FixedElementField|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum|-|StartupResult|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult CouldNotGenerateGuid = 10|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult FailedToCreateNetworkThread = 9|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult InvalidMaxConnections = 3|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult InvalidSocketDescriptors = 2|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult PortCannotBeZero = 8|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult RaknetAlreadyStarted = 1|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult RaknetStarted = 0|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult SocketFailedTestSend = 7|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult SocketFailedToBind = 6|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult SocketFamilyNotSupported = 4|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult SocketPortAlreadyInUse = 5|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|enum-member|StartupResult|StartupResult StartupOtherFailure = 11|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|struct|-|SystemAddress|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|constructor|SystemAddress|SystemAddress()|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|method|SystemAddress|String ToString(Boolean includePort, Char portDelimiter)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SystemAddress|AddressSystemAddress Address|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SystemAddress|UInt16 DebugPort|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SystemAddress|UInt16 SystemIndex|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi|field|SystemAddress|SystemAddress UNASSIGNED_SYSTEM_ADDRESS|public readonly|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|struct|-|Stream|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|constructor|Stream|Stream(Span<Byte> buffer)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Stream|Void Read<T>(ref T destination)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Stream|T Read<T>()|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Stream|Byte ReadMessageId()|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Stream|Int64 ReadTimestamp()|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Stream|Span<Byte> Remaining()|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Stream|Boolean TryReadTimestampedMessageId(out Byte messageId, out Int64 hostOrderTimestamp)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Stream|Void Write(ReadOnlySpan<Byte> data)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Stream|Void Write<T>(in T data)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Stream|Void WriteTimestampMessageId(Int64 hostOrderTimestamp, Byte messageId)|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Stream|ReadOnlySpan<Byte> Written()|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|class|-|Time|public|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Time|Int64 RakNetTimeMs()|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Time|Double SecondsFromRakNetTimestamp(Int64 rakNetTimestamp)|public static|Ahwoo.BRUTAL.RakNet@2026.10.3
+Brutal.RakNetApi.Utility|method|Time|Double TimestampNowSeconds()|public static|Ahwoo.BRUTAL.RakNet@2026.10.3

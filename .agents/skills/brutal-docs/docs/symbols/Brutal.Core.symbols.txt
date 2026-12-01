@@ -1,0 +1,338 @@
+Brutal.Attributes|class|-|FixedAttribute|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Attributes|constructor|FixedAttribute|FixedAttribute()|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Attributes|class|-|FixedWhenAttribute|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Attributes|constructor|FixedWhenAttribute|FixedWhenAttribute(String typeName)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Attributes|constructor|FixedWhenAttribute|FixedWhenAttribute(Type type)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Attributes|property|FixedWhenAttribute|Type Type|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Attributes|property|FixedWhenAttribute|String TypeName|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|struct|-|Bool32|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|constructor|Bool32|Bool32(Boolean value)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|Bool32|String ToString()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|Bool32|String ToString(String format, IFormatProvider formatProvider)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|Bool32|Boolean TryFormat(Span<Byte> destination, out Int32 bytesWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|Bool32|Boolean TryFormat(Span<Char> destination, out Int32 charsWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|struct|-|Bool8|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|constructor|Bool8|Bool8(Boolean value)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|Bool8|String ToString()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|Bool8|String ToString(String format, IFormatProvider formatProvider)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|Bool8|Boolean TryFormat(Span<Byte> destination, out Int32 bytesWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|Bool8|Boolean TryFormat(Span<Char> destination, out Int32 charsWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|struct|-|ByteSize|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|constructor|ByteSize|ByteSize(UIntPtr Value)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize AlignmentOf<T>()|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|Void Deconstruct(out UIntPtr Value)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|Boolean Equals(ByteSize other)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromGigabytes(Byte value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromGigabytes(Int32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromGigabytes(Int64 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromGigabytes(UInt32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromGigabytes(UInt64 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromKilobytes(Byte value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromKilobytes(Int32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromKilobytes(Int64 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromKilobytes(UInt32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromKilobytes(UInt64 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromMegabytes(Byte value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromMegabytes(Int32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromMegabytes(Int64 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromMegabytes(UInt32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize FromMegabytes(UInt64 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Max(ByteSize a, ByteSize b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Min(ByteSize a, ByteSize b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of(Byte value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of(Int32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of(Int64 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of(UInt32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of(UInt64 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of<T1, T2>(T1 span)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of<T>()|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of<T>(ElementCount count)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of<T>(List<T> span)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of<T>(ReadOnlySpan<T> span)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of<T>(Span<T> span)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of<T>(T span)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize Of<T>(T[] span)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ByteSize OffsetOf<T>(String fieldName)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ElementCount ToElementCount(ByteSize stride)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|ElementCount ToElementCount<T>()|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize|String ToString()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize|UIntPtr Bytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize|UIntPtr Gigabytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize|UIntPtr Kilobytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize|UIntPtr Megabytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize|ByteSize One|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize|UIntPtr Value|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize|ByteSize Zero|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|field|ByteSize|UIntPtr GIGABYTES_TO_BYTES|public const|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|field|ByteSize|UIntPtr KILOBYTES_TO_BYTES|public const|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|field|ByteSize|UIntPtr MEGABYTES_TO_BYTES|public const|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|struct|-|ByteSize32|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|constructor|ByteSize32|ByteSize32(UInt32 Value)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize32|Void Deconstruct(out UInt32 Value)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize32|Boolean Equals(ByteSize32 other)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize32|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize32|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize32|String ToString()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize32|UIntPtr Bytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize32|UIntPtr Gigabytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize32|UIntPtr Kilobytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize32|UIntPtr Megabytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize32|UInt32 Value|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|struct|-|ByteSize64|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|constructor|ByteSize64|ByteSize64(UInt64 Value)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize64|Void Deconstruct(out UInt64 Value)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize64|Boolean Equals(ByteSize64 other)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize64|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize64|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSize64|String ToString()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize64|UIntPtr Bytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize64|UIntPtr Gigabytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize64|UIntPtr Kilobytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize64|UIntPtr Megabytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ByteSize64|UInt64 Value|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|class|-|ByteSizeExtensions|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ByteSizeExtensions|ByteSize AlignTo<T1, T2>(T1 value, T2 alignment)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|struct|-|ElementCount|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|constructor|ElementCount|ElementCount(Int32 value)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|Void Deconstruct(out Int32 value)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|Boolean Equals(ElementCount other)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|ElementCount Of(ElementCount count)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|ElementCount Of(Byte numElements)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|ElementCount Of(Int32 numElements)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|ElementCount Of(Int64 numElements)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|ElementCount Of(UInt32 numElements)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|ElementCount Of(UInt64 numElements)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ElementCount|String ToString()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ElementCount|ElementCount One|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ElementCount|Int32 Value|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ElementCount|ElementCount Zero|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums.AdditionOperators|class|-|EnumAdditionOperators|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums.AdditionOperators|method|EnumAdditionOperators|T op_Addition<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums.AdditionOperators|method|EnumAdditionOperators|T op_Subtraction<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums.AdditionOperators|class|-|EnumAdditionOperators.<G>$F7BAB7F8979284A7204DC29891C39285<1>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums.AdditionOperators|class|-|EnumAdditionOperators.<G>$F7BAB7F8979284A7204DC29891C39285<1>.<M>$C7AF86C7136589AC4FECC43CA85F0124|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|struct|-|BitMask<1>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|constructor|BitMask<1>|BitMask<1>(Byte bitIndex)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|constructor|BitMask<1>|BitMask<1>(Range bitRange)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|constructor|BitMask<1>|BitMask<1>(ReadOnlySpan<Byte> bitIndices)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|BitMask<T> Add(BitMask<T> other)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|BitMask<T> Add(Byte bitIndex)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|Boolean Contains(Byte bitIndex)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|Boolean ContainsAll(BitMask<T> other)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|Boolean ContainsAny(BitMask<T> other)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|Boolean Equals(BitMask<T> other)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|BitMask<T> FromBit(Byte bitIndex)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|BitMask<T> FromMask(T mask)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|BitMask<T> Remove(BitMask<T> other)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|BitMask<T> Remove(Byte bitIndex)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|BitMask<T> Set(BitMask<T> other, Boolean enabled)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|BitMask<T> Set(Byte bitIndex, Boolean enabled)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|String ToString()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|BitMask<1>|Boolean TryGetBitIndex(out Byte index)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|BitMask<1>|BitMask<T> Inversed|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|BitMask<1>|Boolean IsEmpty|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|BitMask<1>|Boolean IsFull|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|BitMask<1>|Boolean IsPow2|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|BitMask<1>|Boolean Item[Byte bitIndex]|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|BitMask<1>|Boolean Item[Index bitIndex]|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|BitMask<1>|Boolean Item[Range bitRange]|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|BitMask<1>|T Value|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|BitMask<1>|Int32 BitCount|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|BitMask<1>|String[] BitNames|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|BitMask<1>|BitMask<T> Empty|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|BitMask<1>|BitMask<T> Full|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumExtensions|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions|T Add<T>(ref T this, T other)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions|Boolean ContainsAll<T>(T this, T other)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions|Boolean ContainsAny<T>(T this, T other)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions|T Remove<T>(ref T this, T other)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions|T Set<T>(ref T this, T other, Boolean enabled)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions|EnumMask<T> ToMask<T>(T this)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumExtensions.<G>$F7BAB7F8979284A7204DC29891C39285<1>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions.<G>$F7BAB7F8979284A7204DC29891C39285<1>|$T0 Add($T0 other)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions.<G>$F7BAB7F8979284A7204DC29891C39285<1>|Boolean ContainsAll($T0 other)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions.<G>$F7BAB7F8979284A7204DC29891C39285<1>|Boolean ContainsAny($T0 other)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions.<G>$F7BAB7F8979284A7204DC29891C39285<1>|$T0 Remove($T0 other)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions.<G>$F7BAB7F8979284A7204DC29891C39285<1>|$T0 Set($T0 other, Boolean enabled)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumExtensions.<G>$F7BAB7F8979284A7204DC29891C39285<1>|EnumMask<$T0> ToMask()|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumExtensions.<G>$F7BAB7F8979284A7204DC29891C39285<1>.<M>$04BA5D99ACC6CB47ED89BDD263B792CA|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumExtensions.<G>$F7BAB7F8979284A7204DC29891C39285<1>.<M>$87C03D23A722950C7671818D2D694A6E|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|struct|-|EnumMask<1>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|constructor|EnumMask<1>|EnumMask<1>(ReadOnlySpan<T> flags)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|constructor|EnumMask<1>|EnumMask<1>(T flag)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|EnumMask<T> Add(EnumMask<T> mask)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|EnumMask<T> Add(T flag)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|Boolean Contains(T flag)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|Boolean ContainsAll(EnumMask<T> mask)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|Boolean ContainsAny(EnumMask<T> mask)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|Boolean Equals(EnumMask<T> other)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|EnumMask<T> FromFlag(T flag)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|EnumMask<T> FromMask(T mask)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|EnumMask<T> Remove(EnumMask<T> mask)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|EnumMask<T> Remove(T flag)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|EnumMask<T> Set(EnumMask<T> mask, Boolean enabled)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|EnumMask<T> Set(T flag, Boolean enabled)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|String ToString()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumMask<1>|Boolean TryGetSingleFlag(out T flag)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|EnumMask<1>|EnumMask<T> Inversed|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|EnumMask<1>|Boolean IsEmpty|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|EnumMask<1>|Boolean IsFull|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|EnumMask<1>|Boolean IsPow2|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|EnumMask<1>|Boolean Item[EnumMask<T> mask]|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|EnumMask<1>|Boolean Item[T flag]|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|EnumMask<1>|Int32 BitCount|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|EnumMask<1>|String[] BitNames|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|EnumMask<1>|EnumMask<T> Empty|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|EnumMask<1>|EnumMask<T> Full|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|EnumMask<1>|EnumMask<T> KnownFlags|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumOperators|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|T CreateTruncating<T>(Int32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|T ShiftLeft<T>(T value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|Int32 ToIntTruncating<T>(T value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|Boolean TryGetBitIndex<T>(T value, out Byte index)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|Boolean get_IsPow2<T>(T value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|T op_BitwiseAnd<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|T op_BitwiseOr<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|T op_Decrement<T>(T a)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|Boolean op_Equality<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|T op_ExclusiveOr<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|Boolean op_GreaterThan<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|Boolean op_GreaterThanOrEqual<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|T op_Increment<T>(T a)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|Boolean op_Inequality<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|Boolean op_LessThan<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|Boolean op_LessThanOrEqual<T>(T a, T b)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators|T op_OnesComplement<T>(T a)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumOperators.<G>$F7BAB7F8979284A7204DC29891C39285<1>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators.<G>$F7BAB7F8979284A7204DC29891C39285<1>|$T0 CreateTruncating(Int32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators.<G>$F7BAB7F8979284A7204DC29891C39285<1>|$T0 ShiftLeft()|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators.<G>$F7BAB7F8979284A7204DC29891C39285<1>|Int32 ToIntTruncating()|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumOperators.<G>$F7BAB7F8979284A7204DC29891C39285<1>|Boolean TryGetBitIndex(out Byte index)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|property|EnumOperators.<G>$F7BAB7F8979284A7204DC29891C39285<1>|Boolean IsPow2|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumOperators.<G>$F7BAB7F8979284A7204DC29891C39285<1>.<M>$C7AF86C7136589AC4FECC43CA85F0124|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumOperators.<G>$F7BAB7F8979284A7204DC29891C39285<1>.<M>$D611C2FC105AC9D7E90D1EA5C602BC21|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumUtf8Ex|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumUtf8Ex|Boolean TryFormat<T>(T value, Span<Byte> destination, out Int32 bytesWritten, ReadOnlySpan<Char> format)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumUtf8Ex|Boolean TryFormatUnconstrained<TEnum>(TEnum value, Span<Byte> destination, out Int32 bytesWritten, ReadOnlySpan<Char> format)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumUtf8Ex|Boolean TryFormatUnconstrained<TEnum>(TEnum value, Span<Char> destination, out Int32 charsWritten, ReadOnlySpan<Char> format)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumUtf8Ex.<G>$8E5C3F0AE356A7A1CAD4B372112D6A6D|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumUtf8Ex.<G>$8E5C3F0AE356A7A1CAD4B372112D6A6D|Boolean TryFormat<T>(T value, Span<Byte> destination, out Int32 bytesWritten, ReadOnlySpan<Char> format)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumUtf8Ex.<G>$8E5C3F0AE356A7A1CAD4B372112D6A6D|Boolean TryFormatUnconstrained<TEnum>(TEnum value, Span<Byte> destination, out Int32 bytesWritten, ReadOnlySpan<Char> format)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumUtf8Ex.<G>$8E5C3F0AE356A7A1CAD4B372112D6A6D|Boolean TryFormatUnconstrained<TEnum>(TEnum value, Span<Char> destination, out Int32 charsWritten, ReadOnlySpan<Char> format)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumUtf8Ex.<G>$8E5C3F0AE356A7A1CAD4B372112D6A6D.<M>$9CE985ACD695B24F7EBC7691909E2B7B|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|EnumUtf8Extensions|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|EnumUtf8Extensions|Boolean TryFormat<T>(T value, Span<Byte> destination, out Int32 bytesWritten, ReadOnlySpan<Char> format, IFormatProvider provider)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|class|-|Enum<1>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|method|Enum<1>|T CreateTruncating(Int32 value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|Int32 BitCount|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|T[] BitValues|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|T[] CompoundValues|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|Int32 Count|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|Boolean IsBitMask|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|T KnownFlagsMask|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|T MaxValue|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|T MinValue|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|String[] Names|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|ValueTuple<T, String>[] Pairs|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|Type UnderlyingType|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Enums|field|Enum<1>|T[] Values|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Extensions|class|-|BoolExtensions|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Extensions|method|BoolExtensions|Boolean TryFormat(Boolean value, Span<Byte> destination, out Int32 bytesWritten, ReadOnlySpan<Char> format)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Extensions|method|BoolExtensions|Boolean TryFormat(Boolean value, Span<Char> destination, out Int32 charsWritten, StandardFormat format)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Extensions|method|BoolExtensions|Boolean TryFormat(Boolean value, Span<Char> destination, out Int32 charsWritten, ReadOnlySpan<Char> format)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Extensions|class|-|SpanExtensions|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Extensions|method|SpanExtensions|Boolean Contains<T>(ReadOnlySpan<T> span, T value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Extensions|method|SpanExtensions|Boolean Contains<T>(Span<T> span, T value)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Extensions|method|SpanExtensions|Boolean TryCopyTo<T>(ReadOnlySpan<T> value, Span<T> destination, out Int32 elementsWritten)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|interface|-|IByteSize|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|IByteSize|UIntPtr Bytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|IByteSize|UIntPtr Gigabytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|IByteSize|UIntPtr Kilobytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|IByteSize|UIntPtr Megabytes|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|interface|-|IByteSize<2>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|IByteSize<2>|TBackend Value|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|interface|-|INullable|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|INullable|Boolean IsNull()|public abstract|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|interface|-|ISpanLike|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ISpanLike|Span<T> AsSpan<T>()|public abstract|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ISpanLike|Boolean IsEmpty|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ISpanLike|ElementCount Length|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ISpanLike|Ptr Ptr|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ISpanLike|ByteSize Stride|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|interface|-|ISpanLike<1>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|ISpanLike<1>|Span<T> AsSpan()|public abstract|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|ISpanLike<1>|Ptr<T> Ptr|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|class|-|NullableExtensions|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|NullableExtensions|Boolean IsNotNull<T>(T nullable)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Numerics|interface|-|IArithmeticOperators<3>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Numerics|interface|-|IAssociativeArithmeticOperators<3>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|class|-|Platform|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|Platform|Boolean IsLinux|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|Platform|Boolean IsMacOS|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|Platform|Boolean IsUnix|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|property|Platform|Boolean IsWindows|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|field|Platform|Platform.Family CurrentFamily|public readonly|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|enum|-|Platform.Family|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|enum-member|Platform.Family|Platform.Family Linux = 1|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|enum-member|Platform.Family|Platform.Family MacOS = 2|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|enum-member|Platform.Family|Platform.Family Windows = 0|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|class|-|PlatformFamilyExtensions|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal|method|PlatformFamilyExtensions|Boolean IsUnix(Platform.Family family)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers.Extensions|class|-|PointerExtensions|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers.Extensions|method|PointerExtensions|T* AsPointer<T>(ReadOnlySpan<T> span)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers.Extensions|method|PointerExtensions|T* AsPointer<T>(Span<T> span)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers.Extensions|method|PointerExtensions|Ptr<T> AsPtr<T>(ReadOnlySpan<T> span)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers.Extensions|method|PointerExtensions|Ptr<T> AsPtr<T>(Span<T> span)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|struct|-|Ptr|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|constructor|Ptr|Ptr(Void* pointer)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr|Span<TValueType> AsSpan<TValueType>(ElementCount length)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr|Ptr<TCastType> Cast<TCastType>()|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr|Boolean Equals(Ptr other)|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr|Ptr Offset(ByteSize byteOffset)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|property|Ptr|Void* Pointer|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|struct|-|PtrPtr|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|constructor|PtrPtr|PtrPtr(Void** pointerPointer)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|PtrPtr|Span<Ptr> AsSpan(ElementCount length)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|PtrPtr|Span<Ptr<T>> AsSpan<T>(ElementCount length)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|PtrPtr|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|property|PtrPtr|Ptr Item[Int32 index]|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|property|PtrPtr|Void** Pointer|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|property|PtrPtr|Void*& Value|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|struct|-|PtrPtr<1>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|constructor|PtrPtr<1>|PtrPtr<1>(TValueType** address)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|PtrPtr<1>|Span<Ptr<TValueType>> AsSpan(ElementCount length)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|PtrPtr<1>|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|property|PtrPtr<1>|Ptr<TValueType> Item[Int32 index]|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|property|PtrPtr<1>|TValueType** Pointer|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|property|PtrPtr<1>|TValueType*& Value|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|struct|-|Ptr<1>|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|constructor|Ptr<1>|Ptr<1>(TValueType* pointer)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr<1>|Ptr AsPtr()|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr<1>|Span<TValueType> AsSpan(ElementCount length)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr<1>|Ptr<TCastType> Cast<TCastType>()|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr<1>|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|method|Ptr<1>|Ptr<TValueType> Offset(ElementCount count)|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|property|Ptr<1>|TValueType& Item[Int32 index]|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|property|Ptr<1>|TValueType* Pointer|public|Ahwoo.BRUTAL.Core@2026.10.4
+Brutal.Pointers|property|Ptr<1>|TValueType& Value|public|Ahwoo.BRUTAL.Core@2026.10.4
+System.Numerics|class|-|BitOperationsEx|public|Ahwoo.BRUTAL.Core@2026.10.4
+System.Numerics|method|BitOperationsEx|Boolean TryGetBitIndex<T>(T mask, out Byte index)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+System.Numerics|class|-|BitOperationsEx.<G>$30A69D40AF84CB8ABD3738BE05CB63CC|public|Ahwoo.BRUTAL.Core@2026.10.4
+System.Numerics|method|BitOperationsEx.<G>$30A69D40AF84CB8ABD3738BE05CB63CC|Boolean TryGetBitIndex<T>(T mask, out Byte index)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+System.Numerics|class|-|BitOperationsEx.<G>$30A69D40AF84CB8ABD3738BE05CB63CC.<M>$1A20C203E7E73D96D2A39DA48F03048D|public|Ahwoo.BRUTAL.Core@2026.10.4
+System.Text.Unicode|class|-|Utf8Ex|public|Ahwoo.BRUTAL.Core@2026.10.4
+System.Text.Unicode|method|Utf8Ex|Boolean TryFormat<T>(T value, Span<Byte> destination, out Int32 bytesWritten, String format, IFormatProvider provider)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+System.Text.Unicode|class|-|Utf8Ex.<G>$6DC2D49024D88513ACB2F40A260511E2|public|Ahwoo.BRUTAL.Core@2026.10.4
+System.Text.Unicode|method|Utf8Ex.<G>$6DC2D49024D88513ACB2F40A260511E2|Boolean TryFormat<T>(T value, Span<Byte> destination, out Int32 bytesWritten, String format, IFormatProvider provider)|public static|Ahwoo.BRUTAL.Core@2026.10.4
+System.Text.Unicode|class|-|Utf8Ex.<G>$6DC2D49024D88513ACB2F40A260511E2.<M>$E438530D496A970BCFAAC48631DC61C9|public|Ahwoo.BRUTAL.Core@2026.10.4

@@ -1,0 +1,21 @@
+Brutal.Maths|class|-|RandomExtensions|public|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|Double NextDouble(Random random, Double maxValue)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|Double NextDouble(Random random, Double minValue, Double maxValue)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|double3 NextDoublePointInBox(Random random, Double xyzSize)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|double3 NextDoublePointInBox(Random random, Double xSize, Double ySize, Double zSize)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|double2 NextDoublePointInCircle(Random random, Double radius)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|double2 NextDoublePointInRectangle(Random random, Double xSize, Double ySize)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|double3 NextDoublePointInSphere(Random random, Double radius)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|double2 NextDoublePointInSquare(Random random, Double xySize)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|double2 NextDoubleUnit2(Random random)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|double3 NextDoubleUnit3(Random random)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|Single NextSingle(Random random, Single maxValue)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|Single NextSingle(Random random, Single minValue, Single maxValue)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|float3 NextSinglePointInBox(Random random, Single xyzSize)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|float3 NextSinglePointInBox(Random random, Single xSize, Single ySize, Single zSize)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|float2 NextSinglePointInCircle(Random random, Single radius)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|float2 NextSinglePointInRectangle(Random random, Single xSize, Single ySize)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|float3 NextSinglePointInSphere(Random random, Single radius)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|float2 NextSinglePointInSquare(Random random, Single xySize)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|float2 NextSingleUnit2(Random random)|public static|Ahwoo.BRUTAL.Maths@2026.10.3
+Brutal.Maths|method|RandomExtensions|float3 NextSingleUnit3(Random random)|public static|Ahwoo.BRUTAL.Maths@2026.10.3

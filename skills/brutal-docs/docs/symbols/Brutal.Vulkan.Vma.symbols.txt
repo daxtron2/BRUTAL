@@ -1,0 +1,490 @@
+Brutal.VulkanApi.Vma|interface|-|IVmaAllocator|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|IVmaAllocator|VmaAllocatorHandle VkHandle|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|class|-|Vma|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|class|-|Vma.PInvoke|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaAllocateDedicatedMemory(VmaAllocatorHandle allocator, Ptr<VkMemoryRequirements> pVkMemoryRequirements, Ptr<VmaAllocationCreateInfo> pCreateInfo, Ptr pMemoryAllocateNext, Ptr<VmaAllocation> pAllocation, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaAllocateMemory(VmaAllocatorHandle allocator, Ptr<VkMemoryRequirements> pVkMemoryRequirements, Ptr<VmaAllocationCreateInfo> pCreateInfo, Ptr<VmaAllocation> pAllocation, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaAllocateMemoryForBuffer(VmaAllocatorHandle allocator, VkBuffer buffer, Ptr<VmaAllocationCreateInfo> pCreateInfo, Ptr<VmaAllocation> pAllocation, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaAllocateMemoryForImage(VmaAllocatorHandle allocator, VkImage image, Ptr<VmaAllocationCreateInfo> pCreateInfo, Ptr<VmaAllocation> pAllocation, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaAllocateMemoryPages(VmaAllocatorHandle allocator, Ptr<VkMemoryRequirements> pVkMemoryRequirements, Ptr<VmaAllocationCreateInfo> pCreateInfo, UIntPtr allocationCount, Ptr<VmaAllocation> pAllocations, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaBeginDefragmentation(VmaAllocatorHandle allocator, Ptr<VmaDefragmentationInfo> pInfo, Ptr<VmaDefragmentationContext> pContext)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaBeginDefragmentationPass(VmaAllocatorHandle allocator, VmaDefragmentationContext context, Ptr<VmaDefragmentationPassMoveInfo> pPassInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaBindBufferMemory(VmaAllocatorHandle allocator, VmaAllocation allocation, VkBuffer buffer)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaBindBufferMemory2(VmaAllocatorHandle allocator, VmaAllocation allocation, ByteSize allocationLocalOffset, VkBuffer buffer, Ptr pNext)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaBindImageMemory(VmaAllocatorHandle allocator, VmaAllocation allocation, VkImage image)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaBindImageMemory2(VmaAllocatorHandle allocator, VmaAllocation allocation, ByteSize allocationLocalOffset, VkImage image, Ptr pNext)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaBuildStatsString(VmaAllocatorHandle allocator, PtrPtr<Byte> ppStatsString, Bool32 detailedMap)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaBuildVirtualBlockStatsString(VmaVirtualBlock virtualBlock, PtrPtr<Byte> ppStatsString, Bool32 detailedMap)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaCalculatePoolStatistics(VmaAllocatorHandle allocator, VmaPool pool, Ptr<VmaDetailedStatistics> pPoolStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaCalculateStatistics(VmaAllocatorHandle allocator, Ptr<VmaTotalStatistics> pStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaCalculateVirtualBlockStatistics(VmaVirtualBlock virtualBlock, Ptr<VmaDetailedStatistics> pStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCheckCorruption(VmaAllocatorHandle allocator, UInt32 memoryTypeBits)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCheckPoolCorruption(VmaAllocatorHandle allocator, VmaPool pool)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaClearVirtualBlock(VmaVirtualBlock virtualBlock)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCopyAllocationToMemory(VmaAllocatorHandle allocator, VmaAllocation srcAllocation, ByteSize srcAllocationLocalOffset, Ptr pDstHostPointer, ByteSize size)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCopyMemoryToAllocation(VmaAllocatorHandle allocator, Ptr pSrcHostPointer, VmaAllocation dstAllocation, ByteSize dstAllocationLocalOffset, ByteSize size)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateAliasingBuffer(VmaAllocatorHandle allocator, VmaAllocation allocation, Ptr<VkBufferCreateInfo> pBufferCreateInfo, Ptr<VkBuffer> pBuffer)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateAliasingBuffer2(VmaAllocatorHandle allocator, VmaAllocation allocation, ByteSize allocationLocalOffset, Ptr<VkBufferCreateInfo> pBufferCreateInfo, Ptr<VkBuffer> pBuffer)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateAliasingImage(VmaAllocatorHandle allocator, VmaAllocation allocation, Ptr<VkImageCreateInfo> pImageCreateInfo, Ptr<VkImage> pImage)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateAliasingImage2(VmaAllocatorHandle allocator, VmaAllocation allocation, ByteSize allocationLocalOffset, Ptr<VkImageCreateInfo> pImageCreateInfo, Ptr<VkImage> pImage)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateAllocator(Ptr<VmaAllocatorCreateInfo> pCreateInfo, Ptr<VmaAllocatorHandle> pAllocator)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateBuffer(VmaAllocatorHandle allocator, Ptr<VkBufferCreateInfo> pBufferCreateInfo, Ptr<VmaAllocationCreateInfo> pAllocationCreateInfo, Ptr<VkBuffer> pBuffer, Ptr<VmaAllocation> pAllocation, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateBufferWithAlignment(VmaAllocatorHandle allocator, Ptr<VkBufferCreateInfo> pBufferCreateInfo, Ptr<VmaAllocationCreateInfo> pAllocationCreateInfo, ByteSize minAlignment, Ptr<VkBuffer> pBuffer, Ptr<VmaAllocation> pAllocation, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateDedicatedBuffer(VmaAllocatorHandle allocator, Ptr<VkBufferCreateInfo> pBufferCreateInfo, Ptr<VmaAllocationCreateInfo> pAllocationCreateInfo, Ptr pMemoryAllocateNext, Ptr<VkBuffer> pBuffer, Ptr<VmaAllocation> pAllocation, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateDedicatedImage(VmaAllocatorHandle allocator, Ptr<VkImageCreateInfo> pImageCreateInfo, Ptr<VmaAllocationCreateInfo> pAllocationCreateInfo, Ptr pMemoryAllocateNext, Ptr<VkImage> pImage, Ptr<VmaAllocation> pAllocation, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateImage(VmaAllocatorHandle allocator, Ptr<VkImageCreateInfo> pImageCreateInfo, Ptr<VmaAllocationCreateInfo> pAllocationCreateInfo, Ptr<VkImage> pImage, Ptr<VmaAllocation> pAllocation, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreatePool(VmaAllocatorHandle allocator, Ptr<VmaPoolCreateInfo> pCreateInfo, Ptr<VmaPool> pPool)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaCreateVirtualBlock(Ptr<VmaVirtualBlockCreateInfo> pCreateInfo, Ptr<VmaVirtualBlock> pVirtualBlock)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaDestroyAllocator(VmaAllocatorHandle allocator)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaDestroyBuffer(VmaAllocatorHandle allocator, VkBuffer buffer, VmaAllocation allocation)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaDestroyImage(VmaAllocatorHandle allocator, VkImage image, VmaAllocation allocation)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaDestroyPool(VmaAllocatorHandle allocator, VmaPool pool)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaDestroyVirtualBlock(VmaVirtualBlock virtualBlock)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaEndDefragmentation(VmaAllocatorHandle allocator, VmaDefragmentationContext context, Ptr<VmaDefragmentationStats> pStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaEndDefragmentationPass(VmaAllocatorHandle allocator, VmaDefragmentationContext context, Ptr<VmaDefragmentationPassMoveInfo> pPassInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaFindMemoryTypeIndex(VmaAllocatorHandle allocator, UInt32 memoryTypeBits, Ptr<VmaAllocationCreateInfo> pAllocationCreateInfo, Ptr<UInt32> pMemoryTypeIndex)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaFindMemoryTypeIndexForBufferInfo(VmaAllocatorHandle allocator, Ptr<VkBufferCreateInfo> pBufferCreateInfo, Ptr<VmaAllocationCreateInfo> pAllocationCreateInfo, Ptr<UInt32> pMemoryTypeIndex)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaFindMemoryTypeIndexForImageInfo(VmaAllocatorHandle allocator, Ptr<VkImageCreateInfo> pImageCreateInfo, Ptr<VmaAllocationCreateInfo> pAllocationCreateInfo, Ptr<UInt32> pMemoryTypeIndex)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaFlushAllocation(VmaAllocatorHandle allocator, VmaAllocation allocation, ByteSize offset, ByteSize size)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaFlushAllocations(VmaAllocatorHandle allocator, UInt32 allocationCount, Ptr<VmaAllocation> allocations, Ptr<ByteSize> offsets, Ptr<ByteSize> sizes)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaFreeMemory(VmaAllocatorHandle allocator, VmaAllocation allocation)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaFreeMemoryPages(VmaAllocatorHandle allocator, UIntPtr allocationCount, Ptr<VmaAllocation> pAllocations)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaFreeStatsString(VmaAllocatorHandle allocator, Ptr<Byte> pStatsString)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaFreeVirtualBlockStatsString(VmaVirtualBlock virtualBlock, Ptr<Byte> pStatsString)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetAllocationInfo(VmaAllocatorHandle allocator, VmaAllocation allocation, Ptr<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetAllocationInfo2(VmaAllocatorHandle allocator, VmaAllocation allocation, Ptr<VmaAllocationInfo2> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetAllocationMemoryProperties(VmaAllocatorHandle allocator, VmaAllocation allocation, Ptr<VkMemoryPropertyFlags> pFlags)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetAllocatorInfo(VmaAllocatorHandle allocator, Ptr<VmaAllocatorInfo> pAllocatorInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetHeapBudgets(VmaAllocatorHandle allocator, Ptr<VmaBudget> pBudgets)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetMemoryProperties(VmaAllocatorHandle allocator, PtrPtr<VkPhysicalDeviceMemoryProperties> ppPhysicalDeviceMemoryProperties)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetMemoryTypeProperties(VmaAllocatorHandle allocator, UInt32 memoryTypeIndex, Ptr<VkMemoryPropertyFlags> pFlags)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetPhysicalDeviceProperties(VmaAllocatorHandle allocator, PtrPtr<VkPhysicalDeviceProperties> ppPhysicalDeviceProperties)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetPoolName(VmaAllocatorHandle allocator, VmaPool pool, PtrPtr<Byte> ppName)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetPoolStatistics(VmaAllocatorHandle allocator, VmaPool pool, Ptr<VmaStatistics> pPoolStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetVirtualAllocationInfo(VmaVirtualBlock virtualBlock, VmaVirtualAllocation allocation, Ptr<VmaVirtualAllocationInfo> pVirtualAllocInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaGetVirtualBlockStatistics(VmaVirtualBlock virtualBlock, Ptr<VmaStatistics> pStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaInvalidateAllocation(VmaAllocatorHandle allocator, VmaAllocation allocation, ByteSize offset, ByteSize size)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaInvalidateAllocations(VmaAllocatorHandle allocator, UInt32 allocationCount, Ptr<VmaAllocation> allocations, Ptr<ByteSize> offsets, Ptr<ByteSize> sizes)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Bool32 vmaIsVirtualBlockEmpty(VmaVirtualBlock virtualBlock)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaMapMemory(VmaAllocatorHandle allocator, VmaAllocation allocation, PtrPtr ppData)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaSetAllocationName(VmaAllocatorHandle allocator, VmaAllocation allocation, Ptr<Byte> pName)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaSetAllocationUserData(VmaAllocatorHandle allocator, VmaAllocation allocation, Ptr pUserData)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaSetCurrentFrameIndex(VmaAllocatorHandle allocator, UInt32 frameIndex)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaSetPoolName(VmaAllocatorHandle allocator, VmaPool pool, Ptr<Byte> pName)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaSetVirtualAllocationUserData(VmaVirtualBlock virtualBlock, VmaVirtualAllocation allocation, Ptr pUserData)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaUnmapMemory(VmaAllocatorHandle allocator, VmaAllocation allocation)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|VkResult vmaVirtualAllocate(VmaVirtualBlock virtualBlock, Ptr<VmaVirtualAllocationCreateInfo> pCreateInfo, Ptr<VmaVirtualAllocation> pAllocation, Ptr<ByteSize> pOffset)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|Vma.PInvoke|Void vmaVirtualFree(VmaVirtualBlock virtualBlock, VmaVirtualAllocation allocation)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaAllocateDeviceMemoryFunction|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|constructor|VmaAllocateDeviceMemoryFunction|VmaAllocateDeviceMemoryFunction( handle)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocateDeviceMemoryFunction| Invoke|public readonly|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaAllocation|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|constructor|VmaAllocation|VmaAllocation(IntPtr handle)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocation|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaAllocation|IntPtr VkHandle|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaAllocation|VkObjectType VkObjectType|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum|-|VmaAllocationCreateFlags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags CanAliasBit = 512|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags DedicatedMemoryBit = 1|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags DontBindBit = 128|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags FlagBitsMaxEnum = 2147483647|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags HostAccessAllowTransferInsteadBit = 4096|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags HostAccessRandomBit = 2048|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags HostAccessSequentialWriteBit = 1024|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags MappedBit = 4|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags NeverAllocateBit = 2|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags None = 0|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags StrategyBestFitBit = 65536|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags StrategyFirstFitBit = 131072|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags StrategyMask = 458752|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags StrategyMinMemoryBit = 65536|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags StrategyMinOffsetBit = 262144|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags StrategyMinTimeBit = 131072|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags UpperAddressBit = 64|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags UserDataCopyStringBit = 32|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocationCreateFlags|VmaAllocationCreateFlags WithinBudgetBit = 256|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaAllocationCreateInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationCreateInfo|VmaAllocationCreateFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationCreateInfo|UInt32 MemoryTypeBits|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationCreateInfo|ByteSize MinAlignment|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationCreateInfo|Ptr PUserData|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationCreateInfo|VmaPool Pool|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationCreateInfo|VkMemoryPropertyFlags PreferredFlags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationCreateInfo|Single Priority|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationCreateInfo|VkMemoryPropertyFlags RequiredFlags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationCreateInfo|VmaMemoryUsage Usage|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaAllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationInfo|VkDeviceMemory DeviceMemory|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationInfo|UInt32 MemoryType|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationInfo|ByteSize Offset|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationInfo|Ptr PMappedData|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationInfo|Ptr<Byte> PName|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationInfo|Ptr PUserData|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationInfo|ByteSize Size|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaAllocationInfo2|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationInfo2|VmaAllocationInfo AllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationInfo2|ByteSize BlockSize|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocationInfo2|Bool32 DedicatedMemory|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|class|-|VmaAllocator|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|constructor|VmaAllocator|VmaAllocator(Device device, VmaAllocatorHandle inHandle)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocator|BufferAllocationInfo AllocateBuffer(in VkBufferCreateInfo bufferCreateInfo, in AllocationInfo.CreateInfo allocateCreateInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocator|BufferAllocationInfo AllocateBuffer(in String name, in VkBufferCreateInfo bufferCreateInfo, in AllocationInfo.CreateInfo allocateCreateInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocator|ImageAllocationInfo AllocateImage(in VkImageCreateInfo imageCreateInfo, in AllocationInfo.CreateInfo allocateCreateInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocator|ImageAllocationInfo AllocateImage(in String name, in VkImageCreateInfo imageCreateInfo, in AllocationInfo.CreateInfo allocateCreateInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocator|Void FreeAllocation(in BufferAllocationInfo inAllocation)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocator|Void FreeAllocation(in ImageAllocationInfo inAllocation)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocator|Device GetDevice()|public sealed|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocator|Ptr MapMemory(in AllocationMapInfo allocationMapInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocator|Void UnmapMemory(in AllocationMapInfo allocationMapInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaAllocator|VkAllocator VkAllocator|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaAllocator|VmaAllocatorHandle VkHandle|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum|-|VmaAllocatorCreateFlags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags AmdDeviceCoherentMemoryBit = 16|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags BufferDeviceAddressBit = 32|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags ExtMemoryBudgetBit = 8|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags ExtMemoryPriorityBit = 64|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags ExternallySynchronizedBit = 1|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags FlagBitsMaxEnum = 2147483647|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags KhrBindMemory2Bit = 4|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags KhrDedicatedAllocationBit = 2|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags KhrExternalMemoryWin32Bit = 512|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags KhrMaintenance4Bit = 128|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags KhrMaintenance5Bit = 256|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaAllocatorCreateFlags|VmaAllocatorCreateFlags None = 0|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaAllocatorCreateInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|VkDevice Device|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|VmaAllocatorCreateFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|VkInstance Instance|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|Ptr<VkAllocationCallbacks> PAllocationCallbacks|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|Ptr<VmaDeviceMemoryCallbacks> PDeviceMemoryCallbacks|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|Ptr<ByteSize> PHeapSizeLimit|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|Ptr<VkFlags> PTypeExternalMemoryHandleTypes|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|Ptr<VmaVulkanFunctions> PVulkanFunctions|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|VkPhysicalDevice PhysicalDevice|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|ByteSize PreferredLargeHeapBlockSize|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorCreateInfo|UInt32 VulkanApiVersion|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|class|-|VmaAllocatorEx|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult AllocateDedicatedMemory<T>(T allocator, VkMemoryRequirements pVkMemoryRequirements, VmaAllocationCreateInfo pCreateInfo, Ptr pMemoryAllocateNext, VmaAllocation pAllocation, VmaAllocationInfo pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult AllocateMemory<T>(T allocator, VkMemoryRequirements pVkMemoryRequirements, VmaAllocationCreateInfo pCreateInfo, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult AllocateMemoryForBuffer<T>(T allocator, VkBuffer buffer, VmaAllocationCreateInfo pCreateInfo, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult AllocateMemoryForImage<T>(T allocator, VkImage image, VmaAllocationCreateInfo pCreateInfo, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult AllocateMemoryPages<T>(T allocator, VkMemoryRequirements pVkMemoryRequirements, VmaAllocationCreateInfo pCreateInfo, UIntPtr allocationCount, Span<VmaAllocation> pAllocations, Span<VmaAllocationInfo> pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult BeginDefragmentation<T>(T allocator, VmaDefragmentationInfo pInfo, out VmaDefragmentationContext pContext)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult BeginDefragmentationPass<T>(T allocator, VmaDefragmentationContext context, out VmaDefragmentationPassMoveInfo pPassInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult BindBufferMemory<T>(T allocator, VmaAllocation allocation, VkBuffer buffer)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult BindBufferMemory2<T>(T allocator, VmaAllocation allocation, ByteSize allocationLocalOffset, VkBuffer buffer, Ptr pNext)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult BindImageMemory<T>(T allocator, VmaAllocation allocation, VkImage image)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult BindImageMemory2<T>(T allocator, VmaAllocation allocation, ByteSize allocationLocalOffset, VkImage image, Ptr pNext)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void BuildStatsString<T>(T allocator, out Ptr<Byte> ppStatsString, Bool32 detailedMap)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void BuildVirtualBlockStatsString<T>(T allocator, VmaVirtualBlock virtualBlock, out Ptr<Byte> ppStatsString, Bool32 detailedMap)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void CalculatePoolStatistics<T>(T allocator, VmaPool pool, out VmaDetailedStatistics pPoolStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void CalculateStatistics<T>(T allocator, out VmaTotalStatistics pStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void CalculateVirtualBlockStatistics<T>(T allocator, VmaVirtualBlock virtualBlock, out VmaDetailedStatistics pStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CheckCorruption<T>(T allocator, UInt32 memoryTypeBits)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CheckPoolCorruption<T>(T allocator, VmaPool pool)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void ClearVirtualBlock<T>(T allocator, VmaVirtualBlock virtualBlock)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CopyAllocationToMemory<T>(T allocator, VmaAllocation srcAllocation, ByteSize srcAllocationLocalOffset, Ptr pDstHostPointer, ByteSize size)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CopyMemoryToAllocation<T>(T allocator, Ptr pSrcHostPointer, VmaAllocation dstAllocation, ByteSize dstAllocationLocalOffset, ByteSize size)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreateAliasingBuffer<T>(T allocator, VmaAllocation allocation, VkBufferCreateInfo pBufferCreateInfo, out VkBuffer pBuffer)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreateAliasingBuffer2<T>(T allocator, VmaAllocation allocation, ByteSize allocationLocalOffset, VkBufferCreateInfo pBufferCreateInfo, out VkBuffer pBuffer)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreateAliasingImage<T>(T allocator, VmaAllocation allocation, VkImageCreateInfo pImageCreateInfo, out VkImage pImage)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreateAliasingImage2<T>(T allocator, VmaAllocation allocation, ByteSize allocationLocalOffset, VkImageCreateInfo pImageCreateInfo, out VkImage pImage)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreateBuffer<T>(T allocator, VkBufferCreateInfo pBufferCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, out VkBuffer pBuffer, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreateBufferWithAlignment<T>(T allocator, VkBufferCreateInfo pBufferCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, ByteSize minAlignment, VkBuffer pBuffer, VmaAllocation pAllocation, VmaAllocationInfo pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreateDedicatedBuffer<T>(T allocator, VkBufferCreateInfo pBufferCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, Ptr pMemoryAllocateNext, VkBuffer pBuffer, VmaAllocation pAllocation, VmaAllocationInfo pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreateDedicatedImage<T>(T allocator, VkImageCreateInfo pImageCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, Ptr pMemoryAllocateNext, out VkImage pImage, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreateImage<T>(T allocator, VkImageCreateInfo pImageCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, out VkImage pImage, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreatePool<T>(T allocator, VmaPoolCreateInfo pCreateInfo, out VmaPool pPool)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult CreateVirtualBlock<T>(T allocator, VmaVirtualBlockCreateInfo pCreateInfo, out VmaVirtualBlock pVirtualBlock)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void DestroyBuffer<T>(T allocator, VkBuffer buffer, VmaAllocation allocation)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void DestroyImage<T>(T allocator, VkImage image, VmaAllocation allocation)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void DestroyPool<T>(T allocator, VmaPool pool)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void DestroyVirtualBlock<T>(T allocator, VmaVirtualBlock virtualBlock)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void EndDefragmentation<T>(T allocator, VmaDefragmentationContext context, out VmaDefragmentationStats pStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult EndDefragmentationPass<T>(T allocator, VmaDefragmentationContext context, ref VmaDefragmentationPassMoveInfo pPassInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult FindMemoryTypeIndex<T>(T allocator, UInt32 memoryTypeBits, VmaAllocationCreateInfo pAllocationCreateInfo, out UInt32 pMemoryTypeIndex)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult FindMemoryTypeIndexForBufferInfo<T>(T allocator, VkBufferCreateInfo pBufferCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, out UInt32 pMemoryTypeIndex)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult FindMemoryTypeIndexForImageInfo<T>(T allocator, VkImageCreateInfo pImageCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, out UInt32 pMemoryTypeIndex)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult FlushAllocation<T>(T allocator, VmaAllocation allocation, ByteSize offset, ByteSize size)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult FlushAllocations<T>(T allocator, UInt32 allocationCount, Span<VmaAllocation> allocations, Span<ByteSize> offsets, Span<ByteSize> sizes)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void FreeMemory<T>(T allocator, VmaAllocation allocation)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void FreeMemoryPages<T>(T allocator, UIntPtr allocationCount, Span<VmaAllocation> pAllocations)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void FreeStatsString<T>(T allocator, ReadOnlySpan<Byte> pStatsString)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void FreeVirtualBlockStatsString<T>(T allocator, VmaVirtualBlock virtualBlock, ReadOnlySpan<Byte> pStatsString)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetAllocationInfo<T>(T allocator, VmaAllocation allocation, out VmaAllocationInfo pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetAllocationInfo2<T>(T allocator, VmaAllocation allocation, out VmaAllocationInfo2 pAllocationInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetAllocationMemoryProperties<T>(T allocator, VmaAllocation allocation, VkMemoryPropertyFlags pFlags)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetAllocatorInfo<T>(T allocator, out VmaAllocatorInfo pAllocatorInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetHeapBudgets<T>(T allocator, Span<VmaBudget> pBudgets)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetMemoryProperties<T>(T allocator, out Ptr<VkPhysicalDeviceMemoryProperties> ppPhysicalDeviceMemoryProperties)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetMemoryTypeProperties<T>(T allocator, UInt32 memoryTypeIndex, out VkMemoryPropertyFlags pFlags)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetPhysicalDeviceProperties<T>(T allocator, out Ptr<VkPhysicalDeviceProperties> ppPhysicalDeviceProperties)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetPoolName<T>(T allocator, VmaPool pool, out Ptr<Byte> ppName)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetPoolStatistics<T>(T allocator, VmaPool pool, out VmaStatistics pPoolStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetVirtualAllocationInfo<T>(T allocator, VmaVirtualBlock virtualBlock, VmaVirtualAllocation allocation, out VmaVirtualAllocationInfo pVirtualAllocInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void GetVirtualBlockStatistics<T>(T allocator, VmaVirtualBlock virtualBlock, out VmaStatistics pStats)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult InvalidateAllocation<T>(T allocator, VmaAllocation allocation, ByteSize offset, ByteSize size)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult InvalidateAllocations<T>(T allocator, UInt32 allocationCount, Span<VmaAllocation> allocations, Span<ByteSize> offsets, Span<ByteSize> sizes)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Bool32 IsVirtualBlockEmpty<T>(T allocator, VmaVirtualBlock virtualBlock)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult MapMemory<T>(T allocator, VmaAllocation allocation, PtrPtr ppData)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void SetAllocationName<T>(T allocator, VmaAllocation allocation, ReadOnlySpan<Byte> pName)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void SetAllocationUserData<T>(T allocator, VmaAllocation allocation, Ptr pUserData)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void SetCurrentFrameIndex<T>(T allocator, UInt32 frameIndex)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void SetPoolName<T>(T allocator, VmaPool pool, ReadOnlySpan<Byte> pName)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void SetVirtualAllocationUserData<T>(T allocator, VmaVirtualBlock virtualBlock, VmaVirtualAllocation allocation, Ptr pUserData)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void UnmapMemory<T>(T allocator, VmaAllocation allocation)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|VkResult VirtualAllocate<T>(T allocator, VmaVirtualBlock virtualBlock, VmaVirtualAllocationCreateInfo pCreateInfo, out VmaVirtualAllocation pAllocation, out ByteSize pOffset)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx|Void VirtualFree<T>(T allocator, VmaVirtualBlock virtualBlock, VmaVirtualAllocation allocation)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|class|-|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult AllocateDedicatedMemory(VkMemoryRequirements pVkMemoryRequirements, VmaAllocationCreateInfo pCreateInfo, Ptr pMemoryAllocateNext, VmaAllocation pAllocation, VmaAllocationInfo pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult AllocateMemory(VkMemoryRequirements pVkMemoryRequirements, VmaAllocationCreateInfo pCreateInfo, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult AllocateMemoryForBuffer(VkBuffer buffer, VmaAllocationCreateInfo pCreateInfo, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult AllocateMemoryForImage(VkImage image, VmaAllocationCreateInfo pCreateInfo, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult AllocateMemoryPages(VkMemoryRequirements pVkMemoryRequirements, VmaAllocationCreateInfo pCreateInfo, UIntPtr allocationCount, Span<VmaAllocation> pAllocations, Span<VmaAllocationInfo> pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult BeginDefragmentation(VmaDefragmentationInfo pInfo, out VmaDefragmentationContext pContext)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult BeginDefragmentationPass(VmaDefragmentationContext context, out VmaDefragmentationPassMoveInfo pPassInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult BindBufferMemory(VmaAllocation allocation, VkBuffer buffer)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult BindBufferMemory2(VmaAllocation allocation, ByteSize allocationLocalOffset, VkBuffer buffer, Ptr pNext)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult BindImageMemory(VmaAllocation allocation, VkImage image)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult BindImageMemory2(VmaAllocation allocation, ByteSize allocationLocalOffset, VkImage image, Ptr pNext)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void BuildStatsString(out Ptr<Byte> ppStatsString, Bool32 detailedMap)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void BuildVirtualBlockStatsString(VmaVirtualBlock virtualBlock, out Ptr<Byte> ppStatsString, Bool32 detailedMap)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void CalculatePoolStatistics(VmaPool pool, out VmaDetailedStatistics pPoolStats)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void CalculateStatistics(out VmaTotalStatistics pStats)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void CalculateVirtualBlockStatistics(VmaVirtualBlock virtualBlock, out VmaDetailedStatistics pStats)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CheckCorruption(UInt32 memoryTypeBits)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CheckPoolCorruption(VmaPool pool)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void ClearVirtualBlock(VmaVirtualBlock virtualBlock)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CopyAllocationToMemory(VmaAllocation srcAllocation, ByteSize srcAllocationLocalOffset, Ptr pDstHostPointer, ByteSize size)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CopyMemoryToAllocation(Ptr pSrcHostPointer, VmaAllocation dstAllocation, ByteSize dstAllocationLocalOffset, ByteSize size)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreateAliasingBuffer(VmaAllocation allocation, VkBufferCreateInfo pBufferCreateInfo, out VkBuffer pBuffer)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreateAliasingBuffer2(VmaAllocation allocation, ByteSize allocationLocalOffset, VkBufferCreateInfo pBufferCreateInfo, out VkBuffer pBuffer)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreateAliasingImage(VmaAllocation allocation, VkImageCreateInfo pImageCreateInfo, out VkImage pImage)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreateAliasingImage2(VmaAllocation allocation, ByteSize allocationLocalOffset, VkImageCreateInfo pImageCreateInfo, out VkImage pImage)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreateBuffer(VkBufferCreateInfo pBufferCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, out VkBuffer pBuffer, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreateBufferWithAlignment(VkBufferCreateInfo pBufferCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, ByteSize minAlignment, VkBuffer pBuffer, VmaAllocation pAllocation, VmaAllocationInfo pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreateDedicatedBuffer(VkBufferCreateInfo pBufferCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, Ptr pMemoryAllocateNext, VkBuffer pBuffer, VmaAllocation pAllocation, VmaAllocationInfo pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreateDedicatedImage(VkImageCreateInfo pImageCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, Ptr pMemoryAllocateNext, out VkImage pImage, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreateImage(VkImageCreateInfo pImageCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, out VkImage pImage, out VmaAllocation pAllocation, out VmaAllocationInfo pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreatePool(VmaPoolCreateInfo pCreateInfo, out VmaPool pPool)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult CreateVirtualBlock(VmaVirtualBlockCreateInfo pCreateInfo, out VmaVirtualBlock pVirtualBlock)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void DestroyBuffer(VkBuffer buffer, VmaAllocation allocation)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void DestroyImage(VkImage image, VmaAllocation allocation)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void DestroyPool(VmaPool pool)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void DestroyVirtualBlock(VmaVirtualBlock virtualBlock)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void EndDefragmentation(VmaDefragmentationContext context, out VmaDefragmentationStats pStats)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult EndDefragmentationPass(VmaDefragmentationContext context, ref VmaDefragmentationPassMoveInfo pPassInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult FindMemoryTypeIndex(UInt32 memoryTypeBits, VmaAllocationCreateInfo pAllocationCreateInfo, out UInt32 pMemoryTypeIndex)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult FindMemoryTypeIndexForBufferInfo(VkBufferCreateInfo pBufferCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, out UInt32 pMemoryTypeIndex)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult FindMemoryTypeIndexForImageInfo(VkImageCreateInfo pImageCreateInfo, VmaAllocationCreateInfo pAllocationCreateInfo, out UInt32 pMemoryTypeIndex)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult FlushAllocation(VmaAllocation allocation, ByteSize offset, ByteSize size)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult FlushAllocations(UInt32 allocationCount, Span<VmaAllocation> allocations, Span<ByteSize> offsets, Span<ByteSize> sizes)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void FreeMemory(VmaAllocation allocation)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void FreeMemoryPages(UIntPtr allocationCount, Span<VmaAllocation> pAllocations)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void FreeStatsString(ReadOnlySpan<Byte> pStatsString)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void FreeVirtualBlockStatsString(VmaVirtualBlock virtualBlock, ReadOnlySpan<Byte> pStatsString)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetAllocationInfo(VmaAllocation allocation, out VmaAllocationInfo pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetAllocationInfo2(VmaAllocation allocation, out VmaAllocationInfo2 pAllocationInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetAllocationMemoryProperties(VmaAllocation allocation, VkMemoryPropertyFlags pFlags)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetAllocatorInfo(out VmaAllocatorInfo pAllocatorInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetHeapBudgets(Span<VmaBudget> pBudgets)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetMemoryProperties(out Ptr<VkPhysicalDeviceMemoryProperties> ppPhysicalDeviceMemoryProperties)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetMemoryTypeProperties(UInt32 memoryTypeIndex, out VkMemoryPropertyFlags pFlags)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetPhysicalDeviceProperties(out Ptr<VkPhysicalDeviceProperties> ppPhysicalDeviceProperties)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetPoolName(VmaPool pool, out Ptr<Byte> ppName)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetPoolStatistics(VmaPool pool, out VmaStatistics pPoolStats)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetVirtualAllocationInfo(VmaVirtualBlock virtualBlock, VmaVirtualAllocation allocation, out VmaVirtualAllocationInfo pVirtualAllocInfo)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void GetVirtualBlockStatistics(VmaVirtualBlock virtualBlock, out VmaStatistics pStats)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult InvalidateAllocation(VmaAllocation allocation, ByteSize offset, ByteSize size)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult InvalidateAllocations(UInt32 allocationCount, Span<VmaAllocation> allocations, Span<ByteSize> offsets, Span<ByteSize> sizes)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Bool32 IsVirtualBlockEmpty(VmaVirtualBlock virtualBlock)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult MapMemory(VmaAllocation allocation, PtrPtr ppData)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void SetAllocationName(VmaAllocation allocation, ReadOnlySpan<Byte> pName)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void SetAllocationUserData(VmaAllocation allocation, Ptr pUserData)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void SetCurrentFrameIndex(UInt32 frameIndex)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void SetPoolName(VmaPool pool, ReadOnlySpan<Byte> pName)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void SetVirtualAllocationUserData(VmaVirtualBlock virtualBlock, VmaVirtualAllocation allocation, Ptr pUserData)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void UnmapMemory(VmaAllocation allocation)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|VkResult VirtualAllocate(VmaVirtualBlock virtualBlock, VmaVirtualAllocationCreateInfo pCreateInfo, out VmaVirtualAllocation pAllocation, out ByteSize pOffset)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>|Void VirtualFree(VmaVirtualBlock virtualBlock, VmaVirtualAllocation allocation)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|class|-|VmaAllocatorEx.<G>$C710856E7CBC6473D49190DA9996F05B<1>.<M>$1A08591926072363E2B642E51E0486A9|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaAllocatorHandle|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|constructor|VmaAllocatorHandle|VmaAllocatorHandle(IntPtr handle)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaAllocatorHandle|Boolean IsNull()|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaAllocatorHandle|IntPtr VkHandle|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaAllocatorHandle|VkObjectType VkObjectType|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaAllocatorInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorInfo|VkDevice Device|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorInfo|VkInstance Instance|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaAllocatorInfo|VkPhysicalDevice PhysicalDevice|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaBudget|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaBudget|ByteSize Budget|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaBudget|VmaStatistics Statistics|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaBudget|ByteSize Usage|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaCheckDefragmentationBreakFunction|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|constructor|VmaCheckDefragmentationBreakFunction|VmaCheckDefragmentationBreakFunction( handle)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaCheckDefragmentationBreakFunction| Invoke|public readonly|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaDefragmentationContext|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|constructor|VmaDefragmentationContext|VmaDefragmentationContext(IntPtr handle)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaDefragmentationContext|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaDefragmentationContext|IntPtr VkHandle|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaDefragmentationContext|VkObjectType VkObjectType|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum|-|VmaDefragmentationFlags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaDefragmentationFlags|VmaDefragmentationFlags FlagAlgorithmBalancedBit = 2|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaDefragmentationFlags|VmaDefragmentationFlags FlagAlgorithmExtensiveBit = 8|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaDefragmentationFlags|VmaDefragmentationFlags FlagAlgorithmFastBit = 1|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaDefragmentationFlags|VmaDefragmentationFlags FlagAlgorithmFullBit = 4|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaDefragmentationFlags|VmaDefragmentationFlags FlagAlgorithmMask = 15|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaDefragmentationFlags|VmaDefragmentationFlags FlagBitsMaxEnum = 2147483647|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaDefragmentationFlags|VmaDefragmentationFlags None = 0|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaDefragmentationInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationInfo|VmaDefragmentationFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationInfo|UInt32 MaxAllocationsPerPass|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationInfo|ByteSize MaxBytesPerPass|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationInfo|Ptr PBreakCallbackUserData|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationInfo|VmaCheckDefragmentationBreakFunction PfnBreakCallback|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationInfo|VmaPool Pool|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaDefragmentationMove|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationMove|VmaAllocation DstTmpAllocation|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationMove|VmaDefragmentationMoveOperation Operation|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationMove|VmaAllocation SrcAllocation|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum|-|VmaDefragmentationMoveOperation|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaDefragmentationMoveOperation|VmaDefragmentationMoveOperation Copy = 0|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaDefragmentationMoveOperation|VmaDefragmentationMoveOperation Destroy = 2|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaDefragmentationMoveOperation|VmaDefragmentationMoveOperation Ignore = 1|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaDefragmentationPassMoveInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationPassMoveInfo|UInt32 MoveCount|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationPassMoveInfo|Ptr<VmaDefragmentationMove> PMoves|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaDefragmentationStats|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationStats|UInt32 AllocationsMoved|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationStats|ByteSize BytesFreed|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationStats|ByteSize BytesMoved|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDefragmentationStats|UInt32 DeviceMemoryBlocksFreed|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaDetailedStatistics|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDetailedStatistics|ByteSize AllocationSizeMax|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDetailedStatistics|ByteSize AllocationSizeMin|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDetailedStatistics|VmaStatistics Statistics|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDetailedStatistics|UInt32 UnusedRangeCount|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDetailedStatistics|ByteSize UnusedRangeSizeMax|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDetailedStatistics|ByteSize UnusedRangeSizeMin|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaDetailedStatistics_16|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDetailedStatistics_16|VmaDetailedStatistics Data|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaDetailedStatistics_32|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDetailedStatistics_32|VmaDetailedStatistics Data|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|class|-|VmaDeviceExtensions|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaDeviceExtensions|VmaAllocator CreateVmaAllocator(Device device, VmaAllocatorCreateInfo pCreateInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaDeviceExtensions|VmaAllocatorHandle CreateVmaAllocatorHandle(Device device, VmaAllocatorCreateInfo pCreateInfo)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaDeviceExtensions|Void DestroyVmaAllocator(Device device, VmaAllocator allocator)|public static|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaDeviceMemoryCallbacks|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDeviceMemoryCallbacks|Ptr PUserData|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDeviceMemoryCallbacks|VmaAllocateDeviceMemoryFunction PfnAllocate|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaDeviceMemoryCallbacks|VmaFreeDeviceMemoryFunction PfnFree|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaFreeDeviceMemoryFunction|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|constructor|VmaFreeDeviceMemoryFunction|VmaFreeDeviceMemoryFunction( handle)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaFreeDeviceMemoryFunction| Invoke|public readonly|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum|-|VmaMemoryUsage|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage Auto = 7|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage AutoPreferDevice = 8|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage AutoPreferHost = 9|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage CpuCopy = 5|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage CpuOnly = 2|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage CpuToGpu = 3|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage GpuLazilyAllocated = 6|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage GpuOnly = 1|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage GpuToCpu = 4|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage MaxEnum = 2147483647|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaMemoryUsage|VmaMemoryUsage Unknown = 0|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaPool|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|constructor|VmaPool|VmaPool(IntPtr handle)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaPool|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaPool|IntPtr VkHandle|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaPool|VkObjectType VkObjectType|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum|-|VmaPoolCreateFlags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaPoolCreateFlags|VmaPoolCreateFlags AlgorithmMask = 4|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaPoolCreateFlags|VmaPoolCreateFlags FlagBitsMaxEnum = 2147483647|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaPoolCreateFlags|VmaPoolCreateFlags IgnoreBufferImageGranularityBit = 2|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaPoolCreateFlags|VmaPoolCreateFlags LinearAlgorithmBit = 4|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaPoolCreateFlags|VmaPoolCreateFlags None = 0|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaPoolCreateInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaPoolCreateInfo|ByteSize BlockSize|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaPoolCreateInfo|VmaPoolCreateFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaPoolCreateInfo|UIntPtr MaxBlockCount|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaPoolCreateInfo|UInt32 MemoryTypeIndex|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaPoolCreateInfo|ByteSize MinAllocationAlignment|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaPoolCreateInfo|UIntPtr MinBlockCount|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaPoolCreateInfo|Ptr PMemoryAllocateNext|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaPoolCreateInfo|Single Priority|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaStatistics|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaStatistics|ByteSize AllocationBytes|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaStatistics|UInt32 AllocationCount|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaStatistics|ByteSize BlockBytes|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaStatistics|UInt32 BlockCount|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaTotalStatistics|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaTotalStatistics|VmaDetailedStatistics_16 MemoryHeap|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaTotalStatistics|VmaDetailedStatistics_32 MemoryType|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaTotalStatistics|VmaDetailedStatistics Total|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaVirtualAllocation|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|constructor|VmaVirtualAllocation|VmaVirtualAllocation(IntPtr handle)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaVirtualAllocation|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaVirtualAllocation|IntPtr VkHandle|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaVirtualAllocation|VkObjectType VkObjectType|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum|-|VmaVirtualAllocationCreateFlags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualAllocationCreateFlags|VmaVirtualAllocationCreateFlags FlagBitsMaxEnum = 2147483647|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualAllocationCreateFlags|VmaVirtualAllocationCreateFlags None = 0|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualAllocationCreateFlags|VmaVirtualAllocationCreateFlags StrategyMask = 458752|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualAllocationCreateFlags|VmaVirtualAllocationCreateFlags StrategyMinMemoryBit = 65536|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualAllocationCreateFlags|VmaVirtualAllocationCreateFlags StrategyMinOffsetBit = 262144|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualAllocationCreateFlags|VmaVirtualAllocationCreateFlags StrategyMinTimeBit = 131072|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualAllocationCreateFlags|VmaVirtualAllocationCreateFlags UpperAddressBit = 64|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaVirtualAllocationCreateInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVirtualAllocationCreateInfo|ByteSize Alignment|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVirtualAllocationCreateInfo|VmaVirtualAllocationCreateFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVirtualAllocationCreateInfo|Ptr PUserData|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVirtualAllocationCreateInfo|ByteSize Size|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaVirtualAllocationInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVirtualAllocationInfo|ByteSize Offset|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVirtualAllocationInfo|Ptr PUserData|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVirtualAllocationInfo|ByteSize Size|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaVirtualBlock|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|constructor|VmaVirtualBlock|VmaVirtualBlock(IntPtr handle)|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|method|VmaVirtualBlock|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaVirtualBlock|IntPtr VkHandle|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|property|VmaVirtualBlock|VkObjectType VkObjectType|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum|-|VmaVirtualBlockCreateFlags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualBlockCreateFlags|VmaVirtualBlockCreateFlags AlgorithmMask = 1|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualBlockCreateFlags|VmaVirtualBlockCreateFlags FlagBitsMaxEnum = 2147483647|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualBlockCreateFlags|VmaVirtualBlockCreateFlags LinearAlgorithmBit = 1|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|enum-member|VmaVirtualBlockCreateFlags|VmaVirtualBlockCreateFlags None = 0|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaVirtualBlockCreateInfo|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVirtualBlockCreateInfo|VmaVirtualBlockCreateFlags Flags|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVirtualBlockCreateInfo|Ptr<VkAllocationCallbacks> PAllocationCallbacks|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVirtualBlockCreateInfo|ByteSize Size|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|struct|-|VmaVulkanFunctions|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkAllocateMemory VkAllocateMemory|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkBindBufferMemory VkBindBufferMemory|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkBindBufferMemory2KHR VkBindBufferMemory2KHR|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkBindImageMemory VkBindImageMemory|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkBindImageMemory2KHR VkBindImageMemory2KHR|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkCmdCopyBuffer VkCmdCopyBuffer|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkCreateBuffer VkCreateBuffer|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkCreateImage VkCreateImage|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkDestroyBuffer VkDestroyBuffer|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkDestroyImage VkDestroyImage|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkFlushMappedMemoryRanges VkFlushMappedMemoryRanges|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkFreeMemory VkFreeMemory|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetBufferMemoryRequirements VkGetBufferMemoryRequirements|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetBufferMemoryRequirements2KHR VkGetBufferMemoryRequirements2KHR|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetDeviceBufferMemoryRequirementsKHR VkGetDeviceBufferMemoryRequirements|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetDeviceImageMemoryRequirementsKHR VkGetDeviceImageMemoryRequirements|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetDeviceProcAddr VkGetDeviceProcAddr|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetImageMemoryRequirements VkGetImageMemoryRequirements|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetImageMemoryRequirements2KHR VkGetImageMemoryRequirements2KHR|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetInstanceProcAddr VkGetInstanceProcAddr|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|Ptr VkGetMemoryWin32HandleKHR|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetPhysicalDeviceMemoryProperties VkGetPhysicalDeviceMemoryProperties|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetPhysicalDeviceMemoryProperties2KHR VkGetPhysicalDeviceMemoryProperties2KHR|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetPhysicalDeviceProperties VkGetPhysicalDeviceProperties|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkGetPhysicalDeviceProperties2KHR VkGetPhysicalDeviceProperties2KHR|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkInvalidateMappedMemoryRanges VkInvalidateMappedMemoryRanges|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkMapMemory VkMapMemory|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3
+Brutal.VulkanApi.Vma|field|VmaVulkanFunctions|VkUnmapMemory VkUnmapMemory|public|Ahwoo.BRUTAL.Vulkan.Vma@2026.10.3

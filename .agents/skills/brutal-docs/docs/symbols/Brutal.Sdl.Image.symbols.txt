@@ -1,0 +1,276 @@
+Brutal.SdlApi.Image|struct|-|ImgAnimation|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|ImgAnimation|Int32 count|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|ImgAnimation|Int32* delays|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|ImgAnimation|SdlSurface** frames|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|ImgAnimation|Int32 h|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|ImgAnimation|Int32 w|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|struct|-|ImgAnimationDecoder|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder|Boolean Close()|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder|Void Dispose()|public sealed|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder|Boolean GetFrame(SdlSurface** frame, out UInt64 duration)|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder|UInt32 GetProperties()|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder|ImgAnimationDecoderStatus GetStatus()|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder|Boolean Reset()|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|property|ImgAnimationDecoder|ImgAnimationDecoder.Handle Pointer|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|struct|-|ImgAnimationDecoder.Handle|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|constructor|ImgAnimationDecoder.Handle|ImgAnimationDecoder.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder.Handle|Boolean Equals(ImgAnimationDecoder.Handle other)|public sealed|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationDecoder.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|property|ImgAnimationDecoder.Handle|IntPtr Value|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|enum|-|ImgAnimationDecoderStatus|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|enum-member|ImgAnimationDecoderStatus|ImgAnimationDecoderStatus Complete = 2|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|enum-member|ImgAnimationDecoderStatus|ImgAnimationDecoderStatus Failed = 1|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|enum-member|ImgAnimationDecoderStatus|ImgAnimationDecoderStatus Invalid = -1|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|enum-member|ImgAnimationDecoderStatus|ImgAnimationDecoderStatus Ok = 0|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|struct|-|ImgAnimationEncoder|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationEncoder|Boolean AddFrame(SdlSurface* surface, UInt64 duration)|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationEncoder|Boolean Close()|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationEncoder|Void Dispose()|public sealed|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationEncoder|Boolean IsNull()|public sealed|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|property|ImgAnimationEncoder|ImgAnimationEncoder.Handle Pointer|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|struct|-|ImgAnimationEncoder.Handle|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|constructor|ImgAnimationEncoder.Handle|ImgAnimationEncoder.Handle(IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationEncoder.Handle|Void Deconstruct(out IntPtr Value)|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationEncoder.Handle|Boolean Equals(ImgAnimationEncoder.Handle other)|public sealed|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationEncoder.Handle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationEncoder.Handle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|ImgAnimationEncoder.Handle|String ToString()|public virtual|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|property|ImgAnimationEncoder.Handle|IntPtr Value|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|class|-|SdlImage|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean AddAnimationEncoderFrame(ImgAnimationEncoder encoder, SdlSurface* surface, UInt64 duration)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean CloseAnimationDecoder(ImgAnimationDecoder decoder)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean CloseAnimationEncoder(ImgAnimationEncoder encoder)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlCursor CreateAnimatedCursor(ImgAnimation* anim, Int32 hot_x, Int32 hot_y)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimationDecoder CreateAnimationDecoder(String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimationDecoder CreateAnimationDecoderIO(IntPtr src, Boolean closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimationDecoder CreateAnimationDecoderWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimationEncoder CreateAnimationEncoder(String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimationEncoder CreateAnimationEncoderIO(IntPtr dst, Boolean closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimationEncoder CreateAnimationEncoderWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void FreeAnimation(ImgAnimation* anim)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean GetAnimationDecoderFrame(ImgAnimationDecoder decoder, SdlSurface** frame, out UInt64 duration)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|UInt32 GetAnimationDecoderProperties(ImgAnimationDecoder decoder)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimationDecoderStatus GetAnimationDecoderStatus(ImgAnimationDecoder decoder)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* GetClipboardImage()|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsANI(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsAVIF(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsBMP(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsCUR(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsGIF(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsICO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsJPG(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsJXL(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsLBM(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsPCX(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsPNG(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsPNM(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsQOI(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsSVG(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsTIF(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsWEBP(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsXCF(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsXPM(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean IsXV(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* Load(String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimation* LoadANIAnimationIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimation* LoadAPNGAnimationIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimation* LoadAVIFAnimationIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadAVIFIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimation* LoadAnimation(String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimation* LoadAnimationIO(IntPtr src, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimation* LoadAnimationTypedIO(IntPtr src, Boolean closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadBMPIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadCURIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimation* LoadGIFAnimationIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadGIFIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|IntPtr LoadGPUTexture(SdlGpuDevice device, IntPtr copy_pass, String file, out Int32 width, out Int32 height)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|IntPtr LoadGPUTextureIO(SdlGpuDevice device, IntPtr copy_pass, IntPtr src, Boolean closeio, out Int32 width, out Int32 height)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|IntPtr LoadGPUTextureTypedIO(SdlGpuDevice device, IntPtr copy_pass, IntPtr src, Boolean closeio, String type, out Int32 width, out Int32 height)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadICOIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadIO(IntPtr src, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadJPGIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadJXLIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadLBMIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadPCXIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadPNGIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadPNMIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadQOIIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadSVGIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadSizedSVGIO(IntPtr src, Int32 width, Int32 height)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadTGAIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadTIFIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlTexture LoadTexture(SdlRenderer renderer, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlTexture LoadTextureIO(SdlRenderer renderer, IntPtr src, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlTexture LoadTextureTypedIO(SdlRenderer renderer, IntPtr src, Boolean closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadTypedIO(IntPtr src, Boolean closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|ImgAnimation* LoadWEBPAnimationIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadWEBPIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadXCFIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadXPMIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|SdlSurface* LoadXVIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Boolean ResetAnimationDecoder(ImgAnimationDecoder decoder)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void Save(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveANIAnimationIO(ImgAnimation* anim, IntPtr dst, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveAPNGAnimationIO(ImgAnimation* anim, IntPtr dst, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveAVIF(SdlSurface* surface, String file, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveAVIFAnimationIO(ImgAnimation* anim, IntPtr dst, Boolean closeio, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveAVIFIO(SdlSurface* surface, IntPtr dst, Boolean closeio, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveAnimation(ImgAnimation* anim, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveAnimationTypedIO(ImgAnimation* anim, IntPtr dst, Boolean closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveBMP(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveBMPIO(SdlSurface* surface, IntPtr dst, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveCUR(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveCURIO(SdlSurface* surface, IntPtr dst, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveGIF(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveGIFAnimationIO(ImgAnimation* anim, IntPtr dst, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveGIFIO(SdlSurface* surface, IntPtr dst, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveICO(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveICOIO(SdlSurface* surface, IntPtr dst, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveJPG(SdlSurface* surface, String file, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveJPGIO(SdlSurface* surface, IntPtr dst, Boolean closeio, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SavePNG(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SavePNGIO(SdlSurface* surface, IntPtr dst, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveTGA(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveTGAIO(SdlSurface* surface, IntPtr dst, Boolean closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveTypedIO(SdlSurface* surface, IntPtr dst, Boolean closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveWEBP(SdlSurface* surface, String file, Single quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveWEBPAnimationIO(ImgAnimation* anim, IntPtr dst, Boolean closeio, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Void SaveWEBPIO(SdlSurface* surface, IntPtr dst, Boolean closeio, Single quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage|Int32 Version()|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|class|-|SdlImage.Constants|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateAvifAllowIncrementalBoolean|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateAvifAllowProgressiveBoolean|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateAvifMaxThreadsNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateFilenameString|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateGifNumColorsNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateGifTransparentColorIndexNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateIostreamAutocloseBoolean|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateIostreamPointer|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateTimebaseDenominatorNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateTimebaseNumeratorNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationDecoderCreateTypeString|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationEncoderCreateAvifKeyframeIntervalNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationEncoderCreateAvifMaxThreadsNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationEncoderCreateFilenameString|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationEncoderCreateGifUseLutBoolean|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationEncoderCreateIostreamAutocloseBoolean|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationEncoderCreateIostreamPointer|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationEncoderCreateQualityNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationEncoderCreateTimebaseDenominatorNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationEncoderCreateTimebaseNumeratorNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropAnimationEncoderCreateTypeString|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropMetadataAuthorString|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropMetadataCopyrightString|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropMetadataCreationTimeString|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropMetadataDescriptionString|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropMetadataFrameCountNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropMetadataIgnorePropsBoolean|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropMetadataLoopCountNumber|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|field|SdlImage.Constants|String PropMetadataTitleString|public const|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|class|-|SdlImage.PInvoke|public|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte AddAnimationEncoderFrame(ImgAnimationEncoder encoder, SdlSurface* surface, UInt64 duration)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte CloseAnimationDecoder(ImgAnimationDecoder decoder)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte CloseAnimationEncoder(ImgAnimationEncoder encoder)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlCursor CreateAnimatedCursor(ImgAnimation* anim, Int32 hot_x, Int32 hot_y)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimationDecoder CreateAnimationDecoder(String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimationDecoder CreateAnimationDecoderIO(IntPtr src, Byte closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimationDecoder CreateAnimationDecoderWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimationEncoder CreateAnimationEncoder(String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimationEncoder CreateAnimationEncoderIO(IntPtr dst, Byte closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimationEncoder CreateAnimationEncoderWithProperties(UInt32 props)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Void FreeAnimation(ImgAnimation* anim)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte GetAnimationDecoderFrame(ImgAnimationDecoder decoder, SdlSurface** frame, UInt64* duration)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|UInt32 GetAnimationDecoderProperties(ImgAnimationDecoder decoder)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimationDecoderStatus GetAnimationDecoderStatus(ImgAnimationDecoder decoder)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* GetClipboardImage()|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsANI(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsAVIF(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsBMP(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsCUR(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsGIF(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsICO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsJPG(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsJXL(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsLBM(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsPCX(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsPNG(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsPNM(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsQOI(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsSVG(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsTIF(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsWEBP(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsXCF(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsXPM(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte IsXV(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* Load(String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimation* LoadANIAnimationIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimation* LoadAPNGAnimationIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimation* LoadAVIFAnimationIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadAVIFIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimation* LoadAnimation(String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimation* LoadAnimationIO(IntPtr src, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimation* LoadAnimationTypedIO(IntPtr src, Byte closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadBMPIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadCURIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimation* LoadGIFAnimationIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadGIFIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|IntPtr LoadGPUTexture(SdlGpuDevice device, IntPtr copy_pass, String file, Int32* width, Int32* height)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|IntPtr LoadGPUTextureIO(SdlGpuDevice device, IntPtr copy_pass, IntPtr src, Byte closeio, Int32* width, Int32* height)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|IntPtr LoadGPUTextureTypedIO(SdlGpuDevice device, IntPtr copy_pass, IntPtr src, Byte closeio, String type, Int32* width, Int32* height)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadICOIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadIO(IntPtr src, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadJPGIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadJXLIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadLBMIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadPCXIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadPNGIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadPNMIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadQOIIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadSVGIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadSizedSVGIO(IntPtr src, Int32 width, Int32 height)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadTGAIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadTIFIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlTexture LoadTexture(SdlRenderer renderer, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlTexture LoadTextureIO(SdlRenderer renderer, IntPtr src, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlTexture LoadTextureTypedIO(SdlRenderer renderer, IntPtr src, Byte closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadTypedIO(IntPtr src, Byte closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|ImgAnimation* LoadWEBPAnimationIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadWEBPIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadXCFIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadXPMIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* LoadXVIO(IntPtr src)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* ReadXPMFromArray(Byte** xpm)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|SdlSurface* ReadXPMFromArrayToRGB888(Byte** xpm)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte ResetAnimationDecoder(ImgAnimationDecoder decoder)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte Save(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveANIAnimationIO(ImgAnimation* anim, IntPtr dst, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveAPNGAnimationIO(ImgAnimation* anim, IntPtr dst, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveAVIF(SdlSurface* surface, String file, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveAVIFAnimationIO(ImgAnimation* anim, IntPtr dst, Byte closeio, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveAVIFIO(SdlSurface* surface, IntPtr dst, Byte closeio, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveAnimation(ImgAnimation* anim, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveAnimationTypedIO(ImgAnimation* anim, IntPtr dst, Byte closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveBMP(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveBMPIO(SdlSurface* surface, IntPtr dst, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveCUR(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveCURIO(SdlSurface* surface, IntPtr dst, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveGIF(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveGIFAnimationIO(ImgAnimation* anim, IntPtr dst, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveGIFIO(SdlSurface* surface, IntPtr dst, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveICO(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveICOIO(SdlSurface* surface, IntPtr dst, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveJPG(SdlSurface* surface, String file, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveJPGIO(SdlSurface* surface, IntPtr dst, Byte closeio, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SavePNG(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SavePNGIO(SdlSurface* surface, IntPtr dst, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveTGA(SdlSurface* surface, String file)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveTGAIO(SdlSurface* surface, IntPtr dst, Byte closeio)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveTypedIO(SdlSurface* surface, IntPtr dst, Byte closeio, String type)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveWEBP(SdlSurface* surface, String file, Single quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveWEBPAnimationIO(ImgAnimation* anim, IntPtr dst, Byte closeio, Int32 quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Byte SaveWEBPIO(SdlSurface* surface, IntPtr dst, Byte closeio, Single quality)|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3
+Brutal.SdlApi.Image|method|SdlImage.PInvoke|Int32 Version()|public static|Ahwoo.BRUTAL.Sdl.Image@2026.10.3

@@ -1,0 +1,45 @@
+Brutal.NativeFileDialogApi|struct|-|FileDialogInfo|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|constructor|FileDialogInfo|FileDialogInfo()|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|FileDialogInfo|String DefaultPath|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|FileDialogInfo|ReadOnlySpan<FilterItem> FilterList|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|FileDialogInfo|IntPtr ParentWindow|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|struct|-|FilterItem|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|constructor|FilterItem|FilterItem()|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|FilterItem|String Name|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|FilterItem|String Spec|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|struct|-|FolderDialogInfo|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|constructor|FolderDialogInfo|FolderDialogInfo()|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|FolderDialogInfo|String DefaultPath|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|FolderDialogInfo|IntPtr ParentWindow|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|struct|-|MultipleFileDialogInfo|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|constructor|MultipleFileDialogInfo|MultipleFileDialogInfo()|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|MultipleFileDialogInfo|String DefaultPath|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|MultipleFileDialogInfo|ReadOnlySpan<FilterItem> FilterList|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|MultipleFileDialogInfo|IntPtr ParentWindow|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|struct|-|MultipleFolderDialogInfo|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|constructor|MultipleFolderDialogInfo|MultipleFolderDialogInfo()|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|MultipleFolderDialogInfo|String DefaultPath|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|MultipleFolderDialogInfo|IntPtr ParentWindow|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|class|-|NativeFileDialog|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|Void Initialize()|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|String OpenDialog(FileDialogInfo inArgs)|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|String OpenDialog(FileDialogInfo inArgs, out NativeFileDialog.Result result)|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|String OpenDialog(FolderDialogInfo inArgs)|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|String OpenDialog(FolderDialogInfo inArgs, out NativeFileDialog.Result result)|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|String OpenDialog(SaveFileDialogInfo inArgs)|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|String OpenDialog(SaveFileDialogInfo inArgs, out NativeFileDialog.Result result)|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|String[] OpenDialog(MultipleFileDialogInfo inArgs)|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|String[] OpenDialog(MultipleFileDialogInfo inArgs, out NativeFileDialog.Result result)|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|String[] OpenDialog(MultipleFolderDialogInfo inArgs)|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|String[] OpenDialog(MultipleFolderDialogInfo inArgs, out NativeFileDialog.Result result)|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|method|NativeFileDialog|Void Shutdown()|public static|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|enum|-|NativeFileDialog.Result|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|enum-member|NativeFileDialog.Result|NativeFileDialog.Result Cancel = 2|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|enum-member|NativeFileDialog.Result|NativeFileDialog.Result Error = 0|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|enum-member|NativeFileDialog.Result|NativeFileDialog.Result Okay = 1|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|struct|-|SaveFileDialogInfo|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|constructor|SaveFileDialogInfo|SaveFileDialogInfo()|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|SaveFileDialogInfo|String DefaultName|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|SaveFileDialogInfo|String DefaultPath|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|SaveFileDialogInfo|ReadOnlySpan<FilterItem> FilterList|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3
+Brutal.NativeFileDialogApi|field|SaveFileDialogInfo|IntPtr ParentWindow|public|Ahwoo.BRUTAL.NativeFileDialog@2026.10.3

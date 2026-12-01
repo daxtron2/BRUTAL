@@ -1,0 +1,23 @@
+Brutal.ImGuiApi.FreeType|class|-|ImGuiFreeType|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|constructor|ImGuiFreeType|ImGuiFreeType()|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|method|ImGuiFreeType|Boolean DebugEditFontLoaderFlags(ref ImGuiFreeTypeLoaderFlags pFontLoaderFlags)|public static|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|method|ImGuiFreeType|ImFontLoaderPtr GetFontLoader()|public static|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|method|ImGuiFreeType|Void SetAllocatorFunctions(ImGuiMemAllocFunc allocFunc, ImGuiMemFreeFunc freeFunc, Ptr userData)|public static|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|method|ImGuiFreeType|Void SetAllocatorFunctions( allocFunc,  freeFunc, Ptr userData)|public static|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|class|-|ImGuiFreeType.PInvoke|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|constructor|ImGuiFreeType.PInvoke|ImGuiFreeType.PInvoke()|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|method|ImGuiFreeType.PInvoke|Bool8 DebugEditFontLoaderFlags(ImGuiFreeTypeLoaderFlags* p_font_loader_flags)|public static|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|method|ImGuiFreeType.PInvoke|ImFontLoader* GetFontLoader()|public static|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|method|ImGuiFreeType.PInvoke|Void SetAllocatorFunctions(IntPtr alloc_func, IntPtr free_func, Void* user_data)|public static|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum|-|ImGuiFreeTypeLoaderFlags|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags Bitmap = 512|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags Bold = 32|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags ForceAutoHint = 4|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags LightHinting = 8|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags LoadColor = 256|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags MonoHinting = 16|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags Monochrome = 128|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags NoAutoHint = 2|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags NoHinting = 1|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags None = 0|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3
+Brutal.ImGuiApi.FreeType|enum-member|ImGuiFreeTypeLoaderFlags|ImGuiFreeTypeLoaderFlags Oblique = 64|public|Ahwoo.BRUTAL.ImGui.FreeType@2026.10.3

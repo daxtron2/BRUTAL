@@ -1,0 +1,461 @@
+Brutal.TextureApi|class|-|DerivedTexturePropertiesExtensions|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|DerivedTexturePropertiesExtensions|TexelCount3 Extent(ITexture texture, Int32 level)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|DerivedTexturePropertiesExtensions|Int32 get_Depth(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|DerivedTexturePropertiesExtensions|Int32 get_Height(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|DerivedTexturePropertiesExtensions|Boolean get_Is1d(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|DerivedTexturePropertiesExtensions|Boolean get_Is2d(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|DerivedTexturePropertiesExtensions|Boolean get_Is3d(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|DerivedTexturePropertiesExtensions|Int32 get_Width(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|class|-|DerivedTexturePropertiesExtensions.<G>$CDE144D56002F414EF1B742E741ABCBC|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|DerivedTexturePropertiesExtensions.<G>$CDE144D56002F414EF1B742E741ABCBC|TexelCount3 Extent(Int32 level)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|DerivedTexturePropertiesExtensions.<G>$CDE144D56002F414EF1B742E741ABCBC|Int32 Depth|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|DerivedTexturePropertiesExtensions.<G>$CDE144D56002F414EF1B742E741ABCBC|Int32 Height|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|DerivedTexturePropertiesExtensions.<G>$CDE144D56002F414EF1B742E741ABCBC|Boolean Is1d|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|DerivedTexturePropertiesExtensions.<G>$CDE144D56002F414EF1B742E741ABCBC|Boolean Is2d|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|DerivedTexturePropertiesExtensions.<G>$CDE144D56002F414EF1B742E741ABCBC|Boolean Is3d|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|DerivedTexturePropertiesExtensions.<G>$CDE144D56002F414EF1B742E741ABCBC|Int32 Width|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|class|-|DerivedTexturePropertiesExtensions.<G>$CDE144D56002F414EF1B742E741ABCBC.<M>$F8ADAF5017B0A4082E440794F7446FD9|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|class|-|GliConversionUtils|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|GliConversionUtils|Gli.Target GetTarget(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|GliConversionUtils|Gli.Target GetTarget(TexelCount3 extent, Int32 layerCount, Boolean isCubemap)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|GliConversionUtils|GliTexture ToGliTexture(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|class|-|GliFormatExtensions|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|GliFormatExtensions|Gli.Format ToGliFormat(TextureFormat format)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|GliFormatExtensions|TextureFormat ToTextureFormat(Gli.Format gliFormat)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|class|-|GliTexture|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|constructor|GliTexture|GliTexture(Gli.Texture nativeTexture)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|GliTexture|Void Destroy()|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|GliTexture|Span<Byte> ImageData(Int32 level, Int32 layer, Int32 faceOrSlice)|public sealed|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|GliTexture|ByteSize RowPitch(Int32 level)|public sealed|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|property|GliTexture|Span<Byte> Data|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|property|GliTexture|Int32 DimensionCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|property|GliTexture|TexelCount3 Extent|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|property|GliTexture|Int32 FaceCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|property|GliTexture|TextureFormat Format|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|property|GliTexture|Boolean IsArray|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|property|GliTexture|Boolean IsCubemap|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|property|GliTexture|Int32 LayerCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|property|GliTexture|Int32 LevelCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|class|-|GliTextureException|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|constructor|GliTextureException|GliTextureException(String message)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|class|-|GliTextureSaveException|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|constructor|GliTextureSaveException|GliTextureSaveException(String message)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|class|-|Loader|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|Loader|GliTexture LoadFromFile(String filePath)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|Loader|GliTexture LoadFromMemory(ReadOnlySpan<Byte> data)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|property|Loader|FrozenSet<String> SupportedExtensions|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|class|-|Writer|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|Writer|Void SaveToFile(ITexture texture, String filePath)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Gli|method|Writer|Void SaveToFile(TextureDescriptor descriptor, String filePath)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|interface|-|ITexture|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|ITexture|Span<Byte> ImageData(Int32 level, Int32 layer, Int32 faceOrSlice)|public abstract|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|ITexture|ByteSize RowPitch(Int32 level)|public abstract|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ITexture|Span<Byte> Data|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ITexture|Int32 DimensionCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ITexture|TexelCount3 Extent|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ITexture|Int32 FaceCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ITexture|TextureFormat Format|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ITexture|Boolean IsArray|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ITexture|Boolean IsCubemap|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ITexture|Int32 LayerCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ITexture|Int32 LevelCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|class|-|ITextureExtensions|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|ITextureExtensions|ITextureExtensions.ScopedTexture Using(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|struct|-|ITextureExtensions.ScopedTexture|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|constructor|ITextureExtensions.ScopedTexture|ITextureExtensions.ScopedTexture(ITexture texture)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|ITextureExtensions.ScopedTexture|Void Dispose()|public sealed|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ITextureExtensions.ScopedTexture|ITexture Texture|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|class|-|Converter|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|method|Converter|KtxTexture ToV2KtxTexture(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|class|-|KtxTexture|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|constructor|KtxTexture|KtxTexture(KtxTextureHandle commonTextureHandle)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|method|KtxTexture|Void Destroy()|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|method|KtxTexture|Span<Byte> ImageData(Int32 level, Int32 layer, Int32 face)|public sealed|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|method|KtxTexture|Boolean IsRow4BytePadded(Int32 level)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|method|KtxTexture|ByteSize RowPitch(Int32 level)|public sealed|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|method|KtxTexture|KtxErrorCode SaveToFile(String filePath)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTexture|Span<Byte> Data|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTexture|Int32 DimensionCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTexture|TexelCount3 Extent|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTexture|Int32 FaceCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTexture|TextureFormat Format|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTexture|Boolean IsArray|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTexture|Boolean IsCubemap|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTexture|Int32 LayerCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTexture|Int32 LevelCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTexture|KtxTextureHandle UnderlyingKtxTextureHandle|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|class|-|KtxTextureException|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|constructor|KtxTextureException|KtxTextureException(String message, Nullable<KtxErrorCode> errorCode)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|KtxTextureException|Nullable<KtxErrorCode> ErrorCode|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|class|-|Loader|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|method|Loader|KtxTexture LoadFromFile(String filePath, Loader.LoadSettings loadOptions)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|method|Loader|KtxTexture LoadFromMemory(ReadOnlySpan<Byte> data, Loader.LoadSettings loadData)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|Loader|FrozenSet<String> SupportedExtensions|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|class|-|Loader.LoadSettings|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|constructor|Loader.LoadSettings|Loader.LoadSettings()|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|property|Loader.LoadSettings|Loader.LoadSettings Default|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|field|Loader.LoadSettings|Boolean LazyLoad|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|field|Loader.LoadSettings|KtxTranscodeFmt SuperCompressionTranscodeFormat|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|class|-|Writer|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|method|Writer|Void SaveToFile(ITexture texture, String filePath)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Ktx|method|Writer|Void SaveToFile(TextureDescriptor descriptor, String filePath)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|class|-|ResourceTracker<1>.Comparer|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|constructor|ResourceTracker<1>.Comparer|ResourceTracker<1>.Comparer()|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|ResourceTracker<1>.Comparer|Boolean Equals(ResourceTracker<T> x, ResourceTracker<T> y)|public sealed|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|ResourceTracker<1>.Comparer|Int32 GetHashCode(ResourceTracker<T> obj)|public sealed|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|struct|-|ResourceTracker<1>.TrackedResource|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ResourceTracker<1>.TrackedResource|T Instance|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|ResourceTracker<1>.TrackedResource|StackTrace StackTrace|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|Loader|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|method|Loader|StbTexture LoadFromFile(String filePath, Loader.LoadSettings loadInfo)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|method|Loader|StbTexture LoadFromMemory(ReadOnlySpan<Byte> data, Loader.LoadSettings loadInfo)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|Loader|FrozenSet<String> SupportedExtensions|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|Loader.LoadSettings|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|constructor|Loader.LoadSettings|Loader.LoadSettings()|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|field|Loader.LoadSettings|Nullable<Int32> ForceChannels|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|field|Loader.LoadSettings|Nullable<Stb.DataType> ForceDataType|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|field|Loader.LoadSettings|Loader.LoadSettings ForceRgba8|public readonly|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|StbDataTypeExtensions|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|method|StbDataTypeExtensions|Stb.DataType ToStbDataType(TextureFormat format)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|StbTexture|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|method|StbTexture|Void Destroy()|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|method|StbTexture|Span<Byte> ImageData(Int32 level, Int32 layer, Int32 face)|public sealed|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|method|StbTexture|ByteSize RowPitch(Int32 level)|public sealed|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture|Int32 Channels|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture|Span<Byte> Data|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture|Int32 DimensionCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture|TexelCount3 Extent|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture|Int32 FaceCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture|TextureFormat Format|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture|Boolean IsArray|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture|Boolean IsCubemap|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture|Int32 LayerCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture|Int32 LevelCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|StbTexture16|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture16|TextureFormat Format|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|StbTexture8|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTexture8|TextureFormat Format|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|StbTextureException|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|constructor|StbTextureException|StbTextureException(String message)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|StbTextureF|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|StbTextureF|TextureFormat Format|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|StbTextureReadException|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|constructor|StbTextureReadException|StbTextureReadException(String message)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|StbTextureWriteException|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|constructor|StbTextureWriteException|StbTextureWriteException(String message)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|Writer|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|method|Writer|Void SaveToFile(ITexture texture, String filePath, Writer.JpegWriteSettings saveInfo)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|method|Writer|Void SaveToFile(TextureDescriptor descriptor, String filePath, Writer.JpegWriteSettings saveOptions)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|Writer|FrozenSet<String> SupportedExtensions|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|class|-|Writer.JpegWriteSettings|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|constructor|Writer.JpegWriteSettings|Writer.JpegWriteSettings()|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|property|Writer.JpegWriteSettings|Writer.JpegWriteSettings Default|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|field|Writer.JpegWriteSettings|Int32 DEFAULT_QUALITY|public const|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi.Stb|field|Writer.JpegWriteSettings|Int32 Quality|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|struct|-|TexelCount3|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|constructor|TexelCount3|TexelCount3(Int32 X, Int32 Y, Int32 Z)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TexelCount3|Void Deconstruct(out Int32 X, out Int32 Y, out Int32 Z)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TexelCount3|Boolean Equals(TexelCount3 other)|public sealed|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TexelCount3|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TexelCount3|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TexelCount3|String ToString()|public virtual|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|TexelCount3|Int32 X|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|TexelCount3|Int32 Y|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|TexelCount3|Int32 Z|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|struct|-|TextureDescriptor|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|field|TextureDescriptor|ReadOnlySpan<Byte> Data|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|field|TextureDescriptor|TexelCount3 Extent|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|field|TextureDescriptor|Int32 FaceCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|field|TextureDescriptor|TextureFormat Format|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|field|TextureDescriptor|Boolean IsCubemap|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|field|TextureDescriptor|Int32 LayerCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|field|TextureDescriptor|Int32 MipmapCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|class|-|TextureException|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|constructor|TextureException|TextureException(String message)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum|-|TextureFormat|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A1B5G5R5_UNorm_Pack16KHR = 1000470000|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A1R5G5B5_UNorm_Pack16 = 8|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2B10G10R10_SInt_Pack32 = 69|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2B10G10R10_SNorm_Pack32 = 65|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2B10G10R10_SScaled_Pack32 = 67|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2B10G10R10_UInt_Pack32 = 68|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2B10G10R10_UNorm_Pack32 = 64|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2B10G10R10_UScaled_Pack32 = 66|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2R10G10B10_SInt_Pack32 = 63|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2R10G10B10_SNorm_Pack32 = 59|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2R10G10B10_SScaled_Pack32 = 61|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2R10G10B10_UInt_Pack32 = 62|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2R10G10B10_UNorm_Pack32 = 58|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A2R10G10B10_UScaled_Pack32 = 60|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A4B4G4R4_UNorm_Pack16 = 1000340001|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A4R4G4B4_UNorm_Pack16 = 1000340000|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A8B8G8R8_SInt_Pack32 = 56|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A8B8G8R8_SNorm_Pack32 = 52|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A8B8G8R8_SRGB_Pack32 = 57|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A8B8G8R8_SScaled_Pack32 = 54|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A8B8G8R8_UInt_Pack32 = 55|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A8B8G8R8_UNorm_Pack32 = 51|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A8B8G8R8_UScaled_Pack32 = 53|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat A8_UNormKHR = 1000470001|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X10_SFloat_Block = 1000066011|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X10_SRGB_Block = 180|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X10_UNorm_Block = 179|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X5_SFloat_Block = 1000066008|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X5_SRGB_Block = 174|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X5_UNorm_Block = 173|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X6_SFloat_Block = 1000066009|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X6_SRGB_Block = 176|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X6_UNorm_Block = 175|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X8_SFloat_Block = 1000066010|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X8_SRGB_Block = 178|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC10X8_UNorm_Block = 177|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC12X10_SFloat_Block = 1000066012|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC12X10_SRGB_Block = 182|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC12X10_UNorm_Block = 181|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC12X12_SFloat_Block = 1000066013|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC12X12_SRGB_Block = 184|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC12X12_UNorm_Block = 183|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC4X4_SFloat_Block = 1000066000|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC4X4_SRGB_Block = 158|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC4X4_UNorm_Block = 157|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC5X4_SFloat_Block = 1000066001|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC5X4_SRGB_Block = 160|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC5X4_UNorm_Block = 159|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC5X5_SFloat_Block = 1000066002|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC5X5_SRGB_Block = 162|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC5X5_UNorm_Block = 161|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC6X5_SFloat_Block = 1000066003|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC6X5_SRGB_Block = 164|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC6X5_UNorm_Block = 163|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC6X6_SFloat_Block = 1000066004|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC6X6_SRGB_Block = 166|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC6X6_UNorm_Block = 165|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC8X5_SFloat_Block = 1000066005|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC8X5_SRGB_Block = 168|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC8X5_UNorm_Block = 167|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC8X6_SFloat_Block = 1000066006|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC8X6_SRGB_Block = 170|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC8X6_UNorm_Block = 169|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC8X8_SFloat_Block = 1000066007|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC8X8_SRGB_Block = 172|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ASTC8X8_UNorm_Block = 171|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B10G11R11_UFloat_Pack32 = 122|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B10X6G10X6R10X6G10X6422_UNorm4_Pack16 = 1000156011|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B12X4G12X4R12X4G12X4422_UNorm4_Pack16 = 1000156021|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B16G16R16G16422_UNorm = 1000156028|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B4G4R4A4_UNorm_Pack16 = 3|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B5G5R5A1_UNorm_Pack16 = 7|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B5G6R5_UNorm_Pack16 = 5|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8A8_SInt = 49|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8A8_SNorm = 45|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8A8_SRGB = 50|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8A8_SScaled = 47|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8A8_UInt = 48|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8A8_UNorm = 44|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8A8_UScaled = 46|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8G8422_UNorm = 1000156001|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8_SInt = 35|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8_SNorm = 31|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8_SRGB = 36|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8_SScaled = 33|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8_UInt = 34|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8_UNorm = 30|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat B8G8R8_UScaled = 32|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC1Rgb_SRGB_Block = 132|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC1Rgb_UNorm_Block = 131|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC1Rgba_SRGB_Block = 134|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC1Rgba_UNorm_Block = 133|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC2_SRGB_Block = 136|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC2_UNorm_Block = 135|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC3_SRGB_Block = 138|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC3_UNorm_Block = 137|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC4_SNorm_Block = 140|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC4_UNorm_Block = 139|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC5_SNorm_Block = 142|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC5_UNorm_Block = 141|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC6HUFloat_Block = 143|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC6H_SFloat_Block = 144|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC7_SRGB_Block = 146|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat BC7_UNorm_Block = 145|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat D16_UNorm = 124|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat D16_UNormS8_UInt = 128|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat D24_UNormS8_UInt = 129|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat D32_SFloat = 126|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat D32_SFloatS8_UInt = 130|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat E5B9G9R9_UFloat_Pack32 = 123|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat EACR11G11_SNorm_Block = 156|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat EACR11G11_UNorm_Block = 155|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat EACR11_SNorm_Block = 154|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat EACR11_UNorm_Block = 153|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ETC2R8G8B8A1_SRGB_Block = 150|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ETC2R8G8B8A1_UNorm_Block = 149|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ETC2R8G8B8A8_SRGB_Block = 152|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ETC2R8G8B8A8_UNorm_Block = 151|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ETC2R8G8B8_SRGB_Block = 148|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat ETC2R8G8B8_UNorm_Block = 147|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G10X6B10X6G10X6R10X6422_UNorm4_Pack16 = 1000156010|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G10X6B10X6R10X62_Plane420_UNorm3_Pack16 = 1000156013|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G10X6B10X6R10X62_Plane422_UNorm3_Pack16 = 1000156015|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G10X6B10X6R10X62_Plane444_UNorm3_Pack16 = 1000330001|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G10X6B10X6R10X63_Plane420_UNorm3_Pack16 = 1000156012|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G10X6B10X6R10X63_Plane422_UNorm3_Pack16 = 1000156014|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G10X6B10X6R10X63_Plane444_UNorm3_Pack16 = 1000156016|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G12X4B12X4G12X4R12X4422_UNorm4_Pack16 = 1000156020|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G12X4B12X4R12X42_Plane420_UNorm3_Pack16 = 1000156023|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G12X4B12X4R12X42_Plane422_UNorm3_Pack16 = 1000156025|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G12X4B12X4R12X42_Plane444_UNorm3_Pack16 = 1000330002|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G12X4B12X4R12X43_Plane420_UNorm3_Pack16 = 1000156022|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G12X4B12X4R12X43_Plane422_UNorm3_Pack16 = 1000156024|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G12X4B12X4R12X43_Plane444_UNorm3_Pack16 = 1000156026|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G16B16G16R16422_UNorm = 1000156027|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G16B16R162_Plane420_UNorm = 1000156030|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G16B16R162_Plane422_UNorm = 1000156032|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G16B16R162_Plane444_UNorm = 1000330003|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G16B16R163_Plane420_UNorm = 1000156029|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G16B16R163_Plane422_UNorm = 1000156031|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G16B16R163_Plane444_UNorm = 1000156033|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G8B8G8R8422_UNorm = 1000156000|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G8B8R82_Plane420_UNorm = 1000156003|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G8B8R82_Plane422_UNorm = 1000156005|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G8B8R82_Plane444_UNorm = 1000330000|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G8B8R83_Plane420_UNorm = 1000156002|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G8B8R83_Plane422_UNorm = 1000156004|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat G8B8R83_Plane444_UNorm = 1000156006|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat Pvrtc12Bpp_SRGB_BlockIMG = 1000054004|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat Pvrtc12Bpp_UNorm_BlockIMG = 1000054000|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat Pvrtc14Bpp_SRGB_BlockIMG = 1000054005|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat Pvrtc14Bpp_UNorm_BlockIMG = 1000054001|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat Pvrtc22Bpp_SRGB_BlockIMG = 1000054006|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat Pvrtc22Bpp_UNorm_BlockIMG = 1000054002|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat Pvrtc24Bpp_SRGB_BlockIMG = 1000054007|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat Pvrtc24Bpp_UNorm_BlockIMG = 1000054003|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R10X6G10X6B10X6A10X6_UNorm4_Pack16 = 1000156009|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R10X6G10X6_UNorm2_Pack16 = 1000156008|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R10X6_UNorm_Pack16 = 1000156007|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R12X4G12X4B12X4A12X4_UNorm4_Pack16 = 1000156019|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R12X4G12X4_UNorm2_Pack16 = 1000156018|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R12X4_UNorm_Pack16 = 1000156017|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16A16_SFloat = 97|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16A16_SInt = 96|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16A16_SNorm = 92|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16A16_SScaled = 94|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16A16_UInt = 95|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16A16_UNorm = 91|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16A16_UScaled = 93|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16_SFloat = 90|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16_SInt = 89|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16_SNorm = 85|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16_SScaled = 87|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16_UInt = 88|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16_UNorm = 84|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16B16_UScaled = 86|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16S105NV = 1000464000|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16_SFloat = 83|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16_SInt = 82|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16_SNorm = 78|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16_SScaled = 80|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16_UInt = 81|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16_UNorm = 77|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16G16_UScaled = 79|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16_SFloat = 76|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16_SInt = 75|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16_SNorm = 71|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16_SScaled = 73|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16_UInt = 74|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16_UNorm = 70|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R16_UScaled = 72|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32G32B32A32_SFloat = 109|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32G32B32A32_SInt = 108|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32G32B32A32_UInt = 107|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32G32B32_SFloat = 106|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32G32B32_SInt = 105|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32G32B32_UInt = 104|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32G32_SFloat = 103|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32G32_SInt = 102|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32G32_UInt = 101|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32_SFloat = 100|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32_SInt = 99|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R32_UInt = 98|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R4G4B4A4_UNorm_Pack16 = 2|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R4G4_UNorm_Pack8 = 1|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R5G5B5A1_UNorm_Pack16 = 6|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R5G6B5_UNorm_Pack16 = 4|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64G64B64A64_SFloat = 121|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64G64B64A64_SInt = 120|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64G64B64A64_UInt = 119|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64G64B64_SFloat = 118|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64G64B64_SInt = 117|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64G64B64_UInt = 116|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64G64_SFloat = 115|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64G64_SInt = 114|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64G64_UInt = 113|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64_SFloat = 112|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64_SInt = 111|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R64_UInt = 110|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8A8_SInt = 42|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8A8_SNorm = 38|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8A8_SRGB = 43|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8A8_SScaled = 40|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8A8_UInt = 41|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8A8_UNorm = 37|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8A8_UScaled = 39|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8_SInt = 28|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8_SNorm = 24|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8_SRGB = 29|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8_SScaled = 26|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8_UInt = 27|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8_UNorm = 23|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8B8_UScaled = 25|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8_SInt = 21|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8_SNorm = 17|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8_SRGB = 22|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8_SScaled = 19|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8_UInt = 20|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8_UNorm = 16|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8G8_UScaled = 18|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8_SInt = 14|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8_SNorm = 10|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8_SRGB = 15|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8_SScaled = 12|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8_UInt = 13|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8_UNorm = 9|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat R8_UScaled = 11|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat S8_UInt = 127|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat Undefined = 0|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureFormat|TextureFormat X8D24_UNorm_Pack32 = 125|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|class|-|TextureLoadSettings|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|constructor|TextureLoadSettings|TextureLoadSettings()|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|class|-|TextureLoader|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TextureLoader|TextureLoader.FormatType GetFormatType(String pathOrExtension)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TextureLoader|Boolean IsSupported(String pathOrExtension)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TextureLoader|ITexture LoadFromFile(String filePath, TextureLoadSettings[] settings)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TextureLoader|ITexture LoadFromMemory(ReadOnlySpan<Byte> data, TextureLoader.FormatType formatType, TextureLoadSettings[] settings)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TextureLoader|Boolean TryGetFormatType(String pathOrExtension, out TextureLoader.FormatType formatType)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TextureLoader|Void Unload(ITexture texture)|public static|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|TextureLoader|UInt64 CurrentLoadedCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|TextureLoader|TextureLoader.LoadDiagnostics Diagnostics|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|property|TextureLoader|UInt64 TotalLoadedCount|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum|-|TextureLoader.FormatType|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Bmp = 0|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Dds = 1|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Gif = 2|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Hdr = 3|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Jpg = 4|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Kmg = 5|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Ktx = 6|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Ktx2 = 7|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Pgm = 8|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Pic = 9|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Png = 10|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Ppm = 11|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Psd = 12|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|enum-member|TextureLoader.FormatType|TextureLoader.FormatType Tga = 13|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|class|-|TextureLoader.LoadDiagnostics|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|constructor|TextureLoader.LoadDiagnostics|TextureLoader.LoadDiagnostics()|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TextureLoader.LoadDiagnostics|Void EnableLoadTracing(Boolean enableTracking)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TextureLoader.LoadDiagnostics|IReadOnlyCollection<TextureLoader.LoadTrace> GetCurrentTracedLoads(Int32 stackFrameCount)|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|struct|-|TextureLoader.LoadTrace|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|field|TextureLoader.LoadTrace|IList<String> FriendlyStackTrace|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|field|TextureLoader.LoadTrace|ITexture Instance|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|class|-|TextureWriter|public|Ahwoo.BRUTAL.Texture@2026.10.3
+Brutal.TextureApi|method|TextureWriter|Void SaveToFile(ITexture texture, String filePath)|public static|Ahwoo.BRUTAL.Texture@2026.10.3

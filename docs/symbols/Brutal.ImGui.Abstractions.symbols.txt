@@ -1,0 +1,178 @@
+Brutal.ImGuiApi.Abstractions|struct|-|ArgDefinition|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ArgDefinition|String ToString()|public virtual|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ArgDefinition|Boolean HasDefault|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ArgDefinition|String Name|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ArgDefinition|Type Type|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum|-|ArgParseMode|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum-member|ArgParseMode|ArgParseMode Default = 0|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum-member|ArgParseMode|ArgParseMode Unparsed = 1|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|struct|-|Command|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|Command|Command(Delegate callback, String description, ArgParseMode parsingMode)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|Command|Void Issue(String[] args)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|Command|String Description|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|Command|IReadOnlyList<ArgDefinition> GetDefinitions|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|Command|ArgParseMode ParsingMode|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|ConsoleColor|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleColor|UInt32 ColorConvertFloat4ToU32(float4 inVector)|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|ConsoleColor.Float4|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 Black|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 Blue|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 BlueTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 Cyan|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 DarkGrey|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 DarkGreyTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 DarkRed|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 Green|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 GreenGrey|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 GreenTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 Grey|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 GreyTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 HalfTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 LightBlue|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 Magenta|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 Orange|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 Red|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 RedTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 Transparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 White|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 WhiteTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 Yellow|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Float4|float4 YellowTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|ConsoleColor.Integer|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 Black|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 Blue|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 BlueTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 DarkGrey|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 DarkGreyTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 Green|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 GreenGrey|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 GreenTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 Grey|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 GreyTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 HalfTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 LightBlue|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 Orange|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 Red|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 RedTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 Transparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 White|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 WhiteTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 Yellow|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleColor.Integer|UInt32 YellowTransparent|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|ConsoleLineColors|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleLineColors|ImColor8 Default|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|struct|-|ConsoleLogEntry|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|ConsoleLogEntry|ConsoleLogEntry()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|ConsoleLogEntry|Boolean IsEmpty|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleLogEntry|Single ActiveTime|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleLogEntry|ImColor8 Color|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleLogEntry|ConsoleWindow.RingBuffer.SpanHandle TextSpanHandle|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleLogEntry|ConsoleWindow.RingBuffer.SpanHandle TimeSpanHandle|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|ConsoleWindow|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|ConsoleWindow|ConsoleWindow()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|ConsoleWindow|ConsoleWindow(ByteSize bufferSize)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void ClearConsole()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|ILogger CreateLogger(String categoryName)|public sealed|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void DisableMessageFading()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Dispose()|public sealed|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Draw(ref ConsoleLogEntry line, ref float2 inputSize, Boolean isShown, Single unscaledDeltaTime, Boolean noFade)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Draw(float2 viewportPosition, float2 viewportSize, Single unscaledDeltaTime, Boolean noFade)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void DrawStats()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void EnableMessageFading()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|ImFontPtr GetDefaultFont()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Boolean HandleInputAction(ConsoleWindow.Actions action)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Hide()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void OnLog(String categoryName, LogLevel logLevel, String message)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Print(ImString text, ImColor8 color, Int32 timeToShow)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Print(ImString text, Int32 timeToShow)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Print(ReadOnlySpan<Byte> text, ImColor8 color, Int32 timeToShow)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Print(ReadOnlySpan<Byte> text, Int32 timeToShow)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Print(ReadOnlySpan<Char> text, ImColor8 color, Int32 timeToShow)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Print(ReadOnlySpan<Char> text, Int32 timeToShow)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Print(String text, Int32 timeToShow)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void PrintMessage(String message)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Show()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void Submit(String input)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow|Void SwapBuffers()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|ConsoleWindow|Boolean IsOpen|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|ImColor8 CriticalColor|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|Int32 DEFAULT_LOG_TIME|public const|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|ImColor8 DebugColor|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|ImColor8 ErrorColor|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|ImFontPtr FontPtr|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|Single FontScale|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|Int32 INITIAL_BUFFER_CAPACITY|public const|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|ImColor8 InfoColor|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|ConsoleWindow.RingBuffer Storage|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|TerminalInterface Terminal|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|ImColor8 TraceColor|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|ConsoleWindow|ImColor8 WarningColor|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum|-|ConsoleWindow.Actions|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum-member|ConsoleWindow.Actions|ConsoleWindow.Actions Down = 1|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum-member|ConsoleWindow.Actions|ConsoleWindow.Actions Submit = 2|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum-member|ConsoleWindow.Actions|ConsoleWindow.Actions Toggle = 3|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum-member|ConsoleWindow.Actions|ConsoleWindow.Actions Up = 0|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|ConsoleWindow.RingBuffer|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|ConsoleWindow.RingBuffer|ConsoleWindow.RingBuffer(ByteSize capacity)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer|ConsoleWindow.RingBuffer.SpanHandle Advance(Int32 bytesWritten, Boolean nullTerminate, Int32 start)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer|ConsoleWindow.RingBuffer.SpanHandle Append(ReadOnlySpan<Byte> value)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer|ConsoleWindow.RingBuffer.SpanHandle Append(ReadOnlySpan<Char> value)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer|ReadOnlySpan<Byte> AppendToSpan(ReadOnlySpan<Byte> value)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer|ReadOnlySpan<Byte> AppendToSpan(ReadOnlySpan<Char> value)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer|Void EnsureCapacity(Int32 requiredBytes)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer|ReadOnlySpan<Byte> GetSpan(ConsoleWindow.RingBuffer.SpanHandle spanHandle)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer|Void Reset()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer|Boolean TokenIsStale(ConsoleWindow.RingBuffer.SpanHandle spanHandle)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|ConsoleWindow.RingBuffer|Int32 CurrentPosition|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|ConsoleWindow.RingBuffer|Span<Byte> Destination|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|ConsoleWindow.RingBuffer|UInt32 Generation|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|struct|-|ConsoleWindow.RingBuffer.SpanHandle|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|ConsoleWindow.RingBuffer.SpanHandle|ConsoleWindow.RingBuffer.SpanHandle(Int32 Offset, Int32 Length, UInt32 Generation)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer.SpanHandle|Void Deconstruct(out Int32 Offset, out Int32 Length, out UInt32 Generation)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer.SpanHandle|Boolean Equals(ConsoleWindow.RingBuffer.SpanHandle other)|public sealed|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer.SpanHandle|Boolean Equals(Object obj)|public virtual|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer.SpanHandle|Int32 GetHashCode()|public virtual|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindow.RingBuffer.SpanHandle|String ToString()|public virtual|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|ConsoleWindow.RingBuffer.SpanHandle|UInt32 Generation|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|ConsoleWindow.RingBuffer.SpanHandle|Int32 Length|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|ConsoleWindow.RingBuffer.SpanHandle|Int32 Offset|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|ConsoleWindowLogger|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|ConsoleWindowLogger|ConsoleWindowLogger(ConsoleWindow consoleWindow, String categoryName)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindowLogger|IDisposable BeginScope<TState>(TState state)|public sealed|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindowLogger|Void Dispose()|public sealed|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindowLogger|Boolean IsEnabled(LogLevel logLevel)|public sealed|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ConsoleWindowLogger|Void Log<TState>(LogLevel logLevel, EventId eventId, TState state, Exception exception, Func<TState, Exception, String> formatter)|public sealed|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|ConsoleWindowLogger|Func<LogLevel, String, String, String> LogFormatter|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|ImGuiUtils|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ImGuiUtils|Void SetLastFocusOnAppearing(Boolean force)|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|ImGuiUtils|Void TextShadow(ImString text, ImColor8 color)|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|TableString|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|TableString|TableString()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TableString|Void AddRow(TableString.Row toRow)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TableString|Void AddRow(String[] values)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TableString|Void Sort()|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TableString|Void ToConsole(ConsoleWindow console)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|struct|-|TableString.Row|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|TableString.Row|TableString.Row(String[] values)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TableString.Row|TableString.Row Create(String[] values)|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TableString.Row|Void ToConsole(ConsoleWindow console)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|TableString.Row|String[] Values|public readonly|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|TerminalActionAttribute|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|TerminalActionAttribute|TerminalActionAttribute(String commandName, String description, ArgParseMode parsingMode)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|TerminalActionAttribute|String CommandName|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|TerminalActionAttribute|String Description|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|property|TerminalActionAttribute|ArgParseMode ParsingMode|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|TerminalInterface|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|TerminalInterface|TerminalInterface(ConsoleWindow consoleWindow)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TerminalInterface|Boolean Execute(String inInput)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TerminalInterface|Void Execute(ReadOnlySpan<String> inInput)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TerminalInterface|Void RegisterCommand(Delegate inCallback, Object inObject)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TerminalInterface|Void RegisterObject(Object inObject)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|method|TerminalInterface|Void UnregisterObject(Object inObject)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|field|TerminalInterface|LogCategory Log|public static|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|event|TerminalInterface|Action<String, TerminalInterfaceOutputType> OnOutput|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|class|-|TerminalInterfaceException|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|constructor|TerminalInterfaceException|TerminalInterfaceException(String message)|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum|-|TerminalInterfaceOutputType|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum-member|TerminalInterfaceOutputType|TerminalInterfaceOutputType Error = 1|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
+Brutal.ImGuiApi.Abstractions|enum-member|TerminalInterfaceOutputType|TerminalInterfaceOutputType Message = 0|public|Ahwoo.BRUTAL.ImGui.Abstractions@2026.10.3
